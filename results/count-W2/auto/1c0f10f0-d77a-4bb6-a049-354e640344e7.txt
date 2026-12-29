@@ -1,0 +1,32 @@
+▸ Automating the case results/count-W2/casefiles/1c0f10f0-d77a-4bb6-a049-354e640344e7.md from /tmp/auto-count-W2-MQIZ/repo/runs/32858db5-1239-4163-bbfb-5ffb9b0f9093…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/32858db5-1239-4163-bbfb-5ffb9b0f9093/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/double-click-start-run.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the case A1 and select it → double-click-start-run.spec.ts
+  ✓ 2. Type the run name "Once" → double-click-start-run.spec.ts
+  ✓ 3. Delay the answer to the start request by half a second, then double-click "Start run" → double-click-start-run.spec.ts
+  ✓ 4. Wait until the run "Once" is open and both answers have arrived, then open Runs → double-click-start-run.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4473→1835 tok  $0.0273
+  total     6308 tok  $0.0273
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6308 tokens · $0.0273
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/32858db5-1239-4163-bbfb-5ffb9b0f9093

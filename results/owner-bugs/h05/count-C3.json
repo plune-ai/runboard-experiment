@@ -1,0 +1,54 @@
+{
+ "sum": {
+  "name": "count-C3",
+  "tests": 21,
+  "broken": [],
+  "redEveryClean": [
+   "AC-06 Progress reflects share of non-untested cases",
+   "AC-07 Pass rate is passed divided by non-untested"
+  ],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 1,
+  "bugs": {
+   "H05": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "H05": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 15
+  },
+  "CLEAN1": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 16
+  }
+ }
+}

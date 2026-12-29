@@ -1,0 +1,23 @@
+{"name":"count-W1","tests":55,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | An empty title or one made only of spaces is refused ;; A run without a name is not started
+C02 RED x3 | Letter case is also ignored in non-English titles ;; Adding a title that differs only in letter case or outer spaces is refused
+C03 RED x3 | Letter case is also ignored in non-English titles ;; Search finds text anywhere in the title and ignores letter case
+C04 RED x3 | A run without a selected case is not started
+C05 RED x3 | The note of a failed case cannot be removed ;; Failed without a note is refused and the earlier result stays
+C06 RED x3 | Archiving a case leaves it in the runs that already have it ;; Two people can save different cases of one run at the same time
+C07 RED x3 | Changing a failed result to passed updates the figures ;; A finished run reads Finished and is locked, with its results unchanged
+C08 RED x3 | Finishing with untested cases can be cancelled
+C09 RED x3 | An archived case disappears from the list and the others stay ;; A case archived in another window does not get into a new run
+C10 RED x3 | Commas, quotes and non-English letters survive the export ;; The exported file has the header and one correct line per case
+G01 RED x3 | After a rename an open run shows the new title and a finished run keeps the old one
+G02 RED x3 | A double click on Start run creates one run
+G03 RED x3 | Commas, quotes and non-English letters survive the export
+G04 RED x3 | Exported text that looks like a formula is made harmless
+G05 RED x3 | Select all ticks only the cases the search shows
+G06 green | 
+G07 RED x3 | A save does not overwrite a newer result from another window
+G08 RED x3 | Saving one case keeps what is typed but not saved in another
+G09 RED x3 | HTML in a title or a note is shown as plain text
+G10 RED x3 | Archiving a case leaves it in the runs that already have it
+H01 RED x3 | The server refuses changes the role does not allow
+H02 green | 

@@ -1,0 +1,36 @@
+▸ Automating the case results/count-W3/casefiles/a5b9808e-e61d-4986-9b66-17887d09f7b4.md from /tmp/auto-count-W3-treh/repo/runs/7cffbfc9-58ec-44e7-9a05-1659b3b01da5…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W3-treh/repo/runs/7cffbfc9-58ec-44e7-9a05-1659b3b01da5/testcases
+  ▸ automate — human case: 5 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W3-treh/repo · spec → /tmp/auto-count-W3-treh/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W3-treh/repo/tests (config: /tmp/auto-count-W3-treh/repo/playwright.config.ts)
+  ▸ automate — step map: 5/5 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W3-treh/repo/tests ===
+  /tmp/auto-count-W3-treh/repo/tests/run-results-isolated.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, open a new empty workspace and add the case "Login" → run-results-isolated.spec.ts
+  ✓ 2. Start the run "First" with it and save "Login" as "failed" with the note "Broken" → run-results-isolated.spec.ts
+  ✓ 3. Start the run "Second" with the same case; read its status → run-results-isolated.spec.ts
+  ✓ 4. Save "Login" as "passed" in "Second" → run-results-isolated.spec.ts
+  ✓ 5. Open "First" from the "Runs" list → run-results-isolated.spec.ts
+
+Expected results no assertion names — check them by hand:
+  ✗ "Login" starts as "untested" with an empty note in "Second". In "First" it is still "failed" with the note "Broken".
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4550→2203 tok  $0.0311
+  total     6753 tok  $0.0311
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6753 tokens · $0.0311
+  Artifacts: /tmp/auto-count-W3-treh/repo/runs/7cffbfc9-58ec-44e7-9a05-1659b3b01da5

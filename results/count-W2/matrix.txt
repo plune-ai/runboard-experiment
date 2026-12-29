@@ -1,0 +1,23 @@
+{"name":"count-W2","tests":59,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | Renaming to an empty or an 81-character title is refused ;; A run without a name is refused, also when the name is only spaces
+C02 RED x3 | Letter case is ignored for non-English letters in duplicates and search ;; A duplicate is refused when the other case was added from another tab
+C03 RED x3 | An archived case leaves the list and the search ;; Letter case is ignored for non-English letters in duplicates and search
+C04 RED x3 | A run without selected cases is refused and the name stays
+C05 RED x3 | A note of spaces only does not count as a note for a failed case ;; Failed without a note is refused and not saved
+C06 RED x3 | A run with only blocked results has a pass rate of 0%, not n/a ;; Progress and pass rate count passed, failed, blocked and untested cases correctly
+C07 RED x3 | Archiving a case keeps its result in existing runs ;; Pass rate ignores untested cases
+C08 RED x3 | Declining the confirmation leaves the run in progress
+C09 RED x3 | An archived case leaves the list and the search ;; A case archived in another tab does not get into a new run
+C10 RED x3 | The CSV of a finished run has the header and one correct line per case ;; The CSV holds saved results only
+G01 RED x3 | A finished run keeps the case title it was finished with
+G02 RED x3 | A double click on Start run creates one run ;; Pressing Start run again after a lost answer does not create a second run
+G03 RED x3 | The CSV of a finished run has the header and one correct line per case
+G04 RED x3 | Text that looks like a formula is made harmless in the CSV
+G05 RED x3 | Select all takes only the cases the search shows
+G06 green | 
+G07 RED x3 | A result saved by someone else is not overwritten from an old page
+G08 RED x3 | Saving one row keeps the unsaved status and note of another row
+G09 RED x3 | HTML in a title, a run name and a note is shown as plain text
+G10 RED x3 | Archiving a case keeps its result in existing runs
+H01 RED x3 | The server refuses Tom everything except saving results ;; The server refuses Vera every change, also saving a result
+H02 green | 

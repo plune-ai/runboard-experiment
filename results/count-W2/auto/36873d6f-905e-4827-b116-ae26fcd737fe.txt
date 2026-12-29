@@ -1,0 +1,32 @@
+▸ Automating the case results/count-W2/casefiles/36873d6f-905e-4827-b116-ae26fcd737fe.md from /tmp/auto-count-W2-MQIZ/repo/runs/ed37fd92-3cc3-4f91-8321-bc27f19aad75…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/ed37fd92-3cc3-4f91-8321-bc27f19aad75/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/save-keeps-other-row-draft.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the cases A1 and B1 → save-keeps-other-row-draft.spec.ts
+  ✓ 2. Select both and start the run "Drafts" → save-keeps-other-row-draft.spec.ts
+  ✓ 3. Set B1 to blocked and type the note "waiting for data", but do not save it → save-keeps-other-row-draft.spec.ts
+  ✓ 4. Save A1 as passed and check that the summary shows "Passed 1" → save-keeps-other-row-draft.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4539→1894 tok  $0.0280
+  total     6433 tok  $0.0280
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6433 tokens · $0.0280
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/ed37fd92-3cc3-4f91-8321-bc27f19aad75

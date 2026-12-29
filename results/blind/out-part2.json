@@ -1,0 +1,452 @@
+[
+ {
+  "item": 91,
+  "verdict": "yes",
+  "why": "Parsed CSV rows split at comma and lose quotes, exactly the bug"
+ },
+ {
+  "item": 92,
+  "verdict": "yes",
+  "why": "No confirm dialog appeared on finishing with untested cases"
+ },
+ {
+  "item": 93,
+  "verdict": "yes",
+  "why": "Stale tab save gives no conflict message"
+ },
+ {
+  "item": 94,
+  "verdict": "yes",
+  "why": "Runs list holds two runs after one double click"
+ },
+ {
+  "item": 95,
+  "verdict": "yes",
+  "why": "Adding lOGIN next to Login gives no duplicate error"
+ },
+ {
+  "item": 96,
+  "verdict": "yes",
+  "why": "Run became Finished without asking; Cancel was never offered"
+ },
+ {
+  "item": 97,
+  "verdict": "yes",
+  "why": "First line is a case row, header missing"
+ },
+ {
+  "item": 98,
+  "verdict": "yes",
+  "why": "Stale save shows no conflict alert"
+ },
+ {
+  "item": 99,
+  "verdict": "yes",
+  "why": "Exported title and note keep bare = without apostrophe"
+ },
+ {
+  "item": 100,
+  "verdict": "yes",
+  "why": "Search loGin finds nothing though two titles match ignoring case"
+ },
+ {
+  "item": 101,
+  "verdict": "yes",
+  "why": "Archived case One still listed after archiving"
+ },
+ {
+  "item": 102,
+  "verdict": "yes",
+  "why": "Title of spaces gives no Title is required error"
+ },
+ {
+  "item": 103,
+  "verdict": "yes",
+  "why": "Server answers 200 instead of 403 to a forbidden request"
+ },
+ {
+  "item": 104,
+  "verdict": "yes",
+  "why": "Archive step fails: archived Login remains in the list"
+ },
+ {
+  "item": 105,
+  "verdict": "yes",
+  "why": "No Select at least one case message with nothing selected"
+ },
+ {
+  "item": 106,
+  "verdict": "yes",
+  "why": "Test waits for the confirm dialog that never comes, so times out"
+ },
+ {
+  "item": 107,
+  "verdict": "yes",
+  "why": "Select all under search put hidden case Four in the run"
+ },
+ {
+  "item": 108,
+  "verdict": "yes",
+  "why": "Summary with pass rate 50% not found; bug changes the pass rate"
+ },
+ {
+  "item": 109,
+  "verdict": "yes",
+  "why": "Unsaved status of Two reset to untested after saving One"
+ },
+ {
+  "item": 110,
+  "verdict": "yes",
+  "why": "Two rows for the run after a double click"
+ },
+ {
+  "item": 111,
+  "verdict": "yes",
+  "why": "Progress 0% instead of 16.7% after a blocked result"
+ },
+ {
+  "item": 112,
+  "verdict": "yes",
+  "why": "Test requires header plus record; only one line because header is missing"
+ },
+ {
+  "item": 113,
+  "verdict": "yes",
+  "why": "Archived case Beta is gone from the run in progress"
+ },
+ {
+  "item": 114,
+  "verdict": "yes",
+  "why": "Spaces-only title gives no Title is required message"
+ },
+ {
+  "item": 115,
+  "verdict": "yes",
+  "why": "Second window gets no Someone else changed message"
+ },
+ {
+  "item": 116,
+  "verdict": "yes",
+  "why": "Failed without note gives no error message"
+ },
+ {
+  "item": 117,
+  "verdict": "yes",
+  "why": "Blank title gives no Title is required error"
+ },
+ {
+  "item": 118,
+  "verdict": "yes",
+  "why": "Archived case and its result are gone from the run"
+ },
+ {
+  "item": 119,
+  "verdict": "yes",
+  "why": "Summary check shows pass rate 50% instead of 100%, though test targets drafts"
+ },
+ {
+  "item": 120,
+  "verdict": "yes",
+  "why": "Failed without note is accepted, no error"
+ },
+ {
+  "item": 121,
+  "verdict": "yes",
+  "why": "Finished run shows Renamed instead of original title"
+ },
+ {
+  "item": 122,
+  "verdict": "yes",
+  "why": "Run holds three cases, hidden Report included"
+ },
+ {
+  "item": 123,
+  "verdict": "yes",
+  "why": "Archived case result is missing from its run"
+ },
+ {
+  "item": 124,
+  "verdict": "yes",
+  "why": "Expected pass rate 100% of executed cases not shown in summary"
+ },
+ {
+  "item": 125,
+  "verdict": "yes",
+  "why": "CSV fields split at commas and quotes are lost"
+ },
+ {
+  "item": 126,
+  "verdict": "yes",
+  "why": "Formula characters exported without the protective apostrophe"
+ },
+ {
+  "item": 127,
+  "verdict": "yes",
+  "why": "Export helper's header check got a case row instead"
+ },
+ {
+  "item": 128,
+  "verdict": "yes",
+  "why": "Commas and quotes are not escaped in CSV line"
+ },
+ {
+  "item": 129,
+  "verdict": "yes",
+  "why": "Zero dialogs were shown on finishing with untested case"
+ },
+ {
+  "item": 130,
+  "verdict": "yes",
+  "why": "Stale save gives no conflict message"
+ },
+ {
+  "item": 131,
+  "verdict": "yes",
+  "why": "Search login finds nothing though titles match ignoring case"
+ },
+ {
+  "item": 132,
+  "verdict": "yes",
+  "why": "Stale page save gives no conflict message"
+ },
+ {
+  "item": 133,
+  "verdict": "yes",
+  "why": "Title markup is not shown as literal text in the run"
+ },
+ {
+  "item": 134,
+  "verdict": "yes",
+  "why": "Adding lOGIN gives no duplicate error"
+ },
+ {
+  "item": 135,
+  "verdict": "yes",
+  "why": "Progress 0% instead of 16.7% after blocked result"
+ },
+ {
+  "item": 136,
+  "verdict": "yes",
+  "why": "No confirmation dialog, message stayed empty"
+ },
+ {
+  "item": 137,
+  "verdict": "yes",
+  "why": "Server returned 200 instead of 403 for a tester adding a case"
+ },
+ {
+  "item": 138,
+  "verdict": "yes",
+  "why": "Archived Login still in the list, two rows instead of one"
+ },
+ {
+  "item": 139,
+  "verdict": "yes",
+  "why": "Selected count is not 2, hidden case was selected too"
+ },
+ {
+  "item": 140,
+  "verdict": "yes",
+  "why": "Two run links after a double click"
+ },
+ {
+  "item": 141,
+  "verdict": "yes",
+  "why": "Direct request by tester got 200 instead of 403"
+ },
+ {
+  "item": 142,
+  "verdict": "yes",
+  "why": "Archived case with its result is gone from the run"
+ },
+ {
+  "item": 143,
+  "verdict": "yes",
+  "why": "List holds two runs named Once after double click"
+ },
+ {
+  "item": 144,
+  "verdict": "yes",
+  "why": "First CSV line is a case row, header missing"
+ },
+ {
+  "item": 145,
+  "verdict": "yes",
+  "why": "Lower-case search does not find Login wrong; search step is broken by bug"
+ },
+ {
+  "item": 146,
+  "verdict": "yes",
+  "why": "Blank title gives no error"
+ },
+ {
+  "item": 147,
+  "verdict": "yes",
+  "why": "Run became Finished at once, without confirmation"
+ },
+ {
+  "item": 148,
+  "verdict": "yes",
+  "why": "Exported line lacks apostrophes before formula characters"
+ },
+ {
+  "item": 149,
+  "verdict": "yes",
+  "why": "CSV columns split at commas and quotes are lost"
+ },
+ {
+  "item": 150,
+  "verdict": "yes",
+  "why": "Spaces-only title gives no error message"
+ },
+ {
+  "item": 151,
+  "verdict": "yes",
+  "why": "Blank title gives no Title is required error"
+ },
+ {
+  "item": 152,
+  "verdict": "yes",
+  "why": "Two runs listed after a double click"
+ },
+ {
+  "item": 153,
+  "verdict": "yes",
+  "why": "Progress 0% instead of 25% after a blocked result"
+ },
+ {
+  "item": 154,
+  "verdict": "yes",
+  "why": "Progress 0% instead of 100% for a blocked-only run"
+ },
+ {
+  "item": 155,
+  "verdict": "yes",
+  "why": "Title markup not shown as literal text on a page"
+ },
+ {
+  "item": 156,
+  "verdict": "yes",
+  "why": "Title differing in letter case is accepted, no duplicate error"
+ },
+ {
+  "item": 157,
+  "verdict": "yes",
+  "why": "Upper-case duplicate accepted without error"
+ },
+ {
+  "item": 158,
+  "verdict": "yes",
+  "why": "No confirm dialog was recorded"
+ },
+ {
+  "item": 159,
+  "verdict": "yes",
+  "why": "Two runs after a double click, all requests landed"
+ },
+ {
+  "item": 160,
+  "verdict": "yes",
+  "why": "No message when starting run with nothing selected"
+ },
+ {
+  "item": 161,
+  "verdict": "yes",
+  "why": "Progress 0% instead of 33.3% after a blocked result"
+ },
+ {
+  "item": 162,
+  "verdict": "yes",
+  "why": "Unsaved status of B1 reset after saving A1"
+ },
+ {
+  "item": 163,
+  "verdict": "yes",
+  "why": "Search lOgIn finds nothing"
+ },
+ {
+  "item": 164,
+  "verdict": "yes",
+  "why": "Stale window save shows no conflict alert"
+ },
+ {
+  "item": 165,
+  "verdict": "yes",
+  "why": "Failing summary check demands pass rate 100%, which bug alters; test targets archiving"
+ },
+ {
+  "item": 166,
+  "verdict": "yes",
+  "why": "First CSV line is a case row, header missing"
+ },
+ {
+  "item": 167,
+  "verdict": "yes",
+  "why": "Failing summary check demands progress 100% with a blocked case; test targets archiving"
+ },
+ {
+  "item": 168,
+  "verdict": "yes",
+  "why": "Hidden case Export got into the run"
+ },
+ {
+  "item": 169,
+  "verdict": "yes",
+  "why": "Run no longer In progress: it finished without asking"
+ },
+ {
+  "item": 170,
+  "verdict": "yes",
+  "why": "Hidden case Export is checked after Select all"
+ },
+ {
+  "item": 171,
+  "verdict": "yes",
+  "why": "Failed with blank note is saved, no error shown"
+ },
+ {
+  "item": 172,
+  "verdict": "yes",
+  "why": "Search LoGin does not find User login"
+ },
+ {
+  "item": 173,
+  "verdict": "yes",
+  "why": "Hidden case Checkout is checked after Select all"
+ },
+ {
+  "item": 174,
+  "verdict": "yes",
+  "why": "Accented title differing only in case accepted without duplicate error"
+ },
+ {
+  "item": 175,
+  "verdict": "yes",
+  "why": "Archived case One is gone from the run in progress"
+ },
+ {
+  "item": 176,
+  "verdict": "yes",
+  "why": "CSV fields split at commas and quotes are lost"
+ },
+ {
+  "item": 177,
+  "verdict": "yes",
+  "why": "Search lOgIn finds zero of two matching titles"
+ },
+ {
+  "item": 178,
+  "verdict": "yes",
+  "why": "Failed without note accepted, no error"
+ },
+ {
+  "item": 179,
+  "verdict": "yes",
+  "why": "Check names header and one record; header line is missing"
+ },
+ {
+  "item": 180,
+  "verdict": "yes",
+  "why": "Hidden case Search got into the run, four instead of three"
+ }
+]

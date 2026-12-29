@@ -1,0 +1,193 @@
+[
+ {
+  "id": "C01",
+  "group": "criterion",
+  "ac": "AC-01",
+  "what": "A title of only spaces is accepted",
+  "file": "server.js",
+  "from": "const t = String(v ?? '').trim();\n  if (!t)",
+  "to": "const t = String(v ?? '').trim();\n  if (!String(v ?? ''))"
+ },
+ {
+  "id": "C02",
+  "group": "criterion",
+  "ac": "AC-02",
+  "what": "Duplicate check on adding is case-sensitive",
+  "file": "server.js",
+  "from": "w.cases.some(c => !c.archived && c.title.toLowerCase() === t.toLowerCase())",
+  "to": "w.cases.some(c => !c.archived && c.title === t)"
+ },
+ {
+  "id": "C03",
+  "group": "criterion",
+  "ac": "AC-03",
+  "what": "Search is case-sensitive",
+  "file": "public/app.js",
+  "from": "c.title.toLowerCase().includes(search.trim().toLowerCase())",
+  "to": "c.title.includes(search.trim())"
+ },
+ {
+  "id": "C04",
+  "group": "criterion",
+  "ac": "AC-04",
+  "what": "A run can start with no selected cases",
+  "file": "server.js",
+  "from": "if (!cs.length) throw new Bad(400, 'Select at least one case');",
+  "to": ""
+ },
+ {
+  "id": "C05",
+  "group": "criterion",
+  "ac": "AC-05",
+  "what": "Failed is saved without a note",
+  "file": "server.js",
+  "from": "if (b.status === 'failed' && !note) throw new Bad(400, 'Add a note to a failed case');",
+  "to": ""
+ },
+ {
+  "id": "C06",
+  "group": "criterion",
+  "ac": "AC-06",
+  "what": "Blocked cases do not count as progress",
+  "file": "server.js",
+  "from": "const progress = pct(done / total);",
+  "to": "const progress = pct((done - n.blocked) / total);"
+ },
+ {
+  "id": "C07",
+  "group": "criterion",
+  "ac": "AC-07",
+  "what": "Pass rate is divided by all cases, not by executed ones",
+  "file": "server.js",
+  "from": "pct(n.passed / done) : null",
+  "to": "pct(n.passed / total) : null"
+ },
+ {
+  "id": "C08",
+  "group": "criterion",
+  "ac": "AC-08",
+  "what": "Finish does not ask when untested cases remain",
+  "file": "public/app.js",
+  "from": "if (r.summary.untested && !confirm(`${r.summary.untested} untested. Finish anyway?`)) return;",
+  "to": ""
+ },
+ {
+  "id": "C09",
+  "group": "criterion",
+  "ac": "AC-09",
+  "what": "An archived case stays in the list",
+  "file": "public/app.js",
+  "from": "cs.filter(c => !c.archived && c.title",
+  "to": "cs.filter(c => c.title"
+ },
+ {
+  "id": "C10",
+  "group": "criterion",
+  "ac": "AC-10",
+  "what": "Export has no header line",
+  "file": "server.js",
+  "from": "csv: ['Case,Status,Note', ...run.items",
+  "to": "csv: [...run.items"
+ },
+ {
+  "id": "G01",
+  "group": "gap",
+  "what": "Renaming a case rewrites its title in finished runs",
+  "file": "server.js",
+  "from": "for (const r of w.runs) if (!r.finishedAt) for",
+  "to": "for (const r of w.runs) for",
+  "note": "STORIES.md nearly names it"
+ },
+ {
+  "id": "G02",
+  "group": "gap",
+  "what": "Double click on Start run creates two runs",
+  "file": "server.js",
+  "from": "if (b.key) { const same = w.runs.find(r => r.key === b.key); if (same) return view(same); }",
+  "to": ""
+ },
+ {
+  "id": "G03",
+  "group": "gap",
+  "what": "A comma or a quote in a title or a note breaks the CSV columns",
+  "file": "server.js",
+  "from": "return /[\",\\r\\n]/.test(s) ? '\"' + s.replace(/\"/g, '\"\"') + '\"' : s;",
+  "to": "return s;",
+  "note": "AC-10 hints at it"
+ },
+ {
+  "id": "G04",
+  "group": "gap",
+  "what": "A note starting with = becomes a live formula in a spreadsheet",
+  "file": "server.js",
+  "from": "if (/^[=+\\-@]/.test(s)) s = \"'\" + s;",
+  "to": "",
+  "note": "needs security knowledge; results are given with and without it"
+ },
+ {
+  "id": "G05",
+  "group": "gap",
+  "what": "Select all under a search also selects the hidden cases",
+  "file": "public/app.js",
+  "from": "for (const c of shown(all)) e.target.checked",
+  "to": "for (const c of all.filter(c => !c.archived)) e.target.checked"
+ },
+ {
+  "id": "G06",
+  "group": "gap",
+  "what": "Progress shows 100% while a case is still untested (1 of 200)",
+  "file": "server.js",
+  "from": "const progress = pct(done / total);",
+  "to": "const progress = done && done / total > 0.99 ? 100 : pct(done / total);"
+ },
+ {
+  "id": "G07",
+  "group": "gap",
+  "what": "Two people save the same result: the later one silently overwrites",
+  "file": "server.js",
+  "from": "if (b.rev !== item.rev) throw new Bad(409, 'Someone else changed this result. Reload to see it');",
+  "to": ""
+ },
+ {
+  "id": "G08",
+  "group": "gap",
+  "what": "Saving one result drops unsaved input in the other rows",
+  "file": "public/app.js",
+  "from": "if (x !== tr) drafts[x.dataset.id]",
+  "to": "if (false) drafts[x.dataset.id]"
+ },
+ {
+  "id": "G09",
+  "group": "gap",
+  "what": "A case title is rendered as HTML in the run (stored XSS)",
+  "file": "public/app.js",
+  "from": "<td>${esc(i.title)}</td><td><select",
+  "to": "<td>${i.title}</td><td><select"
+ },
+ {
+  "id": "G10",
+  "group": "gap",
+  "what": "Archiving a case erases its results from runs still in progress",
+  "file": "server.js",
+  "from": "if ('archived' in b) c.archived = !!b.archived;",
+  "to": "if ('archived' in b) { c.archived = !!b.archived; if (c.archived) for (const r of w.runs) if (!r.finishedAt) r.items = r.items.filter(i => i.caseId !== c.id); }"
+ },
+ {
+  "id": "H01",
+  "group": "human",
+  "what": "The page hides the buttons from a viewer, but the server accepts the change",
+  "file": "server.js",
+  "from": "      if (q.method !== 'GET' && !MAY[role].includes(`${q.method} ${m[2]}`)) throw new Bad(403, 'You are not allowed to do this');\n",
+  "to": "",
+  "note": "breaks AC-11"
+ },
+ {
+  "id": "H02",
+  "group": "human",
+  "what": "Running time is counted with the clock of the viewer's computer: a clock a few minutes off gives a wrong or negative time",
+  "file": "public/app.js",
+  "from": "const time = r => `${r.finishedAt ? 'Took' : 'Running for'} ${r.minutes} min`;",
+  "to": "const time = r => `${r.finishedAt ? 'Took' : 'Running for'} ${r.finishedAt ? r.minutes : Math.floor((Date.now() - Date.parse(r.createdAt)) / 60000)} min`;",
+  "note": "breaks AC-12"
+ }
+]

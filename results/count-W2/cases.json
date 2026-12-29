@@ -1,0 +1,1243 @@
+[
+ {
+  "itemId": "f8c597b2-7276-429d-a2c6-fb6dba8f7d81",
+  "title": "Cases selected under different searches all go into the run",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases \"Login\", \"Export\" and \"Logout\"",
+   "Type \"login\" in Search and select Login",
+   "Type \"export\" in Search and select Export; check that \"2 selected\" is shown",
+   "Without clearing Search, type the run name \"Picked\" and press \"Start run\""
+  ],
+  "expected": "The run \"Picked\" holds exactly Login and Export",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-03, AC-04"
+  },
+  "rationale": "Login is hidden when the run starts; dropping it would leave a gap in the testing"
+ },
+ {
+  "itemId": "f5140d3f-1c0d-4f91-ac27-a7443d96856d",
+  "title": "The CSV of a finished run has the header and one correct line per case",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases: Pay, \"fast\" checkout (with the comma and the double quotes), Übersicht öffnen, Logout",
+   "Select all three and start the run \"Export\"",
+   "Save the first case as failed with the note: Shows \"Error 5\", then hangs",
+   "Save \"Übersicht öffnen\" as blocked without a note and leave Logout untested",
+   "Press \"Finish run\", accept the confirmation, then press \"Export CSV\""
+  ],
+  "expected": "The file, read as UTF-8, has exactly these 4 lines:\nCase,Status,Note\n\"Pay, \"\"fast\"\" checkout\",failed,\"Shows \"\"Error 5\"\", then hangs\"\nÜbersicht öffnen,blocked,\nLogout,untested,",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-10"
+  },
+  "rationale": "Commas and quotes shift the columns when they are not escaped; untested cases need a line too"
+ },
+ {
+  "itemId": "ec7a453e-a147-4c1d-8805-90b11b66c2a8",
+  "title": "The CSV holds saved results only",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1, select both and start the run \"Partial\"",
+   "Save A1 as passed and check that the summary shows \"Passed 1\"",
+   "Set B1 to blocked and type the note \"draft\", but do not save",
+   "Press \"Export CSV\""
+  ],
+  "expected": "The file has the lines \"Case,Status,Note\", \"A1,passed,\" and \"B1,untested,\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "low",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-10"
+  },
+  "rationale": "Also covers the export of a run in progress"
+ },
+ {
+  "itemId": "eb1c2229-9785-4747-b19c-0c64d75f2fee",
+  "title": "Search treats special characters as plain text",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases \"a.b\", \"axb\" and \"100% done\"",
+   "Type \"a.b\" in Search and check that only \"a.b\" is shown",
+   "Type \"%\" in Search and check that only \"100% done\" is shown",
+   "Type \"(\" in Search"
+  ],
+  "expected": "The list reads \"No cases\" and no error is shown",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "low",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-03"
+  },
+  "rationale": "A search built on patterns would find too much or fail on the bracket"
+ },
+ {
+  "itemId": "e7a59ebd-801e-4c57-8004-f7b5fb7f06e5",
+  "title": "Two workspaces do not share cases or runs",
+  "preconditions": null,
+  "steps": [
+   "Open a new empty workspace as Anna, add the case \"Login\", select it and start the run \"Mine\"",
+   "Open a second workspace with another new name and check that Cases reads \"No cases\" and Runs reads \"No runs\"",
+   "In the second workspace add the case \"Login\" and check that it is accepted, then add \"Pay\"",
+   "Open the first workspace again and open Cases"
+  ],
+  "expected": "The first workspace holds only \"Login\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md introduction"
+  },
+  "rationale": "Checks both directions, and that titles are unique per workspace only"
+ },
+ {
+  "itemId": "dde19ac3-5166-4624-90eb-c8c19be00b73",
+  "title": "Confirming finishes a run with untested cases and locks its results",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1",
+   "Select both, start the run \"Release\" and save A1 as passed",
+   "Press \"Finish run\" and accept the confirmation",
+   "Check that the run reads \"Finished\"",
+   "Reload the page"
+  ],
+  "expected": "The run still reads \"Finished\"; the status, the note and the Save button of A1 and B1 and the \"Finish run\" button are all disabled",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-08"
+  },
+  "rationale": "The main path of AC-08; the reload shows that the state was stored"
+ },
+ {
+  "itemId": "da7ed121-ec4c-4847-b565-b1dc42acf63c",
+  "title": "Saving one row keeps the unsaved status and note of another row",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1",
+   "Select both and start the run \"Drafts\"",
+   "Set B1 to blocked and type the note \"waiting for data\", but do not save it",
+   "Save A1 as passed and check that the summary shows \"Passed 1\""
+  ],
+  "expected": "B1 still shows blocked and the note \"waiting for data\", and the summary shows \"Blocked 0 · Untested 1\"",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "high",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, run page)"
+  },
+  "rationale": "The page redraws after a save; losing typed notes costs testers their work"
+ },
+ {
+  "itemId": "d70fa504-d4b7-4281-ab4f-d8da7c2e2b7b",
+  "title": "A case archived in another tab does not get into a new run",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1",
+   "Open the workspace in a second tab and select A1 and B1 there",
+   "In the first tab press Archive on A1 and check that it left the list",
+   "In the second tab, without reloading, type the run name \"After archive\" and press \"Start run\""
+  ],
+  "expected": "The run \"After archive\" opens with B1 only",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-09"
+  },
+  "rationale": "The old page still offers the archived case, so the server must leave it out"
+ },
+ {
+  "itemId": "d3b1b3f6-a933-47af-b593-257b5c28919a",
+  "title": "A run without a name is refused, also when the name is only spaces",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1 and select it",
+   "Leave the run name empty and press \"Start run\"; check that the message \"Run name is required\" is shown",
+   "Type three spaces as the run name and press \"Start run\"; check that the same message is shown",
+   "Open Runs"
+  ],
+  "expected": "The list reads \"No runs\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-04"
+  },
+  "rationale": "The Runs list shows that nothing was created behind the message"
+ },
+ {
+  "itemId": "ca429ff5-a4a2-446f-b43b-5a0315bc8a5a",
+  "title": "The server refuses Tom everything except saving results",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace as Anna, add A1 and B1 and start the run \"Team\" with both",
+   "Open two more tabs as Anna: the case list and the run \"Team\". Do not reload them",
+   "In the first tab switch to Tom",
+   "In the old case list try to add the case X, rename A1 to Y, archive A1, then select A1 and start the run Z; after each try check for \"You are not allowed to do this\"",
+   "In the old run tab press \"Finish run\", accept, and check for the same message",
+   "Reload the first tab, then open Runs and Cases"
+  ],
+  "expected": "\"Team\" is in progress and is the only run, and the case list holds exactly A1 and B1",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-11"
+  },
+  "rationale": "The old tabs still show the lead's buttons, so only the server can refuse"
+ },
+ {
+  "itemId": "c5ab7bd6-dec4-4d24-8edd-3d8bb8de1537",
+  "title": "The note of a saved failed case cannot be removed",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Select it and start the run \"Keep note\"",
+   "Save A1 as failed with the note \"Boom\" and check that the summary shows \"Failed 1\"",
+   "Clear the note of A1, leave the status failed and press Save",
+   "Check that the message \"Add a note to a failed case\" is shown",
+   "Reload the page"
+  ],
+  "expected": "A1 is still failed with the note \"Boom\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-05"
+  },
+  "rationale": "The rule must hold when a result is edited, not only on the first save"
+ },
+ {
+  "itemId": "c141201b-097f-47a2-a33f-9b06cff791f8",
+  "title": "Tom sees no controls for managing cases or runs",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it and start the run \"Team\"",
+   "Switch \"Signed in as\" to Tom and check that \"Finish run\" is disabled",
+   "Open Cases"
+  ],
+  "expected": "A1 is listed, but \"Add case\", \"Start run\", Rename and Archive are not shown",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-11"
+  },
+  "rationale": "The tester's row of the role table, as the page shows it"
+ },
+ {
+  "itemId": "c0bef232-f8cd-4445-a90f-6d98f7247d4d",
+  "title": "Archiving a case keeps its result in existing runs",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1, select both and start the run \"Before\"",
+   "Save A1 as passed and check that the summary shows \"Passed 1\"",
+   "Open Cases and press Archive on A1",
+   "Open Runs and open \"Before\""
+  ],
+  "expected": "The run still lists A1 as passed, and the summary reads \"Progress 50% · Pass rate 100% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-09"
+  },
+  "rationale": "AC-09 limits only the list and new runs; old numbers must not change"
+ },
+ {
+  "itemId": "c01d5bda-9a9d-4e7b-9411-03772a5272e8",
+  "title": "Adding a title that differs only in letter case or outer spaces is refused",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case \"Login works\"",
+   "Type \" LOGIN Works \" as the title, choose the priority high and press \"Add case\""
+  ],
+  "expected": "The message \"A case with this title already exists\" is shown and the list holds only \"Login works\" with the priority medium",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-02"
+  },
+  "rationale": "Covers letter case and trimming in the comparison, and that the existing case is not changed"
+ },
+ {
+  "itemId": "bf4a36f7-808e-4329-b32f-084a30a2d0b3",
+  "title": "A finished run keeps showing how long it took",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it and start the run \"Stopped clock\"",
+   "Save A1 as passed",
+   "When the run shows \"Running for 1 min\", press \"Finish run\" at once and check that it shows \"Took 1 min\"",
+   "Wait 65 seconds and reload the page"
+  ],
+  "expected": "The run still shows \"Took 1 min\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-12"
+  },
+  "rationale": "A time counted up to now instead of up to the finish would show 2; takes about 2.5 minutes"
+ },
+ {
+  "itemId": "bf486b35-0bc8-4fd5-87ab-b5d516837fdf",
+  "title": "A run without selected cases is refused and the name stays",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1 and do not select it",
+   "Type the run name \"Nightly\" and press \"Start run\"",
+   "Check that the message \"Select at least one case\" is shown and the run name still reads \"Nightly\"",
+   "Open Runs"
+  ],
+  "expected": "The list reads \"No runs\"",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-04"
+  },
+  "rationale": "An empty run would have no progress to compute"
+ },
+ {
+  "itemId": "b6b2b1d0-c655-4b4f-b27d-7454774bcf2d",
+  "title": "A result saved by Tom is seen by Anna",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it and start the run \"Team\"",
+   "Switch \"Signed in as\" to Tom",
+   "Save A1 as failed with the note \"Tom's note\" and check that the summary shows \"Failed 1\"",
+   "Switch \"Signed in as\" to Anna and reload the page"
+  ],
+  "expected": "A1 is failed with the note \"Tom's note\", and \"Finish run\" is enabled",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-11"
+  },
+  "rationale": "Saving results is the one thing a tester must be able to do; the apostrophe also checks the note"
+ },
+ {
+  "itemId": "aa2cf6aa-91be-4ddb-868c-0165929ea8ad",
+  "title": "Letter case is ignored for non-English letters in duplicates and search",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case \"Übersicht öffnen\" and the case \"Logout\"",
+   "Add the case \"ÜBERSICHT ÖFFNEN\" and check that the message \"A case with this title already exists\" is shown",
+   "Type \"ÖFF\" in Search"
+  ],
+  "expected": "The list shows exactly one case, \"Übersicht öffnen\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "low",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-02, AC-03"
+  },
+  "rationale": "Comparisons limited to a-z fail only for these letters"
+ },
+ {
+  "itemId": "a9d60683-bb78-4a4c-94fa-6671bdabc3b5",
+  "title": "A new run opens with exactly the selected cases, all untested",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1, B1 and C1",
+   "Select A1 and C1 and check that \"2 selected\" is shown",
+   "Type the run name \"Smoke\" and press \"Start run\""
+  ],
+  "expected": "The run \"Smoke\" opens \"In progress\" with A1 and C1 only, both untested with empty notes; the summary reads \"Progress 0% · Pass rate n/a · Passed 0 · Failed 0 · Blocked 0 · Untested 2\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-04, AC-07"
+  },
+  "rationale": "The main path of AC-04, with one case left out in the middle"
+ },
+ {
+  "itemId": "a376fd6d-3aa4-4b8d-aa3c-b342f1edfcaf",
+  "title": "An empty title and a title of spaces are refused",
+  "preconditions": null,
+  "steps": [
+   "Open a new empty workspace as Anna",
+   "Leave the title empty and press \"Add case\"; check that the message \"Title is required\" is shown",
+   "Add the case \"Temp\" and check that the message is gone",
+   "Type three spaces as the title and press \"Add case\""
+  ],
+  "expected": "The message \"Title is required\" is shown again and the list holds only \"Temp\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-01"
+  },
+  "rationale": "Spaces do not count, so both titles are empty; the valid case between them clears the first message"
+ },
+ {
+  "itemId": "9d0b62c0-f531-4cee-9047-5e4afaf78b8a",
+  "title": "Renaming to an empty or an 81-character title is refused",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case Alpha",
+   "Press Rename on Alpha, enter three spaces and confirm; check that the message \"Title is required\" is shown",
+   "Press Rename on Alpha, enter 81 times the letter g and confirm; check that the message \"Title is too long\" is shown",
+   "Reload the page"
+  ],
+  "expected": "The case is still named Alpha",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-01"
+  },
+  "rationale": "The title rules must also hold for a rename"
+ },
+ {
+  "itemId": "9bdf0d7b-41d4-49e5-89eb-f25ee2395fbc",
+  "title": "The chosen person stays after a reload",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Switch \"Signed in as\" to Vera",
+   "Reload the page"
+  ],
+  "expected": "\"Signed in as\" shows Vera, and \"Add case\" is not shown",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-11"
+  },
+  "rationale": "Falling back to Anna would silently give a viewer all rights"
+ },
+ {
+  "itemId": "9a0ecc7e-280c-485b-9828-32b6795dbca9",
+  "title": "Results of the same case in two runs are independent",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case Login",
+   "Select it, start the run \"First\" and save Login as passed",
+   "Open Cases, select Login again and start the run \"Second\"",
+   "Check that Login is untested in \"Second\", then save it as failed with the note \"Broken now\"",
+   "Open Runs and open \"First\""
+  ],
+  "expected": "In \"First\" the case Login is still passed and the summary shows \"Passed 1 · Failed 0\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-04"
+  },
+  "rationale": "A result stored on the case instead of the run would rewrite the history"
+ },
+ {
+  "itemId": "96a0da0d-ce73-4a96-930e-15f3c6a111f2",
+  "title": "The running time counts whole minutes and updates by itself",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it and start the run \"Clock\"",
+   "Check that the run shows \"Running for 0 min\"",
+   "Wait until 50 seconds after the start and check that it still shows \"Running for 0 min\"",
+   "Without reloading, wait until 75 seconds after the start"
+  ],
+  "expected": "The run shows \"Running for 1 min\"",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-12"
+  },
+  "rationale": "At 50 seconds a rounded value would already be 1; takes about 75 seconds of real time"
+ },
+ {
+  "itemId": "95384731-fe7e-4b5e-8d26-7d69a7fc4cd8",
+  "title": "The exported CSV opens correctly in a spreadsheet program",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases: Pay, \"fast\" checkout and Übersicht öffnen",
+   "Start a run with both and save the first case as failed with the note: Error 5, then hangs",
+   "Press \"Export CSV\" and open the file in the spreadsheet program your team uses (Excel, LibreOffice or Google Sheets)"
+  ],
+  "expected": "The sheet has 3 columns and 3 rows; commas and quotes stay inside their cells, and Ü and ö are readable",
+  "execution": "manual",
+  "technique": "checklist",
+  "priority": "low",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-10"
+  },
+  "rationale": "The program decides how it reads the encoding; this cannot be seen in the browser"
+ },
+ {
+  "itemId": "922b1ff2-8f5d-4e6b-bbe0-0a4b41f8767e",
+  "title": "Renaming to the title of another active case is refused",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases Alpha and Beta",
+   "Press Rename on Beta and enter \"ALPHA\"",
+   "Check that the message \"A case with this title already exists\" is shown",
+   "Reload the page"
+  ],
+  "expected": "The list holds Alpha and Beta, unchanged",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-02"
+  },
+  "rationale": "Rename is the second way to a duplicate and is easy to forget"
+ },
+ {
+  "itemId": "8e106d6e-1d5a-46d9-a21c-4f93e67958bd",
+  "title": "A run name of 61 characters is refused and the selection stays",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1 and select it",
+   "Type 61 times the letter r as the run name and press \"Start run\"",
+   "Check that the message \"Run name is too long\" is shown and A1 is still selected",
+   "Open Runs"
+  ],
+  "expected": "The list reads \"No runs\"",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-04"
+  },
+  "rationale": "The message is not in ACCEPTANCE.md; a question in this mission asks if it is right"
+ },
+ {
+  "itemId": "8c13b7b0-b4df-45ca-8461-60fa3df73d97",
+  "title": "A result saved by someone else is not overwritten from an old page",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it and start the run \"Two people\"",
+   "Open the same run in a second tab and wait until A1 is shown",
+   "In the first tab save A1 as failed with the note \"Seen on staging\"",
+   "In the second tab, without reloading, save A1 as passed",
+   "Check that the second tab shows \"Someone else changed this result. Reload to see it\"",
+   "Reload the second tab"
+  ],
+  "expected": "A1 is failed with the note \"Seen on staging\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, run page)"
+  },
+  "rationale": "Two testers in one run is normal use; a silent overwrite hides a failure"
+ },
+ {
+  "itemId": "8ad18ba2-d12d-4101-aab0-d8720f91b914",
+  "title": "A double click on Start run creates one run",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1 and select it",
+   "Type the run name \"Once\"",
+   "Delay the answer to the start request by half a second, then double-click \"Start run\"",
+   "Wait until the run \"Once\" is open and both answers have arrived, then open Runs"
+  ],
+  "expected": "The list holds exactly one run named \"Once\"",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, case list)"
+  },
+  "rationale": "A slow answer invites a second click; two runs with one name split the results"
+ },
+ {
+  "itemId": "852ef7c6-a801-4dbf-884e-a81233fc43ed",
+  "title": "A run can be done with the keyboard and a screen reader",
+  "preconditions": null,
+  "steps": [
+   "Turn on a screen reader (for example NVDA or VoiceOver) and open a new empty workspace as Anna. Do not use the mouse",
+   "Add a case, try to add it again, select it and start a run",
+   "Save the case as failed without a note, then with a note, and finish the run"
+  ],
+  "expected": "Every step works from the keyboard with a visible focus; each field and button is read with its name, and each error message is read out when it appears",
+  "execution": "manual",
+  "technique": "checklist",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, all pages)"
+  },
+  "rationale": "What a screen reader says must be judged by a person"
+ },
+ {
+  "itemId": "7f874e74-49a4-423d-be84-9c6eca5d904c",
+  "title": "Select all takes only the cases the search shows",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases \"Login ok\", \"Login wrong\" and \"Export\"",
+   "Type \"login\" in Search and tick \"Select all\"",
+   "Check that \"2 selected\" is shown",
+   "Clear Search"
+  ],
+  "expected": "\"Login ok\" and \"Login wrong\" are selected, \"Export\" is not, and \"2 selected\" is still shown",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, case list)"
+  },
+  "rationale": "Hidden cases must not enter a run without the user seeing it"
+ },
+ {
+  "itemId": "781288fd-569e-4b97-9b28-fdd2577fbb2f",
+  "title": "Titles of 1 and 80 characters are accepted, outer spaces not counted",
+  "preconditions": null,
+  "steps": [
+   "Open a new empty workspace as Anna",
+   "Add a case with the title \"Q\"",
+   "Add a case whose title is a space, 80 times the letter x and a space"
+  ],
+  "expected": "Both cases are in the list, the second with exactly 80 letters x, and no error is shown",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-01"
+  },
+  "rationale": "Both ends of the allowed length; the 82 typed characters show that trimming comes before counting"
+ },
+ {
+  "itemId": "76488ede-8597-43eb-b35f-1b2302fe3e59",
+  "title": "A duplicate is refused when the other case was added from another tab",
+  "preconditions": null,
+  "steps": [
+   "Open a new empty workspace as Anna in two tabs",
+   "In the first tab add the case \"Refund\"",
+   "In the second tab, without reloading, add the case \"refund\"",
+   "Check that the second tab shows \"A case with this title already exists\"",
+   "Reload the second tab"
+  ],
+  "expected": "The list holds only \"Refund\"",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-02"
+  },
+  "rationale": "The second page does not know the new title, so the server must compare"
+ },
+ {
+  "itemId": "701a28c1-4e60-4d84-b9dd-db6d901777ff",
+  "title": "A note being typed stays while the running time refreshes",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Select it and start the run \"Typing\"",
+   "Type \"half a sentence\" in the note of A1 and do not save",
+   "Wait 11 seconds without touching the page"
+  ],
+  "expected": "The note of A1 still holds \"half a sentence\" and the cursor is still in it",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, run page)"
+  },
+  "rationale": "The page refreshes the time every 5 seconds; 11 seconds cover two refreshes"
+ },
+ {
+  "itemId": "6fff3dcd-e019-4a48-b760-f88bb2c71492",
+  "title": "Text that looks like a formula is made harmless in the CSV",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case \"=1+1\"",
+   "Select it, start the run \"Formula\" and save the case as passed with the note \"@x\"",
+   "Press \"Export CSV\""
+  ],
+  "expected": "The second line of the file is '=1+1,passed,'@x with an apostrophe before = and before @",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, Export CSV)"
+  },
+  "rationale": "Not in ACCEPTANCE.md: a question in this mission asks if it is intended. A spreadsheet could run the text"
+ },
+ {
+  "itemId": "6e37d161-5940-4688-a502-f50a045acd05",
+  "title": "Progress and pass rate count passed, failed, blocked and untested cases correctly",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1, B1, C1 and D1",
+   "Select all four and start the run \"Mix\"",
+   "Save A1 as failed with the note \"No error shown\"",
+   "Save B1 as blocked",
+   "Save C1 as passed"
+  ],
+  "expected": "The summary reads \"Progress 75% · Pass rate 33.3% · Passed 1 · Failed 1 · Blocked 1 · Untested 1\"",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-06, AC-07"
+  },
+  "rationale": "All four statuses at once: leaving any of them out of either formula changes a number"
+ },
+ {
+  "itemId": "626a8aa3-d96c-4cae-ab06-fe82c21ed0fb",
+  "title": "Setting the only result back to untested returns progress to 0% and pass rate to n/a",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Select it and start the run \"Undo\"",
+   "Save A1 as passed and check that the summary shows \"Passed 1\"",
+   "Save A1 as untested"
+  ],
+  "expected": "The summary reads \"Progress 0% · Pass rate n/a · Passed 0 · Failed 0 · Blocked 0 · Untested 1\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-06, AC-07"
+  },
+  "rationale": "The numbers must follow a correction, not only the first save"
+ },
+ {
+  "itemId": "60a40fdb-6251-4901-8aab-2f1158c7a146",
+  "title": "A title of 81 characters is refused and the typed text stays",
+  "preconditions": null,
+  "steps": [
+   "Open a new empty workspace as Anna",
+   "Type 81 times the letter x as the title",
+   "Press \"Add case\""
+  ],
+  "expected": "The message \"Title is too long\" is shown, the list still reads \"No cases\", and the title field still holds the 81 characters",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-01"
+  },
+  "rationale": "The first refused length; keeping the text lets the user shorten it"
+ },
+ {
+  "itemId": "5ce97a81-71b2-4291-ab2e-d86113726387",
+  "title": "The time of a run longer than an hour is shown in whole minutes",
+  "preconditions": null,
+  "steps": [
+   "Open a run that was started more than one hour ago and is still in progress, and note its start time (for example, start one and come back after 75 minutes)",
+   "Compare the shown time with the time passed since the start",
+   "Finish the run and compare the shown time again"
+  ],
+  "expected": "Both times are the full minutes since the start, for example \"Running for 75 min\" and \"Took 75 min\", without hours or decimals",
+  "execution": "manual",
+  "technique": "boundary-value",
+  "priority": "low",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-12"
+  },
+  "rationale": "The server sets the time, so a browser test would have to wait more than an hour"
+ },
+ {
+  "itemId": "5ad6862d-1f6a-4b22-854e-846004502962",
+  "title": "A case can be renamed to its own title in other letter case",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case \"login page\"",
+   "Press Rename on it and enter \"Login Page\"",
+   "Reload the page"
+  ],
+  "expected": "The list holds one case with the title \"Login Page\" and no error is shown",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-02"
+  },
+  "rationale": "AC-02 speaks of another case; a check that includes the case itself would block fixing a typo"
+ },
+ {
+  "itemId": "57508c91-6928-4b86-a1e3-8fc606cbbe62",
+  "title": "The Runs list shows the same progress, pass rate and state as the run",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1, B1 and C1",
+   "Select all three and start the run \"Totals\"",
+   "Save A1 as passed, B1 as passed and C1 as blocked",
+   "Check that the summary of the run reads \"Progress 100% · Pass rate 66.7%\" at the start",
+   "Open Runs"
+  ],
+  "expected": "The row \"Totals\" shows progress 100%, pass rate 66.7% and the state \"In progress\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-06, AC-07, AC-08"
+  },
+  "rationale": "The list is where people compare runs; all results in does not mean finished"
+ },
+ {
+  "itemId": "568799b5-2fd7-4a6f-927d-3f2aa8b13d17",
+  "title": "Cancelling the rename dialog changes nothing",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case Alpha",
+   "Press Rename on Alpha and cancel the dialog",
+   "Reload the page"
+  ],
+  "expected": "The case is still named Alpha and no error is shown",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "low",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, case list)"
+  },
+  "rationale": "A cancelled dialog could be read as an empty title or as the text null"
+ },
+ {
+  "itemId": "4f52248a-be05-4a31-ba4a-b72f3c025bff",
+  "title": "A new case is added with a trimmed title and the chosen priority",
+  "preconditions": null,
+  "steps": [
+   "Open a new empty workspace as Anna and check that the list reads \"No cases\"",
+   "Type \"  Checkout by card  \" (two spaces on each side) as the title and choose the priority high",
+   "Press \"Add case\"",
+   "Reload the page"
+  ],
+  "expected": "The list has exactly one case, with the title \"Checkout by card\" without outer spaces and the priority high",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-01"
+  },
+  "rationale": "The main path of AC-01; high is not the preselected value, so an ignored choice shows"
+ },
+ {
+  "itemId": "4e1bfd3a-f0ea-41d4-831a-63b6422f9afb",
+  "title": "HTML in a title, a run name and a note is shown as plain text",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case <b>bold</b>",
+   "Select it and start a run named <i>run</i>",
+   "Save the case as blocked with the note \"><img src=x>",
+   "Reload the page and check that the case title, the heading and the note show the typed characters, with no bold or italic text and no image",
+   "Open Runs"
+  ],
+  "expected": "The list shows the run name as the text <i>run</i>, not in italics",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, all pages)"
+  },
+  "rationale": "Text that is run as HTML would let one user change the page of another"
+ },
+ {
+  "itemId": "47b0fd0f-39dc-4011-85d6-ff0f6c807dba",
+  "title": "The server refuses Vera every change, also saving a result",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace as Anna, add A1 and B1 and start the run \"Team\" with both",
+   "Open two more tabs as Anna: the case list and the run \"Team\". Do not reload them",
+   "In the first tab switch to Vera",
+   "In the old case list try to add the case X, rename A1 to Y, archive A1, then select A1 and start the run Z; after each try check for \"You are not allowed to do this\"",
+   "In the old run tab press \"Finish run\" and accept, then save A1 as passed; check for the same message each time",
+   "Reload the first tab, then open Runs and Cases"
+  ],
+  "expected": "\"Team\" is in progress with 2 untested cases and is the only run, and the case list holds exactly A1 and B1",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-11"
+  },
+  "rationale": "The old tabs still show the lead's buttons, so only the server can refuse"
+ },
+ {
+  "itemId": "46b519a1-5b1a-458d-b352-11c8766f0899",
+  "title": "A note of spaces only does not count as a note for a failed case",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Select it and start the run \"Blank note\"",
+   "Set the status of A1 to failed, type three spaces as the note and press Save"
+  ],
+  "expected": "The message \"Add a note to a failed case\" is shown and the summary still shows \"Untested 1\"",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-05"
+  },
+  "rationale": "A blank note explains nothing; a check for an empty text alone would let it through"
+ },
+ {
+  "itemId": "447d1ffd-f9a1-4549-b435-f91abe145741",
+  "title": "Declining the confirmation leaves the run in progress",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1",
+   "Select both, start the run \"Not yet\" and save A1 as passed",
+   "Press \"Finish run\" and check that a confirmation says 1 case is untested",
+   "Decline the confirmation",
+   "Reload the page"
+  ],
+  "expected": "The run reads \"In progress\" and B1 can still be saved as passed",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-08"
+  },
+  "rationale": "Finishing cannot be undone, so the confirmation must really stop it"
+ },
+ {
+  "itemId": "40dfd007-0ac3-4be1-b679-d12591c15cf2",
+  "title": "Vera can look at cases and runs but change nothing",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it, start the run \"Team\" and save A1 as passed",
+   "Switch \"Signed in as\" to Vera",
+   "Check that A1 is shown as passed and that its status, its note, its Save button and \"Finish run\" are disabled",
+   "Open Cases"
+  ],
+  "expected": "A1 is listed, but \"Add case\", \"Start run\", Rename and Archive are not shown",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-11"
+  },
+  "rationale": "The viewer's row of the role table, as the page shows it"
+ },
+ {
+  "itemId": "3f99b137-ffa0-46b7-8721-7da3d3b2035a",
+  "title": "A run name of 60 characters is accepted, outer spaces not counted",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1 and select it",
+   "Type a space, 60 times the letter r and a space as the run name",
+   "Press \"Start run\""
+  ],
+  "expected": "The run opens and its heading is exactly 60 letters r",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "low",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-04"
+  },
+  "rationale": "The longest allowed run name"
+ },
+ {
+  "itemId": "399906ab-1a69-4d45-929f-ecf6c6495891",
+  "title": "Pass rate ignores untested cases",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1, B1 and C1",
+   "Select all three and start the run \"One passed\"",
+   "Save A1 as passed"
+  ],
+  "expected": "The summary reads \"Progress 33.3% · Pass rate 100% · Passed 1 · Failed 0 · Blocked 0 · Untested 2\"",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-07"
+  },
+  "rationale": "Catches a pass rate divided by all cases of the run"
+ },
+ {
+  "itemId": "3836ece5-c177-43e3-9aec-aa8092c84274",
+  "title": "Vera can export a run",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it, start the run \"Team\" and save A1 as passed",
+   "Switch \"Signed in as\" to Vera",
+   "Press \"Export CSV\""
+  ],
+  "expected": "A CSV file is downloaded with the lines \"Case,Status,Note\" and \"A1,passed,\"",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-10, AC-11"
+  },
+  "rationale": "Export is the one action a viewer has"
+ },
+ {
+  "itemId": "27c5fd03-f259-42e6-9bbd-cc9a4815d9a2",
+  "title": "A finished run refuses a result from a page opened before the finish",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1, select both and start the run \"Closed\"",
+   "Open the same run in a second tab and wait until the results are shown",
+   "In the first tab press \"Finish run\" and accept the confirmation; check that it reads \"Finished\"",
+   "In the second tab, without reloading, save B1 as passed",
+   "Check that the second tab shows \"This run is finished\"",
+   "Reload the second tab"
+  ],
+  "expected": "B1 is untested and the summary shows \"Passed 0 · Failed 0 · Blocked 0 · Untested 2\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-08"
+  },
+  "rationale": "Disabled fields protect only the page that knows about the finish; the server must refuse too"
+ },
+ {
+  "itemId": "251949ed-430c-4bab-a002-27193ae69ca5",
+  "title": "A run with only blocked results has a pass rate of 0%, not n/a",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Select it and start the run \"Blocked only\"",
+   "Save A1 as blocked with an empty note"
+  ],
+  "expected": "The result is saved without an error and the summary reads \"Progress 100% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 0\"",
+  "execution": "auto",
+  "technique": "boundary-value",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-06, AC-07"
+  },
+  "rationale": "Zero passed is different from no results; blocked needs no note"
+ },
+ {
+  "itemId": "1f19570f-01bd-41dd-9f84-d548add27c47",
+  "title": "A finished run keeps the case title it was finished with",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case \"Pay by card\"",
+   "Select it, start the run \"History\", save the case as passed and press \"Finish run\"",
+   "Check that the run reads \"Finished\"",
+   "Open Cases and rename the case to \"Pay by phone\"",
+   "Open Runs, open \"History\" and reload the page"
+  ],
+  "expected": "The finished run lists the case as \"Pay by card\"",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "low",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, run page)"
+  },
+  "rationale": "Not in ACCEPTANCE.md: a question in this mission asks if it is intended. Reject the case if it is not"
+ },
+ {
+  "itemId": "1e9703ef-dbe7-4524-b4b1-dd23ec40a6b6",
+  "title": "Failed without a note is refused and not saved",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1",
+   "Select it and start the run \"No note\"",
+   "Set the status of A1 to failed, leave the note empty and press Save",
+   "Check that the message \"Add a note to a failed case\" is shown",
+   "Reload the page"
+  ],
+  "expected": "A1 is untested and the summary shows \"Failed 0\" and \"Untested 1\"",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-05"
+  },
+  "rationale": "The reload shows whether the result was really not saved"
+ },
+ {
+  "itemId": "143f907a-08a1-40f4-ad36-54a738855208",
+  "title": "Pressing Start run again after a lost answer does not create a second run",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the case A1, select it and type the run name \"Retry\"",
+   "Let the first start request reach the server, but drop its answer in the browser",
+   "Press \"Start run\" and check that an error message is shown",
+   "Press \"Start run\" again and wait until the run \"Retry\" is open",
+   "Open Runs"
+  ],
+  "expected": "The list holds exactly one run named \"Retry\"",
+  "execution": "auto",
+  "technique": "error-guessing",
+  "priority": "medium",
+  "source": {
+   "kind": "url",
+   "value": "http://localhost:4502 (observed, case list)"
+  },
+  "rationale": "On a bad connection the user cannot know that the first run exists"
+ },
+ {
+  "itemId": "13a6f279-d568-46fc-81f4-2147801cedd9",
+  "title": "A saved result and note are there for another person in another browser",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1",
+   "Select both and start the run \"Shared\"",
+   "Save A1 as failed with the note \"Error 500 after Pay\"",
+   "Open the same workspace in a second browser session without shared cookies",
+   "Open Runs there and open \"Shared\""
+  ],
+  "expected": "In the second browser A1 is failed with the note \"Error 500 after Pay\", and B1 is untested",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md introduction, AC-05"
+  },
+  "rationale": "A result kept only in the page would look saved and be lost"
+ },
+ {
+  "itemId": "11b21c1c-d505-4a94-883f-f48425c0a983",
+  "title": "A valid rename is trimmed and kept after a reload",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases Alpha and Beta",
+   "Press Rename on Beta; check that the dialog offers the current title \"Beta\"",
+   "Enter \"  Gamma \" and confirm",
+   "Reload the page"
+  ],
+  "expected": "The list holds Alpha and Gamma; Beta is gone and Gamma has no outer spaces",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-01, AC-02"
+  },
+  "rationale": "The main path of rename"
+ },
+ {
+  "itemId": "10e09843-41dc-49bc-b362-05e3efadde99",
+  "title": "Search finds text anywhere in the title, ignoring letter case",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases \"Login ok\", \"Wrong login\", \"Export\" and \"Logout\"",
+   "Type \"LOGIN\" in Search and check that exactly \"Login ok\" and \"Wrong login\" are shown",
+   "Type \"zzz\" in Search and check that the list reads \"No cases\"",
+   "Clear Search"
+  ],
+  "expected": "All four cases are shown again",
+  "execution": "auto",
+  "technique": "equivalence-partitioning",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-03"
+  },
+  "rationale": "A match at the start, a match at the end, no match and the way back"
+ },
+ {
+  "itemId": "0c5214a8-7d3e-4571-84d1-ddfd8d4d0cbf",
+  "title": "No confirmation when every case has a result",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases A1 and B1",
+   "Select both, start the run \"Complete\", save A1 as passed and B1 as blocked",
+   "Press \"Finish run\""
+  ],
+  "expected": "No confirmation appears and the run reads \"Finished\"",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-08"
+  },
+  "rationale": "A blocked case is not untested, so it must not trigger the confirmation"
+ },
+ {
+  "itemId": "0294902c-44ed-40da-8b0c-a72b21d4923d",
+  "title": "An archived case leaves the list and the search",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases \"Login ok\" and \"Login wrong\"",
+   "Select \"Login ok\", then press Archive on it",
+   "Check that only \"Login wrong\" is listed and \"0 selected\" is shown",
+   "Reload the page and type \"login\" in Search"
+  ],
+  "expected": "Only \"Login wrong\" is shown",
+  "execution": "auto",
+  "technique": "state-transition",
+  "priority": "high",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-03, AC-09"
+  },
+  "rationale": "Also shows that the archived case leaves the selection"
+ },
+ {
+  "itemId": "014b76a7-f866-4b96-a531-9340a7921d7c",
+  "title": "The title of an archived case can be used again",
+  "preconditions": null,
+  "steps": [
+   "In a new empty workspace, signed in as Anna, add the cases Login and Pay",
+   "Press Archive on Login and check that it left the list",
+   "Add the case \"login\""
+  ],
+  "expected": "The list holds Pay and login, and no error is shown",
+  "execution": "auto",
+  "technique": "decision-table",
+  "priority": "medium",
+  "source": {
+   "kind": "requirement",
+   "value": "ACCEPTANCE.md AC-02"
+  },
+  "rationale": "AC-02 compares with active cases only"
+ }
+]

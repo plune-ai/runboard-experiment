@@ -1,0 +1,32 @@
+▸ Automating the case results/count-W2/casefiles/ffa51cc1-757f-4202-a1ca-b8dec31db1be.md from /tmp/auto-count-W2-MQIZ/repo/runs/efb392cc-ee89-40a4-afd7-9ec07dc244ad…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/efb392cc-ee89-40a4-afd7-9ec07dc244ad/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/workspace-isolation.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. Open a new empty workspace as Anna, add the case "Login", select it and start the run "Mine" → workspace-isolation.spec.ts
+  ✓ 2. Open a second workspace with another new name and check that Cases reads "No cases" and Runs reads "No runs" → workspace-isolation.spec.ts
+  ✓ 3. In the second workspace add the case "Login" and check that it is accepted, then add "Pay" → workspace-isolation.spec.ts
+  ✓ 4. Open the first workspace again and open Cases → workspace-isolation.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4520→1959 tok  $0.0286
+  total     6479 tok  $0.0286
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6479 tokens · $0.0286
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/efb392cc-ee89-40a4-afd7-9ec07dc244ad

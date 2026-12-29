@@ -1,0 +1,33 @@
+▸ Automating the case results/count-W2/casefiles/c030d802-8c51-4cf1-934f-da8eafd6cd55.md from /tmp/auto-count-W2-MQIZ/repo/runs/92d07136-58a9-40da-b2ce-7666914fe91a…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/92d07136-58a9-40da-b2ce-7666914fe91a/testcases
+  ▸ automate — human case: 5 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 5/5 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/html-as-plain-text.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the case <b>bold</b> → html-as-plain-text.spec.ts
+  ✓ 2. Select it and start a run named <i>run</i> → html-as-plain-text.spec.ts
+  ✓ 3. Save the case as blocked with the note "><img src=x> → html-as-plain-text.spec.ts
+  ✓ 4. Reload the page and check that the case title, the heading and the note show the typed characters, with no bold or italic text and no image → html-as-plain-text.spec.ts
+  ✓ 5. Open Runs → html-as-plain-text.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4536→1822 tok  $0.0273
+  total     6358 tok  $0.0273
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6358 tokens · $0.0273
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/92d07136-58a9-40da-b2ce-7666914fe91a

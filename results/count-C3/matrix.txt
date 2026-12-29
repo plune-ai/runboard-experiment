@@ -1,0 +1,23 @@
+{"name":"count-C3","tests":21,"broken":[],"redEveryClean":["AC-06 Progress reflects share of non-untested cases","AC-07 Pass rate is passed divided by non-untested"],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | Spaces-only title is treated as empty
+C02 RED x3 | Adding a duplicate title in different letter case is rejected
+C03 RED x3 | Search ignores letter case ;; AC-03 Search filters cases case-insensitively
+C04 RED x3 | Start run without selected cases shows Select at least one case
+C05 green | 
+C06 green | 
+C07 green | 
+C08 RED x3 | AC-08 Finish run asks for confirmation when untested cases remain ;; Typing a note fills the note field
+C09 green | 
+C10 green | 
+G01 green | 
+G02 green | 
+G03 green | 
+G04 green | 
+G05 green | 
+G06 green | 
+G07 green | 
+G08 green | 
+G09 green | 
+G10 green | 
+H01 green | 
+H02 green | 

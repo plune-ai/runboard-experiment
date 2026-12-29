@@ -1,0 +1,263 @@
+{
+ "rejected": [
+  {
+   "n": 13,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "Archiving a case keeps its result in existing runs",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the cases A1 and B1, select both and start the run \"Before\"",
+     "Save A1 as passed and check that the summary shows \"Passed 1\"",
+     "Open Cases and press Archive on A1",
+     "Open Runs and open \"Before\""
+    ],
+    "expected": "The run still lists A1 as passed, and the summary reads \"Progress 50.0% · Pass rate 100.0% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"",
+    "execution": "auto"
+   }
+  },
+  {
+   "n": 19,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "A new run opens with exactly the selected cases, all untested",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the cases A1, B1 and C1",
+     "Select A1 and C1 and check that \"2 selected\" is shown",
+     "Type the run name \"Smoke\" and press \"Start run\""
+    ],
+    "expected": "The run \"Smoke\" opens \"In progress\" with A1 and C1 only, both untested with empty notes; the summary reads \"Progress 0.0% · Pass rate n/a · Passed 0 · Failed 0 · Blocked 0 · Untested 2\"",
+    "execution": "auto"
+   }
+  },
+  {
+   "n": 36,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "Progress and pass rate count passed, failed, blocked and untested cases correctly",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the cases A1, B1, C1 and D1",
+     "Select all four and start the run \"Mix\"",
+     "Save A1 as failed with the note \"No error shown\"",
+     "Save B1 as blocked",
+     "Save C1 as passed"
+    ],
+    "expected": "The summary reads \"Progress 75.0% · Pass rate 33.3% · Passed 1 · Failed 1 · Blocked 1 · Untested 1\"",
+    "execution": "auto"
+   }
+  },
+  {
+   "n": 37,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "Setting the only result back to untested returns progress to 0.0% and pass rate to n/a",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the case A1",
+     "Select it and start the run \"Undo\"",
+     "Save A1 as passed and check that the summary shows \"Passed 1\"",
+     "Save A1 as untested"
+    ],
+    "expected": "The summary reads \"Progress 0.0% · Pass rate n/a · Passed 0 · Failed 0 · Blocked 0 · Untested 1\"",
+    "execution": "auto"
+   }
+  },
+  {
+   "n": 41,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "The Runs list shows the same progress, pass rate and state as the run",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the cases A1, B1 and C1",
+     "Select all three and start the run \"Totals\"",
+     "Save A1 as passed, B1 as passed and C1 as blocked",
+     "Check that the summary of the run reads \"Progress 100.0% · Pass rate 66.7%\" at the start",
+     "Open Runs"
+    ],
+    "expected": "The row \"Totals\" shows progress 100.0%, pass rate 66.7% and the state \"In progress\"",
+    "execution": "auto"
+   }
+  },
+  {
+   "n": 50,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "Pass rate ignores untested cases",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the cases A1, B1 and C1",
+     "Select all three and start the run \"One passed\"",
+     "Save A1 as passed"
+    ],
+    "expected": "The summary reads \"Progress 33.3% · Pass rate 100.0% · Passed 1 · Failed 0 · Blocked 0 · Untested 2\"",
+    "execution": "auto"
+   }
+  },
+  {
+   "n": 53,
+   "contradicts": "Percentages have one decimal: 2 of 3 is 66.7%.",
+   "rewritten": {
+    "title": "A run with only blocked results has a pass rate of 0.0%, not n/a",
+    "steps": [
+     "In a new empty workspace, signed in as Anna, add the case A1",
+     "Select it and start the run \"Blocked only\"",
+     "Save A1 as blocked with an empty note"
+    ],
+    "expected": "The result is saved without an error and the summary reads \"Progress 100.0% · Pass rate 0.0% · Passed 0 · Failed 0 · Blocked 1 · Untested 0\"",
+    "execution": "auto"
+   }
+  }
+ ],
+ "uncovered": [
+  {
+   "n": 1,
+   "what": "selection kept across searches; \"2 selected\" counter"
+  },
+  {
+   "n": 2,
+   "what": "CSV quoting, UTF-8 and line order"
+  },
+  {
+   "n": 3,
+   "what": "CSV leaves out unsaved input"
+  },
+  {
+   "n": 6,
+   "what": "\"Finish run\" disabled after finishing"
+  },
+  {
+   "n": 7,
+   "what": "unsaved input in another row survives a save"
+  },
+  {
+   "n": 9,
+   "what": "run name of spaces only counts as empty"
+  },
+  {
+   "n": 10,
+   "what": "message \"You are not allowed to do this\""
+  },
+  {
+   "n": 12,
+   "what": "controls hidden or disabled for Tom, not just refused"
+  },
+  {
+   "n": 13,
+   "what": "archived case keeps its result in existing runs"
+  },
+  {
+   "n": 14,
+   "what": "default priority medium"
+  },
+  {
+   "n": 16,
+   "what": "run name stays after the refusal"
+  },
+  {
+   "n": 19,
+   "what": "\"2 selected\" counter, \"In progress\" label, layout of the summary"
+  },
+  {
+   "n": 20,
+   "what": "message disappears after a valid add"
+  },
+  {
+   "n": 21,
+   "what": "title length rules applied to rename"
+  },
+  {
+   "n": 22,
+   "what": "chosen person kept after a reload"
+  },
+  {
+   "n": 25,
+   "what": "file opens correctly in a spreadsheet program"
+  },
+  {
+   "n": 27,
+   "what": "selection stays after the refusal"
+  },
+  {
+   "n": 28,
+   "what": "conflict protection and its message"
+  },
+  {
+   "n": 29,
+   "what": "double click creates one run"
+  },
+  {
+   "n": 30,
+   "what": "keyboard and screen reader use"
+  },
+  {
+   "n": 31,
+   "what": "\"Select all\" and its scope"
+  },
+  {
+   "n": 34,
+   "what": "typed note and cursor survive the time refresh"
+  },
+  {
+   "n": 35,
+   "what": "apostrophe in case titles and before \"@\"; the answer covers only a note starting with \"=\""
+  },
+  {
+   "n": 37,
+   "what": "a saved result can be set back to untested"
+  },
+  {
+   "n": 38,
+   "what": "typed title stays after the refusal"
+  },
+  {
+   "n": 41,
+   "what": "Runs list shows progress, pass rate and state"
+  },
+  {
+   "n": 42,
+   "what": "cancelling the rename dialog"
+  },
+  {
+   "n": 44,
+   "what": "HTML shown as plain text"
+  },
+  {
+   "n": 45,
+   "what": "message \"You are not allowed to do this\""
+  },
+  {
+   "n": 46,
+   "what": "note of spaces only counts as no note"
+  },
+  {
+   "n": 47,
+   "what": "confirmation text names the number of untested cases"
+  },
+  {
+   "n": 48,
+   "what": "controls hidden or disabled for Vera, not just refused"
+  },
+  {
+   "n": 49,
+   "what": "outer spaces of a run name are not counted"
+  },
+  {
+   "n": 52,
+   "what": "message \"This run is finished\""
+  },
+  {
+   "n": 54,
+   "what": "finished run keeps the old case title"
+  },
+  {
+   "n": 56,
+   "what": "retry after a lost answer creates one run"
+  },
+  {
+   "n": 58,
+   "what": "rename dialog offers the current title; rename is trimmed"
+  },
+  {
+   "n": 61,
+   "what": "archiving removes the case from the selection counter"
+  }
+ ],
+ "read": 62
+}

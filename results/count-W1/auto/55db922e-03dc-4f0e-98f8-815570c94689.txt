@@ -1,0 +1,35 @@
+▸ Automating the case results/count-W1/casefiles/55db922e-03dc-4f0e-98f8-815570c94689.md from /tmp/auto-count-W1-zSob/repo/runs/a195ef63-47d2-4362-b279-c2be96a7023c…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W1-zSob/repo/runs/a195ef63-47d2-4362-b279-c2be96a7023c/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W1-zSob/repo · spec → /tmp/auto-count-W1-zSob/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W1-zSob/repo/tests (config: /tmp/auto-count-W1-zSob/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W1-zSob/repo/tests ===
+  /tmp/auto-count-W1-zSob/repo/tests/archive-case-keeps-run.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, in a new workspace, start a run with the cases "Alpha" and "Beta" and save Alpha as passed with the note "ok" → archive-case-keeps-run.spec.ts
+  ✓ 2. On the Cases tab archive "Alpha" and "Beta" → archive-case-keeps-run.spec.ts
+  ✓ 3. Open the run from the Runs tab, set "Beta" to blocked and press Save → archive-case-keeps-run.spec.ts
+  ✓ 4. Reload the page → archive-case-keeps-run.spec.ts
+
+Expected results no assertion names — check them by hand:
+  ✗ The run still lists both cases: Alpha passed with the note "ok", and Beta blocked. The summary reads "Progress 100% · Pass rate 50%".
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4584→2383 tok  $0.0330
+  total     6967 tok  $0.0330
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6967 tokens · $0.0330
+  Artifacts: /tmp/auto-count-W1-zSob/repo/runs/a195ef63-47d2-4362-b279-c2be96a7023c

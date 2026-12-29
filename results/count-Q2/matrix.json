@@ -1,0 +1,1852 @@
+{
+ "sum": {
+  "name": "count-Q2",
+  "tests": 72,
+  "broken": [],
+  "redEveryClean": [
+   "known defects > D-1: a result entered while another one is being saved is not lost",
+   "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested"
+  ],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 5,
+  "bugs": {
+   "C01": {
+    "red": true,
+    "stable": [
+     "AC-01 add a case > refuses a title of spaces",
+     "rename > refuses an empty title",
+     "AC-04 start a run > refuses a name of spaces"
+    ]
+   },
+   "C02": {
+    "red": true,
+    "stable": [
+     "AC-02 unique titles > refuses to add a title that differs only in case or outer spaces"
+    ]
+   },
+   "C03": {
+    "red": true,
+    "stable": [
+     "AC-03 search > finds part of a title in any letter case",
+     "AC-03 search > does not find archived cases",
+     "AC-11 what the page offers > Tom (tester) cannot manage cases or start runs",
+     "AC-11 what the page offers > Vera (viewer) cannot manage cases or start runs",
+     "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected"
+    ]
+   },
+   "C04": {
+    "red": true,
+    "stable": [
+     "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "AC-04 start a run > refuses no selected case"
+    ]
+   },
+   "C05": {
+    "red": true,
+    "stable": [
+     "AC-05 failed needs a note > \"failed\" with no note is not saved",
+     "AC-05 failed needs a note > \"failed\" with a note of spaces is not saved",
+     "AC-05 failed needs a note > the note of a failed case cannot be removed"
+    ]
+   },
+   "C06": {
+    "red": true,
+    "stable": [
+     "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list"
+    ]
+   },
+   "C07": {
+    "red": true,
+    "stable": [
+     "saving results > saving one case keeps what is typed for another",
+     "saving results > two people on different cases both keep their results",
+     "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "AC-06, AC-07 progress and pass rate > 2 of 3 passed is 66.7%, all passed is 100%"
+    ]
+   },
+   "C08": {
+    "red": true,
+    "stable": [
+     "AC-08 finish > asks when untested cases remain; \"no\" leaves the run open"
+    ]
+   },
+   "C09": {
+    "red": true,
+    "stable": [
+     "AC-02 unique titles > a title is free again once its case is archived",
+     "AC-03 search > does not find archived cases",
+     "AC-09 archive > an archived case leaves the list and stays away after a reload",
+     "AC-09 archive > a case archived after it was selected does not get into the run",
+     "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "AC-09 archive > a run that already has the case keeps it with its result"
+    ]
+   },
+   "C10": {
+    "red": true,
+    "stable": [
+     "AC-11 what the page offers > Vera sees results and exports them but changes nothing",
+     "AC-10 export > downloads a CSV with one line per case",
+     "AC-10 export > works for a finished run"
+    ]
+   },
+   "G01": {
+    "red": false,
+    "stable": []
+   },
+   "G02": {
+    "red": true,
+    "stable": [
+     "AC-04 start a run > a double click on \"Start run\" starts one run"
+    ]
+   },
+   "G03": {
+    "red": true,
+    "stable": [
+     "AC-10 export > downloads a CSV with one line per case"
+    ]
+   },
+   "G04": {
+    "red": true,
+    "stable": [
+     "AC-10 export > downloads a CSV with one line per case"
+    ]
+   },
+   "G05": {
+    "red": true,
+    "stable": [
+     "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected"
+    ]
+   },
+   "G06": {
+    "red": false,
+    "stable": []
+   },
+   "G07": {
+    "red": true,
+    "stable": [
+     "saving results > an outdated page does not silently overwrite a colleague's result"
+    ]
+   },
+   "G08": {
+    "red": true,
+    "stable": [
+     "saving results > saving one case keeps what is typed for another"
+    ]
+   },
+   "G09": {
+    "red": false,
+    "stable": []
+   },
+   "G10": {
+    "red": true,
+    "stable": [
+     "AC-09 archive > a run that already has the case keeps it with its result"
+    ]
+   },
+   "H01": {
+    "red": true,
+    "stable": [
+     "AC-11 what the server accepts > Tom (tester) cannot add a case",
+     "AC-11 what the server accepts > Tom (tester) cannot rename a case",
+     "AC-11 what the server accepts > Tom (tester) cannot archive a case",
+     "AC-11 what the server accepts > Tom (tester) cannot start a run",
+     "AC-11 what the server accepts > Vera (viewer) cannot add a case",
+     "AC-11 what the server accepts > Vera (viewer) cannot rename a case",
+     "AC-11 what the server accepts > Vera (viewer) cannot archive a case",
+     "AC-11 what the server accepts > Vera (viewer) cannot start a run",
+     "AC-11 what the server accepts > Vera (viewer) cannot save a result"
+    ]
+   },
+   "H02": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN4": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 156
+  },
+  "CLEAN1": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 156
+  },
+  "CLEAN2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 156
+  },
+  "CLEAN5": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 156
+  },
+  "CLEAN3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 159
+  },
+  "C01": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-01 add a case > refuses a title of spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "rename > refuses an empty title",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > refuses a name of spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Run name is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 162
+  },
+  "C02": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-02 unique titles > refuses to add a title that differs only in case or outer spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 138
+  },
+  "C05": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > \"failed\" with no note is not saved",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > \"failed\" with a note of spaces is not saved",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > the note of a failed case cannot be removed",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 142
+  },
+  "C04": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > refuses no selected case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 142
+  },
+  "C03": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-03 search > finds part of a title in any letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 4\n+ Received  + 1\n\n- Array [\n-   \"Log in (SSO)\",\n-   \"Catalog\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"Log out\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator reso"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the page offers > Tom (tester) cannot manage cases or start runs",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"One\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved"
+    },
+    {
+     "t": "AC-11 what the page offers > Vera (viewer) cannot manage cases or start runs",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"One\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved"
+    },
+    {
+     "t": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 4\n+ Received  + 1\n\n- Array [\n-   \"Two\",\n-   \"Three\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × loc"
+    }
+   ],
+   "sec": 147
+  },
+  "C06": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Progress 16\\.7%(?![\\d.%])/\nReceived string:  \"Progress 0% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 5\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    13 × locator resolved to <p id=\"summary\">Progress 0% · Pass rate 0% · Passed 0 · Failed 0 …</p>\n       - unexpected value \"Progress 0% · Pass rate 0"
+    }
+   ],
+   "sec": 144
+  },
+  "C07": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > saving one case keeps what is typed for another",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "saving results > two people on different cases both keep their results",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 50(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 33.3% · Pass rate 16.7% · Passed 1 · Failed 0 · Blocked 1 · Untested 4\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 33.3% · Pass rate 16.7% · Passed 1 · Fai…</p>\n       - unexpected value \"Progress 33.3% "
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > 2 of 3 passed is 66.7%, all passed is 100%",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 66.7% · Pass rate 66.7% · Passed 2 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 66.7% · Pass rate 66.7% · Passed 2 · Fai…</p>\n       - unexpected value \"Progress 66.7%"
+    }
+   ],
+   "sec": 143
+  },
+  "C08": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-08 finish > asks when untested cases remain; \"no\" leaves the run open",
+     "ok": false,
+     "err": "TimeoutError: page.waitForEvent: Timeout 10000ms exceeded while waiting for event \"dialog\"\n=========================== logs ===========================\nwaiting for event \"dialog\"\n============================================================"
+    }
+   ],
+   "sec": 114
+  },
+  "C10": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the page offers > Vera sees results and exports them but changes nothing",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 7\n+ Received  + 1\n\n- Array [\n-   Array [\n-     \"One\",\n-     \"failed\",\n-     \"broken\",\n-   ],\n- ]\n+ Array []"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"Plain,passed,\""
+    },
+    {
+     "t": "AC-10 export > works for a finished run",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 7\n+ Received  + 1\n\n- Array [\n-   Array [\n-     \"One\",\n-     \"passed\",\n-     \"ok\",\n-   ],\n- ]\n+ Array []"
+    }
+   ],
+   "sec": 125
+  },
+  "G01": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 127
+  },
+  "C09": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-02 unique titles > a title is free again once its case is archived",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n+   \"Log in\",\n    \"Log out\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator r"
+    },
+    {
+     "t": "AC-09 archive > an archived case leaves the list and stays away after a reload",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a case archived after it was selected does not get into the run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a run that already has the case keeps it with its result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 133
+  },
+  "G02": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > a double click on \"Start run\" starts one run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('link', { name: 'Smoke' })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('link', { name: 'Smoke' }) with timeout 5000ms\n  - waiting for getByRole('link', { name: 'Smoke' })\n    14 × locator resolved to 2 elements\n       - unexpected value \"2\"\n"
+    }
+   ],
+   "sec": 130
+  },
+  "G03": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 2\n+ Received  + 4\n\n@@ -3,13 +3,15 @@\n      \"Plain\",\n      \"passed\",\n      \"\",\n    ],\n    Array [\n-     \"Comma, \\\"quote\\\"\",\n+     \"Comma\",\n+     \" quote\",\n      \"failed\",\n-     \"said \\\"no\\\", twice\",\n+     \"said no\",\n+     \" twice\",\n    ],\n    Array [\n      \"Ёлка\",\n      \"blocked\",\n      \"нет доступа\","
+    }
+   ],
+   "sec": 128
+  },
+  "G04": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -15,11 +15,11 @@\n      \"нет доступа\",\n    ],\n    Array [\n      \"Formula\",\n      \"failed\",\n-     \"'=1+1\",\n+     \"=1+1\",\n    ],\n    Array [\n      \"Not run\",\n      \"untested\",\n      \"\","
+    }
+   ],
+   "sec": 88
+  },
+  "G05": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByLabel(/^Status of /)\nExpected: 3\nReceived: 4\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByLabel(/^Status of /) with timeout 5000ms\n  - waiting for getByLabel(/^Status of /)\n    14 × locator resolved to 4 elements\n       - unexpected value \"4\"\n"
+    }
+   ],
+   "sec": 111
+  },
+  "G06": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 116
+  },
+  "G07": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > an outdated page does not silently overwrite a colleague's result",
+     "ok": false,
+     "err": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('alert')\nExpected substring: \"Someone else changed this result\"\nReceived string:    \"\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 120
+  },
+  "G09": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 119
+  },
+  "G08": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > saving one case keeps what is typed for another",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    }
+   ],
+   "sec": 119
+  },
+  "G10": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-09 archive > a run that already has the case keeps it with its result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator: getByLabel('Status of Log in', { exact: true })\nExpected: \"failed\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Log in', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Log in', { exact: true })\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 89
+  },
+  "H01": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot add a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot rename a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot start a run",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot add a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot rename a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot start a run",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot save a result",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    }
+   ],
+   "sec": 91
+  },
+  "H02": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 91
+  },
+  "C02.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-02 unique titles > refuses to add a title that differs only in case or outer spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 130
+  },
+  "C02.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-02 unique titles > refuses to add a title that differs only in case or outer spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 131
+  },
+  "C01.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-01 add a case > refuses a title of spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "rename > refuses an empty title",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > refuses a name of spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Run name is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 134
+  },
+  "C01.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-01 add a case > refuses a title of spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "rename > refuses an empty title",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > refuses a name of spaces",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Run name is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 134
+  },
+  "C03.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-03 search > finds part of a title in any letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 4\n+ Received  + 1\n\n- Array [\n-   \"Log in (SSO)\",\n-   \"Catalog\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"Log out\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator reso"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the page offers > Tom (tester) cannot manage cases or start runs",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"One\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved"
+    },
+    {
+     "t": "AC-11 what the page offers > Vera (viewer) cannot manage cases or start runs",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"One\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved"
+    },
+    {
+     "t": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 4\n+ Received  + 1\n\n- Array [\n-   \"Two\",\n-   \"Three\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × loc"
+    }
+   ],
+   "sec": 138
+  },
+  "C03.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-03 search > finds part of a title in any letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 4\n+ Received  + 1\n\n- Array [\n-   \"Log in (SSO)\",\n-   \"Catalog\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"Log out\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator reso"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the page offers > Tom (tester) cannot manage cases or start runs",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"One\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved"
+    },
+    {
+     "t": "AC-11 what the page offers > Vera (viewer) cannot manage cases or start runs",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"One\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved"
+    },
+    {
+     "t": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 4\n+ Received  + 1\n\n- Array [\n-   \"Two\",\n-   \"Three\",\n- ]\n+ Array []\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × loc"
+    }
+   ],
+   "sec": 139
+  },
+  "C04.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > refuses no selected case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 124
+  },
+  "C04.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > refuses no selected case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 128
+  },
+  "C05.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > \"failed\" with no note is not saved",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > \"failed\" with a note of spaces is not saved",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > the note of a failed case cannot be removed",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 132
+  },
+  "C05.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > \"failed\" with no note is not saved",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > \"failed\" with a note of spaces is not saved",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 failed needs a note > the note of a failed case cannot be removed",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 133
+  },
+  "C06.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Progress 16\\.7%(?![\\d.%])/\nReceived string:  \"Progress 0% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 5\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 0% · Pass rate 0% · Passed 0 · Failed 0 …</p>\n       - unexpected value \"Progress 0% · Pass rate 0"
+    }
+   ],
+   "sec": 130
+  },
+  "C06.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Progress 16\\.7%(?![\\d.%])/\nReceived string:  \"Progress 0% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 5\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 0% · Pass rate 0% · Passed 0 · Failed 0 …</p>\n       - unexpected value \"Progress 0% · Pass rate 0"
+    }
+   ],
+   "sec": 129
+  },
+  "C07.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > saving one case keeps what is typed for another",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    13 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "saving results > two people on different cases both keep their results",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 50(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 33.3% · Pass rate 16.7% · Passed 1 · Failed 0 · Blocked 1 · Untested 4\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 33.3% · Pass rate 16.7% · Passed 1 · Fai…</p>\n       - unexpected value \"Progress 33.3% "
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > 2 of 3 passed is 66.7%, all passed is 100%",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 66.7% · Pass rate 66.7% · Passed 2 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 66.7% · Pass rate 66.7% · Passed 2 · Fai…</p>\n       - unexpected value \"Progress 66.7%"
+    }
+   ],
+   "sec": 111
+  },
+  "C07.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > saving one case keeps what is typed for another",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "saving results > two people on different cases both keep their results",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Failed …</p>\n       - unexpected value \"Progress 50% · Pas"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 50(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 33.3% · Pass rate 16.7% · Passed 1 · Failed 0 · Blocked 1 · Untested 4\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 33.3% · Pass rate 16.7% · Passed 1 · Fai…</p>\n       - unexpected value \"Progress 33.3% "
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > 2 of 3 passed is 66.7%, all passed is 100%",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('#summary')\nExpected pattern: /Pass rate 100(\\.0)?%(?![\\d.%])/\nReceived string:  \"Progress 66.7% · Pass rate 66.7% · Passed 2 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n    14 × locator resolved to <p id=\"summary\">Progress 66.7% · Pass rate 66.7% · Passed 2 · Fai…</p>\n       - unexpected value \"Progress 66.7%"
+    }
+   ],
+   "sec": 121
+  },
+  "C08.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-08 finish > asks when untested cases remain; \"no\" leaves the run open",
+     "ok": false,
+     "err": "TimeoutError: page.waitForEvent: Timeout 10000ms exceeded while waiting for event \"dialog\"\n=========================== logs ===========================\nwaiting for event \"dialog\"\n============================================================"
+    }
+   ],
+   "sec": 122
+  },
+  "C08.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-08 finish > asks when untested cases remain; \"no\" leaves the run open",
+     "ok": false,
+     "err": "TimeoutError: page.waitForEvent: Timeout 10000ms exceeded while waiting for event \"dialog\"\n=========================== logs ===========================\nwaiting for event \"dialog\"\n============================================================"
+    }
+   ],
+   "sec": 123
+  },
+  "C09.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-02 unique titles > a title is free again once its case is archived",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n+   \"Log in\",\n    \"Log out\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator r"
+    },
+    {
+     "t": "AC-09 archive > an archived case leaves the list and stays away after a reload",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a case archived after it was selected does not get into the run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a run that already has the case keeps it with its result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 128
+  },
+  "C09.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-02 unique titles > a title is free again once its case is archived",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n+   \"Log in\",\n    \"Log out\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator r"
+    },
+    {
+     "t": "AC-09 archive > an archived case leaves the list and stays away after a reload",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a case archived after it was selected does not get into the run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a page opened before the archiving cannot put the case into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nTimeout: 5000ms\n- Expected  - 0\n+ Received  + 1\n\n  Array [\n    \"Keep\",\n+   \"Drop\",\n  ]\n\nCall log:\n  - Expect \"toHaveText\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    14 × locator resolv"
+    },
+    {
+     "t": "AC-09 archive > a run that already has the case keeps it with its result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)') with timeout 5000ms\n  - waiting for locator('tbody tr').filter({ has: getByRole('checkbox') }).locator('td:nth-child(2)')\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 128
+  },
+  "C10.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the page offers > Vera sees results and exports them but changes nothing",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 7\n+ Received  + 1\n\n- Array [\n-   Array [\n-     \"One\",\n-     \"failed\",\n-     \"broken\",\n-   ],\n- ]\n+ Array []"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"Plain,passed,\""
+    },
+    {
+     "t": "AC-10 export > works for a finished run",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 7\n+ Received  + 1\n\n- Array [\n-   Array [\n-     \"One\",\n-     \"passed\",\n-     \"ok\",\n-   ],\n- ]\n+ Array []"
+    }
+   ],
+   "sec": 88
+  },
+  "C10.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the page offers > Vera sees results and exports them but changes nothing",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 7\n+ Received  + 1\n\n- Array [\n-   Array [\n-     \"One\",\n-     \"failed\",\n-     \"broken\",\n-   ],\n- ]\n+ Array []"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"Plain,passed,\""
+    },
+    {
+     "t": "AC-10 export > works for a finished run",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 7\n+ Received  + 1\n\n- Array [\n-   Array [\n-     \"One\",\n-     \"passed\",\n-     \"ok\",\n-   ],\n- ]\n+ Array []"
+    }
+   ],
+   "sec": 104
+  },
+  "G02.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > a double click on \"Start run\" starts one run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('link', { name: 'Smoke' })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('link', { name: 'Smoke' }) with timeout 5000ms\n  - waiting for getByRole('link', { name: 'Smoke' })\n    14 × locator resolved to 2 elements\n       - unexpected value \"2\"\n"
+    }
+   ],
+   "sec": 113
+  },
+  "G02.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    13 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > a double click on \"Start run\" starts one run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('link', { name: 'Smoke' })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('link', { name: 'Smoke' }) with timeout 5000ms\n  - waiting for getByRole('link', { name: 'Smoke' })\n    14 × locator resolved to 2 elements\n       - unexpected value \"2\"\n"
+    }
+   ],
+   "sec": 116
+  },
+  "G03.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 2\n+ Received  + 4\n\n@@ -3,13 +3,15 @@\n      \"Plain\",\n      \"passed\",\n      \"\",\n    ],\n    Array [\n-     \"Comma, \\\"quote\\\"\",\n+     \"Comma\",\n+     \" quote\",\n      \"failed\",\n-     \"said \\\"no\\\", twice\",\n+     \"said no\",\n+     \" twice\",\n    ],\n    Array [\n      \"Ёлка\",\n      \"blocked\",\n      \"нет доступа\","
+    }
+   ],
+   "sec": 114
+  },
+  "G03.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 2\n+ Received  + 4\n\n@@ -3,13 +3,15 @@\n      \"Plain\",\n      \"passed\",\n      \"\",\n    ],\n    Array [\n-     \"Comma, \\\"quote\\\"\",\n+     \"Comma\",\n+     \" quote\",\n      \"failed\",\n-     \"said \\\"no\\\", twice\",\n+     \"said no\",\n+     \" twice\",\n    ],\n    Array [\n      \"Ёлка\",\n      \"blocked\",\n      \"нет доступа\","
+    }
+   ],
+   "sec": 114
+  },
+  "G04.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -15,11 +15,11 @@\n      \"нет доступа\",\n    ],\n    Array [\n      \"Formula\",\n      \"failed\",\n-     \"'=1+1\",\n+     \"=1+1\",\n    ],\n    Array [\n      \"Not run\",\n      \"untested\",\n      \"\","
+    }
+   ],
+   "sec": 88
+  },
+  "G04.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-10 export > downloads a CSV with one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -15,11 +15,11 @@\n      \"нет доступа\",\n    ],\n    Array [\n      \"Formula\",\n      \"failed\",\n-     \"'=1+1\",\n+     \"=1+1\",\n    ],\n    Array [\n      \"Not run\",\n      \"untested\",\n      \"\","
+    }
+   ],
+   "sec": 88
+  },
+  "G05.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByLabel(/^Status of /)\nExpected: 3\nReceived: 4\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByLabel(/^Status of /) with timeout 5000ms\n  - waiting for getByLabel(/^Status of /)\n    14 × locator resolved to 4 elements\n       - unexpected value \"4\"\n"
+    }
+   ],
+   "sec": 103
+  },
+  "G05.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByLabel(/^Status of /)\nExpected: 3\nReceived: 4\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByLabel(/^Status of /) with timeout 5000ms\n  - waiting for getByLabel(/^Status of /)\n    14 × locator resolved to 4 elements\n       - unexpected value \"4\"\n"
+    }
+   ],
+   "sec": 108
+  },
+  "G07.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > an outdated page does not silently overwrite a colleague's result",
+     "ok": false,
+     "err": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('alert')\nExpected substring: \"Someone else changed this result\"\nReceived string:    \"\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 112
+  },
+  "G07.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > an outdated page does not silently overwrite a colleague's result",
+     "ok": false,
+     "err": "Error: expect(locator).toContainText(expected) failed\n\nLocator: getByRole('alert')\nExpected substring: \"Someone else changed this result\"\nReceived string:    \"\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toContainText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 112
+  },
+  "G08.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > saving one case keeps what is typed for another",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    }
+   ],
+   "sec": 96
+  },
+  "G08.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "saving results > saving one case keeps what is typed for another",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    }
+   ],
+   "sec": 90
+  },
+  "G10.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-09 archive > a run that already has the case keeps it with its result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator: getByLabel('Status of Log in', { exact: true })\nExpected: \"failed\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Log in', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Log in', { exact: true })\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 96
+  },
+  "G10.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "AC-09 archive > a run that already has the case keeps it with its result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator: getByLabel('Status of Log in', { exact: true })\nExpected: \"failed\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Log in', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Log in', { exact: true })\n"
+    },
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 102
+  },
+  "H01.3": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot add a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot rename a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot start a run",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot add a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot rename a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot start a run",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot save a result",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    }
+   ],
+   "sec": 105
+  },
+  "H01.2": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot add a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot rename a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Tom (tester) cannot start a run",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot add a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot rename a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot start a run",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    },
+    {
+     "t": "AC-11 what the server accepts > Vera (viewer) cannot save a result",
+     "ok": false,
+     "err": "Error: the server must refuse\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 403\nReceived: 200"
+    }
+   ],
+   "sec": 105
+  }
+ }
+}

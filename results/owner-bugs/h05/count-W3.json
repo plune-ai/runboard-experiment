@@ -1,0 +1,29 @@
+{
+ "sum": {
+  "name": "count-W3",
+  "tests": 51,
+  "broken": [],
+  "redEveryClean": [],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 1,
+  "bugs": {
+   "H05": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN1": {
+   "tests": 51,
+   "red": [],
+   "sec": 149
+  },
+  "H05": {
+   "tests": 51,
+   "red": [],
+   "sec": 150
+  }
+ }
+}

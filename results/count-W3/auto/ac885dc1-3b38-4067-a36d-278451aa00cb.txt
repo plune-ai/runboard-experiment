@@ -1,0 +1,32 @@
+▸ Automating the case results/count-W3/casefiles/ac885dc1-3b38-4067-a36d-278451aa00cb.md from /tmp/auto-count-W3-treh/repo/runs/04f61046-32a6-4c85-9d78-b6d5d0a672c5…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W3-treh/repo/runs/04f61046-32a6-4c85-9d78-b6d5d0a672c5/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W3-treh/repo · spec → /tmp/auto-count-W3-treh/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W3-treh/repo/tests (config: /tmp/auto-count-W3-treh/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W3-treh/repo/tests ===
+  /tmp/auto-count-W3-treh/repo/tests/save-keeps-unsaved-row.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, open a new empty workspace, add the cases "One" and "Two", and start a run with both → save-keeps-unsaved-row.spec.ts
+  ✓ 2. Set "Two" to "blocked" and type the note "No device", but do not save it → save-keeps-unsaved-row.spec.ts
+  ✓ 3. Set "One" to "passed" and press Save in its row → save-keeps-unsaved-row.spec.ts
+  ✓ 4. Look at the row of "Two" and at the summary → save-keeps-unsaved-row.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4541→1904 tok  $0.0281
+  total     6445 tok  $0.0281
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6445 tokens · $0.0281
+  Artifacts: /tmp/auto-count-W3-treh/repo/runs/04f61046-32a6-4c85-9d78-b6d5d0a672c5

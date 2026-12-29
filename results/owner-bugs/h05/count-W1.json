@@ -1,0 +1,82 @@
+{
+ "sum": {
+  "name": "count-W1",
+  "tests": 55,
+  "broken": [],
+  "redEveryClean": [
+   "A new case appears in the list with its trimmed title and chosen priority"
+  ],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 1,
+  "bugs": {
+   "H05": {
+    "red": true,
+    "stable": [
+     "A list of 120 cases is shown in full and fits into one run"
+    ]
+   }
+  }
+ },
+ "res": {
+  "CLEAN1": {
+   "tests": 55,
+   "red": [
+    {
+     "t": "A new case appears in the list with its trimmed title and chosen priority",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr')\nExpected: 2\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr') with timeout 5000ms\n  - waiting for locator('tbody tr')\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    }
+   ],
+   "sec": 102
+  },
+  "H05": {
+   "tests": 55,
+   "red": [
+    {
+     "t": "A list of 120 cases is shown in full and fits into one run",
+     "ok": false,
+     "err": "Error: The list shows 120 cases. The run lists 120 cases and its summary reads \"Untested 120\".\n\nexpect(locator).toBeVisible() failed\n\nLocator: locator('#summary')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - The list shows 120 cases. The run lists 120 cases and its summary reads \"Untested 120\". locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n"
+    },
+    {
+     "t": "A new case appears in the list with its trimmed title and chosen priority",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr')\nExpected: 2\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr') with timeout 5000ms\n  - waiting for locator('tbody tr')\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    }
+   ],
+   "sec": 106
+  },
+  "H05.2": {
+   "tests": 55,
+   "red": [
+    {
+     "t": "A list of 120 cases is shown in full and fits into one run",
+     "ok": false,
+     "err": "Error: The list shows 120 cases. The run lists 120 cases and its summary reads \"Untested 120\".\n\nexpect(locator).toBeVisible() failed\n\nLocator: locator('#summary')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - The list shows 120 cases. The run lists 120 cases and its summary reads \"Untested 120\". locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n"
+    },
+    {
+     "t": "A new case appears in the list with its trimmed title and chosen priority",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr')\nExpected: 2\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr') with timeout 5000ms\n  - waiting for locator('tbody tr')\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    }
+   ],
+   "sec": 106
+  },
+  "H05.3": {
+   "tests": 55,
+   "red": [
+    {
+     "t": "A list of 120 cases is shown in full and fits into one run",
+     "ok": false,
+     "err": "Error: The list shows 120 cases. The run lists 120 cases and its summary reads \"Untested 120\".\n\nexpect(locator).toBeVisible() failed\n\nLocator: locator('#summary')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - The list shows 120 cases. The run lists 120 cases and its summary reads \"Untested 120\". locator('#summary') with timeout 5000ms\n  - waiting for locator('#summary')\n"
+    },
+    {
+     "t": "A new case appears in the list with its trimmed title and chosen priority",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('tbody tr')\nExpected: 2\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('tbody tr') with timeout 5000ms\n  - waiting for locator('tbody tr')\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    }
+   ],
+   "sec": 107
+  }
+ }
+}

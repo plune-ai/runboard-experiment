@@ -1,0 +1,23 @@
+{"name":"count-Q1","tests":73,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | AC-01 Add a case > a title of spaces is refused ;; AC-04 Start a run > a name of spaces is refused
+C02 RED x3 | AC-02 Unique titles > adding "lOGIN" next to "Login" is refused ;; AC-02 Unique titles > adding "  login  " next to "Login" is refused
+C03 RED x3 | AC-03 Search > shows cases containing the text, ignoring letter case ;; AC-03 Search > punctuation is searched literally
+C04 RED x3 | AC-09 Archive > a page opened before the archiving cannot start a run with the case ;; AC-04 Start a run > a run without cases is refused
+C05 RED x3 | AC-05 Results > "failed" with no note is refused and the old result stays ;; AC-05 Results > "failed" with a note of spaces is refused and the old result stays
+C06 RED x3 | AC-06 Progress, AC-07 Pass rate > follow every saved result, on the run and in the list of runs
+C07 RED x3 | AC-06 Progress, AC-07 Pass rate > follow every saved result, on the run and in the list of runs ;; AC-06 Progress, AC-07 Pass rate > putting the only result back to untested gives 0% and n/a again
+C08 RED x3 | AC-08 Finish > with untested cases it asks first, and "Cancel" leaves the run open ;; AC-08 Finish > with untested cases it finishes after "OK"
+C09 RED x3 | AC-02 Unique titles > the title of an archived case is free again ;; AC-03 Search > does not bring archived cases back
+C10 RED x3 | AC-10 Export > gives a CSV file with a header and one line per case ;; AC-10 Export > commas and quotes stay inside their column
+G01 green | 
+G02 RED x3 | AC-04 Start a run > a double click starts one run
+G03 RED x3 | AC-10 Export > commas and quotes stay inside their column
+G04 RED x3 | AC-10 Export > a note starting with "=" gets an apostrophe in front
+G05 RED x3 | AC-04 Start a run > "Select all" takes the cases the search shows
+G06 green | 
+G07 RED x3 | AC-05 Results > a result saved meanwhile in another tab is not silently overwritten
+G08 RED x3 | AC-05 Results > saving one case neither stores nor loses what is typed for another
+G09 green | 
+G10 RED x3 | AC-09 Archive > a run that already has the case keeps it with its result
+H01 RED x3 | direct requests > tom cannot add a case ;; direct requests > tom cannot rename a case
+H02 green | 

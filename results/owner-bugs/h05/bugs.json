@@ -1,0 +1,11 @@
+[
+ {
+  "id": "H05",
+  "group": "human",
+  "what": "Starting a run writes the cases one by one, 60 ms each, not as one package: 3 cases take 0.2 s, 1000 cases take a minute",
+  "file": "server.js",
+  "from": "      s.writeHead(200, { 'content-type': 'application/json' }); s.end(JSON.stringify(out));\n",
+  "to": "      const reply = () => { s.writeHead(200, { 'content-type': 'application/json' }); s.end(JSON.stringify(out)); };\n      `${q.method} ${m[2]}` === 'POST runs' ? setTimeout(reply, 60 * out.items.length) : reply();\n",
+  "note": "described by the owner 2026-12-29 from a real case (over 15,000 cases, about 15 minutes, so about 60 ms each); breaks no criterion"
+ }
+]

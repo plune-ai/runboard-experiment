@@ -1,0 +1,29 @@
+{
+ "sum": {
+  "name": "count-W2",
+  "tests": 59,
+  "broken": [],
+  "redEveryClean": [],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 1,
+  "bugs": {
+   "H04": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "H04": {
+   "tests": 59,
+   "red": [],
+   "sec": 140
+  },
+  "CLEAN1": {
+   "tests": 59,
+   "red": [],
+   "sec": 140
+  }
+ }
+}

@@ -1,0 +1,34 @@
+▸ Automating the case results/count-W2/casefiles/dd4d6614-3f18-4e0b-9db2-932e0008c6b3.md from /tmp/auto-count-W2-MQIZ/repo/runs/c0b5dbb1-72a1-4e5b-bcee-d8271468b65c…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/c0b5dbb1-72a1-4e5b-bcee-d8271468b65c/testcases
+  ▸ automate — human case: 6 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 6/6 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/stale-result-not-overwritten.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the case A1, select it and start the run "Two people" → stale-result-not-overwritten.spec.ts
+  ✓ 2. Open the same run in a second tab and wait until A1 is shown → stale-result-not-overwritten.spec.ts
+  ✓ 3. In the first tab save A1 as failed with the note "Seen on staging" → stale-result-not-overwritten.spec.ts
+  ✓ 4. In the second tab, without reloading, save A1 as passed → stale-result-not-overwritten.spec.ts
+  ✓ 5. Check that the second tab shows "Someone else changed this result. Reload to see it" → stale-result-not-overwritten.spec.ts
+  ✓ 6. Reload the second tab → stale-result-not-overwritten.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4580→2299 tok  $0.0321
+  total     6879 tok  $0.0321
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6879 tokens · $0.0321
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/c0b5dbb1-72a1-4e5b-bcee-d8271468b65c

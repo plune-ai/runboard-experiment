@@ -1,0 +1,1290 @@
+{
+ "sum": {
+  "name": "count-Q3",
+  "tests": 76,
+  "broken": [],
+  "redEveryClean": [],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 5,
+  "bugs": {
+   "C01": {
+    "red": true,
+    "stable": [
+     "AC-01 add a case > a title that is blank is refused",
+     "AC-02 unique titles > renaming follows the length rule: Title is required",
+     "AC-04 start a run > a blank name: \"Run name is required\""
+    ]
+   },
+   "C02": {
+    "red": true,
+    "stable": [
+     "AC-02 unique titles > a duplicate that differs only in case or outer spaces is refused",
+     "AC-02 unique titles > letter case is ignored for non-English letters too"
+    ]
+   },
+   "C03": {
+    "red": true,
+    "stable": [
+     "AC-03 search > shows only titles containing the text, ignoring letter case",
+     "AC-03 search > does not find archived cases",
+     "AC-03 search > \"Select all\" under a search takes only the cases shown"
+    ]
+   },
+   "C04": {
+    "red": true,
+    "stable": [
+     "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "AC-04 start a run > no selected case: \"Select at least one case\""
+    ]
+   },
+   "C05": {
+    "red": true,
+    "stable": [
+     "AC-05 results > \"failed\" with an empty note is refused and the old result stays",
+     "AC-05 results > \"failed\" with a blank note is refused and the old result stays"
+    ]
+   },
+   "C06": {
+    "red": true,
+    "stable": [
+     "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list"
+    ]
+   },
+   "C07": {
+    "red": true,
+    "stable": [
+     "AC-05 results > saving one row keeps what is typed in another row",
+     "AC-06, AC-07 progress and pass rate > three cases: updated at once, after a reload and in the list",
+     "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list"
+    ]
+   },
+   "C08": {
+    "red": true,
+    "stable": [
+     "AC-08 finish > asks when untested cases remain; \"cancel\" leaves the run open",
+     "AC-08 finish > \"OK\" finishes the run and locks the results"
+    ]
+   },
+   "C09": {
+    "red": true,
+    "stable": [
+     "AC-02 unique titles > the title of an archived case can be used again",
+     "AC-03 search > does not find archived cases",
+     "AC-09 archive > an archived case leaves the list for good",
+     "AC-09 archive > a case archived after it was selected does not get into the run",
+     "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "AC-09 archive > results of an archived case stay in the existing run",
+     "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case"
+    ]
+   },
+   "C10": {
+    "red": true,
+    "stable": [
+     "AC-10 export > one line per case of the run, with status and note",
+     "AC-10 export > commas and quotes do not break the columns",
+     "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "AC-10 export > tom can export",
+     "AC-10 export > vera can export"
+    ]
+   },
+   "G01": {
+    "red": false,
+    "stable": []
+   },
+   "G02": {
+    "red": true,
+    "stable": [
+     "AC-04 start a run > a double click starts one run only"
+    ]
+   },
+   "G03": {
+    "red": true,
+    "stable": [
+     "AC-10 export > commas and quotes do not break the columns"
+    ]
+   },
+   "G04": {
+    "red": true,
+    "stable": [
+     "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not"
+    ]
+   },
+   "G05": {
+    "red": true,
+    "stable": [
+     "AC-03 search > \"Select all\" under a search takes only the cases shown"
+    ]
+   },
+   "G06": {
+    "red": false,
+    "stable": []
+   },
+   "G07": {
+    "red": true,
+    "stable": [
+     "AC-05 results > a page with old data does not overwrite a newer result"
+    ]
+   },
+   "G08": {
+    "red": true,
+    "stable": [
+     "AC-05 results > saving one row keeps what is typed in another row"
+    ]
+   },
+   "G09": {
+    "red": false,
+    "stable": []
+   },
+   "G10": {
+    "red": true,
+    "stable": [
+     "AC-09 archive > results of an archived case stay in the existing run"
+    ]
+   },
+   "H01": {
+    "red": true,
+    "stable": [
+     "AC-11 the server enforces the rights > Tom (tester) cannot add a case",
+     "AC-11 the server enforces the rights > Vera (viewer) cannot add a case",
+     "AC-11 the server enforces the rights > Tom (tester) cannot rename a case",
+     "AC-11 the server enforces the rights > Vera (viewer) cannot rename a case",
+     "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "AC-11 the server enforces the rights > Tom (tester) cannot start a run",
+     "AC-11 the server enforces the rights > Vera (viewer) cannot start a run",
+     "AC-11 the server enforces the rights > Vera (viewer) cannot save a result",
+     "AC-11 the server enforces the rights > rights taken away in another tab apply to a page that is still open"
+    ]
+   },
+   "H02": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN3": {
+   "tests": 76,
+   "red": [],
+   "sec": 74
+  },
+  "CLEAN1": {
+   "tests": 76,
+   "red": [],
+   "sec": 74
+  },
+  "CLEAN2": {
+   "tests": 76,
+   "red": [],
+   "sec": 74
+  },
+  "CLEAN4": {
+   "tests": 76,
+   "red": [],
+   "sec": 75
+  },
+  "C01": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-01 add a case > a title that is blank is refused",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-02 unique titles > renaming follows the length rule: Title is required",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-04 start a run > a blank name: \"Run name is required\"",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Run name is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 75
+  },
+  "CLEAN5": {
+   "tests": 76,
+   "red": [],
+   "sec": 75
+  },
+  "C02": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-02 unique titles > a duplicate that differs only in case or outer spaces is refused",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-02 unique titles > letter case is ignored for non-English letters too",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 75
+  },
+  "C04": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "ok": false,
+     "err": "Error: expect(locator).not.toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: not \"\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-04 start a run > no selected case: \"Select at least one case\"",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C03": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-03 search > shows only titles containing the text, ignoring letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > \"Select all\" under a search takes only the cases shown",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    }
+   ],
+   "sec": 77
+  },
+  "C05": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > \"failed\" with an empty note is refused and the old result stays",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 results > \"failed\" with a blank note is refused and the old result stays",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C06": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 33\\.3%(?!\\d).*Pass rate 0(\\.0)?%/\nReceived string:  \"Progress 0% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 2\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 0% · Pass rate 0% · Passed 0 · Failed 0 …</"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 42\\.9%(?!\\d).*Pass rate 33\\.3%/\nReceived string:  \"Progress 28.6% · Pass rate 33.3% · Passed 1 · Failed 1 · Blocked 1 · Untested 4\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 28.6% · Pass rate 33.3% · Passed 1 · Fa"
+    }
+   ],
+   "sec": 79
+  },
+  "C07": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > saving one row keeps what is typed in another row",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 50(\\.0)?%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Fai"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > three cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 33\\.3%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 33.3% · Pass rate 33.3% · Passed 1 · Failed 0 · Blocked 0 · Untested 2\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 33.3% · Pass rate 33.3% · Passed 1 "
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 66\\.7%(?!\\d).*Pass rate 50(\\.0)?%/\nReceived string:  \"Progress 66.7% · Pass rate 33.3% · Passed 1 · Failed 0 · Blocked 1 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 66.7% · Pass rate 33.3% · Passed 1 ·"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 14\\.3%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 14.3% · Pass rate 14.3% · Passed 1 · Failed 0 · Blocked 0 · Untested 6\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 14.3% · Pass rate 14.3% · Passed 1 "
+    }
+   ],
+   "sec": 79
+  },
+  "C08": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-08 finish > asks when untested cases remain; \"cancel\" leaves the run open",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"confirm\",\n- ]\n+ Array []\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate"
+    },
+    {
+     "t": "AC-08 finish > \"OK\" finishes the run and locks the results",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"confirm\",\n- ]\n+ Array []"
+    }
+   ],
+   "sec": 73
+  },
+  "G01": {
+   "tests": 76,
+   "red": [],
+   "sec": 75
+  },
+  "C10": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > one line per case of the run, with status and note",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,\""
+    },
+    {
+     "t": "AC-10 export > commas and quotes do not break the columns",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"\\\"Open \\\"\\\"File\\\"\\\", then close\\\",failed,\\\"says \\\"\\\"no\\\"\\\", twice\\\"\""
+    },
+    {
+     "t": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,failed,'=1+1\""
+    },
+    {
+     "t": "AC-10 export > tom can export",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,ok\""
+    },
+    {
+     "t": "AC-10 export > vera can export",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,ok\""
+    }
+   ],
+   "sec": 77
+  },
+  "G02": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-04 start a run > a double click starts one run only",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) })\n    13 × locator resolved to 2 elements\n       - unexpected value \"2\"\n"
+    }
+   ],
+   "sec": 79
+  },
+  "G03": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > commas and quotes do not break the columns",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 2\n+ Received  + 4\n\n  Array [\n    Array [\n-     \"Open \\\"File\\\", then close\",\n+     \"Open File\",\n+     \" then close\",\n      \"failed\",\n-     \"says \\\"no\\\", twice\",\n+     \"says no\",\n+     \" twice\",\n    ],\n  ]"
+    }
+   ],
+   "sec": 79
+  },
+  "C09": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-02 unique titles > the title of an archived case can be used again",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > an archived case leaves the list for good",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > a case archived after it was selected does not get into the run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "AC-09 archive > results of an archived case stay in the existing run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    }
+   ],
+   "sec": 84
+  },
+  "G04": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -1,10 +1,10 @@\n  Array [\n    Array [\n      \"A\",\n      \"failed\",\n-     \"'=1+1\",\n+     \"=1+1\",\n    ],\n    Array [\n      \"B\",\n      \"failed\",\n      \"a=b\","
+    }
+   ],
+   "sec": 76
+  },
+  "G05": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-03 search > \"Select all\" under a search takes only the cases shown",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('combobox', { name: /^Status of / })\nExpected: 2\nReceived: 3\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('combobox', { name: /^Status of / }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: /^Status of / })\n    13 × locator resolved to 3 elements\n       - unexpected value \"3\"\n"
+    }
+   ],
+   "sec": 75
+  },
+  "G06": {
+   "tests": 76,
+   "red": [],
+   "sec": 74
+  },
+  "G07": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > a page with old data does not overwrite a newer result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('alert')\nExpected pattern: /Someone else changed this result/\nReceived string:  \"\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "G08": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > saving one row keeps what is typed in another row",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByRole('combobox', { name: 'Status of Two', exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByRole('combobox', { name: 'Status of Two', exact: true }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: 'Status of Two', exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "G09": {
+   "tests": 76,
+   "red": [],
+   "sec": 79
+  },
+  "G10": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-09 archive > results of an archived case stay in the existing run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator: getByRole('combobox', { name: 'Status of Old', exact: true })\nExpected: \"failed\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveValue\" getByRole('combobox', { name: 'Status of Old', exact: true }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: 'Status of Old', exact: true })\n"
+    }
+   ],
+   "sec": 74
+  },
+  "H01": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot add a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot add a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot rename a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot rename a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot start a run",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot start a run",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot save a result",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > rights taken away in another tab apply to a page that is still open",
+     "ok": false,
+     "err": "Error: expect(locator).not.toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: not \"\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 75
+  },
+  "H02": {
+   "tests": 76,
+   "red": [],
+   "sec": 75
+  },
+  "C02.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-02 unique titles > a duplicate that differs only in case or outer spaces is refused",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-02 unique titles > letter case is ignored for non-English letters too",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 75
+  },
+  "C02.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-02 unique titles > a duplicate that differs only in case or outer spaces is refused",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-02 unique titles > letter case is ignored for non-English letters too",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"A case with this title already exists\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C01.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-01 add a case > a title that is blank is refused",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-02 unique titles > renaming follows the length rule: Title is required",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-04 start a run > a blank name: \"Run name is required\"",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Run name is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C01.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-01 add a case > a title that is blank is refused",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-02 unique titles > renaming follows the length rule: Title is required",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Title is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-04 start a run > a blank name: \"Run name is required\"",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Run name is required\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 78
+  },
+  "C03.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-03 search > shows only titles containing the text, ignoring letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > \"Select all\" under a search takes only the cases shown",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    }
+   ],
+   "sec": 77
+  },
+  "C03.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-03 search > shows only titles containing the text, ignoring letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > \"Select all\" under a search takes only the cases shown",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 2\nReceived: 0\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 0 elements\n       - unexpected value "
+    }
+   ],
+   "sec": 78
+  },
+  "C04.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "ok": false,
+     "err": "Error: expect(locator).not.toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: not \"\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-04 start a run > no selected case: \"Select at least one case\"",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C04.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "ok": false,
+     "err": "Error: expect(locator).not.toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: not \"\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-04 start a run > no selected case: \"Select at least one case\"",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Select at least one case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C05.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > \"failed\" with an empty note is refused and the old result stays",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 results > \"failed\" with a blank note is refused and the old result stays",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C06.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 33\\.3%(?!\\d).*Pass rate 0(\\.0)?%/\nReceived string:  \"Progress 0% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 2\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 0% · Pass rate 0% · Passed 0 · Failed 0 …</"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 42\\.9%(?!\\d).*Pass rate 33\\.3%/\nReceived string:  \"Progress 28.6% · Pass rate 33.3% · Passed 1 · Failed 1 · Blocked 1 · Untested 4\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 28.6% · Pass rate 33.3% · Passed 1 · Fa"
+    }
+   ],
+   "sec": 77
+  },
+  "C05.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > \"failed\" with an empty note is refused and the old result stays",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    },
+    {
+     "t": "AC-05 results > \"failed\" with a blank note is refused and the old result stays",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: \"Add a note to a failed case\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "C06.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 33\\.3%(?!\\d).*Pass rate 0(\\.0)?%/\nReceived string:  \"Progress 0% · Pass rate 0% · Passed 0 · Failed 0 · Blocked 1 · Untested 2\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 0% · Pass rate 0% · Passed 0 · Failed 0 …</"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 42\\.9%(?!\\d).*Pass rate 33\\.3%/\nReceived string:  \"Progress 28.6% · Pass rate 33.3% · Passed 1 · Failed 1 · Blocked 1 · Untested 4\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 28.6% · Pass rate 33.3% · Passed 1 · Fa"
+    }
+   ],
+   "sec": 79
+  },
+  "C07.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > saving one row keeps what is typed in another row",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 50(\\.0)?%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Fai"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > three cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 33\\.3%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 33.3% · Pass rate 33.3% · Passed 1 · Failed 0 · Blocked 0 · Untested 2\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 33.3% · Pass rate 33.3% · Passed 1 "
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 66\\.7%(?!\\d).*Pass rate 50(\\.0)?%/\nReceived string:  \"Progress 66.7% · Pass rate 33.3% · Passed 1 · Failed 0 · Blocked 1 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 66.7% · Pass rate 33.3% · Passed 1 ·"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 14\\.3%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 14.3% · Pass rate 14.3% · Passed 1 · Failed 0 · Blocked 0 · Untested 6\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    14 × locator resolved to <p id=\"summary\">Progress 14.3% · Pass rate 14.3% · Passed 1 "
+    }
+   ],
+   "sec": 74
+  },
+  "C07.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > saving one row keeps what is typed in another row",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 50(\\.0)?%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 50% · Pass rate 50% · Passed 1 · Failed 0 · Blocked 0 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 50% · Pass rate 50% · Passed 1 · Fai"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > three cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 33\\.3%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 33.3% · Pass rate 33.3% · Passed 1 · Failed 0 · Blocked 0 · Untested 2\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 33.3% · Pass rate 33.3% · Passed 1 "
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 66\\.7%(?!\\d).*Pass rate 50(\\.0)?%/\nReceived string:  \"Progress 66.7% · Pass rate 33.3% · Passed 1 · Failed 0 · Blocked 1 · Untested 1\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    14 × locator resolved to <p id=\"summary\">Progress 66.7% · Pass rate 33.3% · Passed 1 ·"
+    },
+    {
+     "t": "AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByText(/Progress.*Pass rate/)\nExpected pattern: /Progress 14\\.3%(?!\\d).*Pass rate 100(\\.0)?%/\nReceived string:  \"Progress 14.3% · Pass rate 14.3% · Passed 1 · Failed 0 · Blocked 0 · Untested 6\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByText(/Progress.*Pass rate/) with timeout 5000ms\n  - waiting for getByText(/Progress.*Pass rate/)\n    13 × locator resolved to <p id=\"summary\">Progress 14.3% · Pass rate 14.3% · Passed 1 "
+    }
+   ],
+   "sec": 73
+  },
+  "C08.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-08 finish > asks when untested cases remain; \"cancel\" leaves the run open",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"confirm\",\n- ]\n+ Array []\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate"
+    },
+    {
+     "t": "AC-08 finish > \"OK\" finishes the run and locks the results",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"confirm\",\n- ]\n+ Array []"
+    }
+   ],
+   "sec": 75
+  },
+  "C08.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-08 finish > asks when untested cases remain; \"cancel\" leaves the run open",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"confirm\",\n- ]\n+ Array []\n\nCall Log:\n- Timeout 5000ms exceeded while waiting on the predicate"
+    },
+    {
+     "t": "AC-08 finish > \"OK\" finishes the run and locks the results",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 3\n+ Received  + 1\n\n- Array [\n-   \"confirm\",\n- ]\n+ Array []"
+    }
+   ],
+   "sec": 76
+  },
+  "C09.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-02 unique titles > the title of an archived case can be used again",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    14 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > an archived case leaves the list for good",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > a case archived after it was selected does not get into the run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "AC-09 archive > results of an archived case stay in the existing run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    }
+   ],
+   "sec": 81
+  },
+  "C09.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-02 unique titles > the title of an archived case can be used again",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-03 search > does not find archived cases",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > an archived case leaves the list for good",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > a case archived after it was selected does not get into the run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-09 archive > a page that still shows the archived case cannot put it into a run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 1 element\n       - unexpected value \""
+    },
+    {
+     "t": "AC-09 archive > results of an archived case stay in the existing run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('checkbox', { name: /^Select (?!all$)/ }) })\n    13 × locator resolved to 2 elements\n       - unexpected value "
+    }
+   ],
+   "sec": 86
+  },
+  "C10.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > one line per case of the run, with status and note",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,\""
+    },
+    {
+     "t": "AC-10 export > commas and quotes do not break the columns",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"\\\"Open \\\"\\\"File\\\"\\\", then close\\\",failed,\\\"says \\\"\\\"no\\\"\\\", twice\\\"\""
+    },
+    {
+     "t": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,failed,'=1+1\""
+    },
+    {
+     "t": "AC-10 export > tom can export",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,ok\""
+    },
+    {
+     "t": "AC-10 export > vera can export",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,ok\""
+    }
+   ],
+   "sec": 79
+  },
+  "G02.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-04 start a run > a double click starts one run only",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) })\n    13 × locator resolved to 2 elements\n       - unexpected value \"2\"\n"
+    }
+   ],
+   "sec": 78
+  },
+  "C10.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > one line per case of the run, with status and note",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,\""
+    },
+    {
+     "t": "AC-10 export > commas and quotes do not break the columns",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"\\\"Open \\\"\\\"File\\\"\\\", then close\\\",failed,\\\"says \\\"\\\"no\\\"\\\", twice\\\"\""
+    },
+    {
+     "t": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,failed,'=1+1\""
+    },
+    {
+     "t": "AC-10 export > tom can export",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,ok\""
+    },
+    {
+     "t": "AC-10 export > vera can export",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"A,passed,ok\""
+    }
+   ],
+   "sec": 80
+  },
+  "G02.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-04 start a run > a double click starts one run only",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) })\nExpected: 1\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) }) with timeout 5000ms\n  - waiting for getByRole('row').filter({ has: getByRole('link', { name: 'Run', exact: true }) })\n    13 × locator resolved to 2 elements\n       - unexpected value \"2\"\n"
+    }
+   ],
+   "sec": 78
+  },
+  "G03.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > commas and quotes do not break the columns",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 2\n+ Received  + 4\n\n  Array [\n    Array [\n-     \"Open \\\"File\\\", then close\",\n+     \"Open File\",\n+     \" then close\",\n      \"failed\",\n-     \"says \\\"no\\\", twice\",\n+     \"says no\",\n+     \" twice\",\n    ],\n  ]"
+    }
+   ],
+   "sec": 78
+  },
+  "G03.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > commas and quotes do not break the columns",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 2\n+ Received  + 4\n\n  Array [\n    Array [\n-     \"Open \\\"File\\\", then close\",\n+     \"Open File\",\n+     \" then close\",\n      \"failed\",\n-     \"says \\\"no\\\", twice\",\n+     \"says no\",\n+     \" twice\",\n    ],\n  ]"
+    }
+   ],
+   "sec": 79
+  },
+  "G04.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -1,10 +1,10 @@\n  Array [\n    Array [\n      \"A\",\n      \"failed\",\n-     \"'=1+1\",\n+     \"=1+1\",\n    ],\n    Array [\n      \"B\",\n      \"failed\",\n      \"a=b\","
+    }
+   ],
+   "sec": 76
+  },
+  "G04.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not",
+     "ok": false,
+     "err": "Error: expect(received).toEqual(expected) // deep equality\n\n- Expected  - 1\n+ Received  + 1\n\n@@ -1,10 +1,10 @@\n  Array [\n    Array [\n      \"A\",\n      \"failed\",\n-     \"'=1+1\",\n+     \"=1+1\",\n    ],\n    Array [\n      \"B\",\n      \"failed\",\n      \"a=b\","
+    }
+   ],
+   "sec": 76
+  },
+  "G05.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-03 search > \"Select all\" under a search takes only the cases shown",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('combobox', { name: /^Status of / })\nExpected: 2\nReceived: 3\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('combobox', { name: /^Status of / }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: /^Status of / })\n    13 × locator resolved to 3 elements\n       - unexpected value \"3\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "G05.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-03 search > \"Select all\" under a search takes only the cases shown",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByRole('combobox', { name: /^Status of / })\nExpected: 2\nReceived: 3\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByRole('combobox', { name: /^Status of / }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: /^Status of / })\n    13 × locator resolved to 3 elements\n       - unexpected value \"3\"\n"
+    }
+   ],
+   "sec": 78
+  },
+  "G07.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > a page with old data does not overwrite a newer result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('alert')\nExpected pattern: /Someone else changed this result/\nReceived string:  \"\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 79
+  },
+  "G07.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > a page with old data does not overwrite a newer result",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveText(expected) failed\n\nLocator: getByRole('alert')\nExpected pattern: /Someone else changed this result/\nReceived string:  \"\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "G08.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > saving one row keeps what is typed in another row",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByRole('combobox', { name: 'Status of Two', exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByRole('combobox', { name: 'Status of Two', exact: true }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: 'Status of Two', exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    }
+   ],
+   "sec": 75
+  },
+  "G10.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-09 archive > results of an archived case stay in the existing run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator: getByRole('combobox', { name: 'Status of Old', exact: true })\nExpected: \"failed\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveValue\" getByRole('combobox', { name: 'Status of Old', exact: true }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: 'Status of Old', exact: true })\n"
+    }
+   ],
+   "sec": 75
+  },
+  "G08.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-05 results > saving one row keeps what is typed in another row",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByRole('combobox', { name: 'Status of Two', exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByRole('combobox', { name: 'Status of Two', exact: true }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: 'Status of Two', exact: true })\n    13 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "G10.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-09 archive > results of an archived case stay in the existing run",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator: getByRole('combobox', { name: 'Status of Old', exact: true })\nExpected: \"failed\"\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toHaveValue\" getByRole('combobox', { name: 'Status of Old', exact: true }) with timeout 5000ms\n  - waiting for getByRole('combobox', { name: 'Status of Old', exact: true })\n"
+    }
+   ],
+   "sec": 77
+  },
+  "H01.2": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot add a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot add a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot rename a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot rename a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot start a run",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot start a run",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot save a result",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > rights taken away in another tab apply to a page that is still open",
+     "ok": false,
+     "err": "Error: expect(locator).not.toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: not \"\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    13 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 77
+  },
+  "H01.3": {
+   "tests": 76,
+   "red": [
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot add a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot add a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot rename a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot rename a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot archive a case",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Tom (tester) cannot start a run",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot start a run",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > Vera (viewer) cannot save a result",
+     "ok": false,
+     "err": "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 400\nReceived:    200"
+    },
+    {
+     "t": "AC-11 the server enforces the rights > rights taken away in another tab apply to a page that is still open",
+     "ok": false,
+     "err": "Error: expect(locator).not.toHaveText(expected) failed\n\nLocator:  getByRole('alert')\nExpected: not \"\"\nReceived: \"\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"not toHaveText\" getByRole('alert') with timeout 5000ms\n  - waiting for getByRole('alert')\n    14 × locator resolved to <p id=\"msg\" role=\"alert\"></p>\n       - unexpected value \"\"\n"
+    }
+   ],
+   "sec": 78
+  }
+ }
+}

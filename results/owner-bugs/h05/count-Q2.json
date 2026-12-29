@@ -1,0 +1,54 @@
+{
+ "sum": {
+  "name": "count-Q2",
+  "tests": 72,
+  "broken": [],
+  "redEveryClean": [
+   "known defects > D-1: a result entered while another one is being saved is not lost",
+   "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested"
+  ],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 1,
+  "bugs": {
+   "H05": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN1": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 93
+  },
+  "H05": {
+   "tests": 72,
+   "red": [
+    {
+     "t": "known defects > D-1: a result entered while another one is being saved is not lost",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveValue(expected) failed\n\nLocator:  getByLabel('Status of Two', { exact: true })\nExpected: \"failed\"\nReceived: \"untested\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveValue\" getByLabel('Status of Two', { exact: true }) with timeout 5000ms\n  - waiting for getByLabel('Status of Two', { exact: true })\n    14 × locator resolved to <select aria-label=\"Status of Two\">…</select>\n       - unexpected value \"untested\"\n"
+    },
+    {
+     "t": "known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested",
+     "ok": false,
+     "err": "Error: finished without a question\n\nexpect(locator).toHaveText(expected) failed\n\nLocator:  locator('#state')\nExpected: \"In progress\"\nReceived: \"Finished\"\nTimeout:  5000ms\n\nCall log:\n  - finished without a question locator('#state') with timeout 5000ms\n  - waiting for locator('#state')\n    14 × locator resolved to <p id=\"state\">Finished</p>\n       - unexpected value \"Finished\"\n"
+    }
+   ],
+   "sec": 95
+  }
+ }
+}

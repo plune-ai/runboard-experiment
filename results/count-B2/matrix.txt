@@ -1,0 +1,23 @@
+{"name":"count-B2","tests":64,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | AC-01 add a case > blank title is refused ;; AC-02 unique titles > renaming follows the same length rules
+C02 RED x3 | AC-02 unique titles > adding "LOGIN WORKS" next to "Login works" is refused ;; AC-02 unique titles > adding "  login works " next to "Login works" is refused
+C03 RED x3 | AC-03 search > finds the text anywhere in the title, ignoring letter case ;; AC-03 search > does not bring back archived cases
+C04 RED x3 | AC-09 archive > a case selected before archiving does not get into the run ;; AC-09 archive > a case archived in another tab cannot be put into a run from a stale list
+C05 RED x3 | AC-05 results > "failed" with no note is not saved ;; AC-05 results > "failed" with a blank note is not saved
+C06 RED x3 | AC-06 and AC-07 progress and pass rate > follow every saved result ;; AC-06 and AC-07 progress and pass rate > unsaved changes do not count
+C07 RED x3 | AC-06 and AC-07 progress and pass rate > follow every saved result ;; AC-06 and AC-07 progress and pass rate > a result set back to untested no longer counts
+C08 RED x3 | AC-08 finish > asks when untested cases remain; declining keeps the run open ;; AC-08 finish > accepting finishes the run and locks the results
+C09 RED x3 | AC-02 unique titles > the title of an archived case is free again, for adding and renaming ;; AC-03 search > does not bring back archived cases
+C10 RED x3 | AC-11 roles > Vera looks and exports, nothing else ;; AC-10 export > has the header and one line per case, with saved results only
+G01 RED x3 | AC-08 finish > renaming a case later does not rewrite a finished run
+G02 RED x3 | AC-04 start a run > a double click starts one run
+G03 RED x3 | AC-10 export > commas, quotes and non-Latin letters survive
+G04 RED x3 | AC-10 export > a note that looks like a formula is not exported as one
+G05 RED x3 | AC-03 search > "Select all" takes only the cases found
+G06 green | 
+G07 RED x3 | AC-05 results > a stale tab does not silently overwrite a newer result
+G08 RED x3 | AC-05 results > saving one row keeps what is typed in another
+G09 green | 
+G10 RED x3 | AC-09 archive > a run started earlier keeps the archived case and its result
+H01 RED x3 | AC-11 roles > are enforced by the server, not only by hidden buttons > Tom (tester) cannot manage cases or start runs ;; AC-11 roles > are enforced by the server, not only by hidden buttons > Vera (viewer) cannot manage cases or start runs
+H02 green | 

@@ -1,0 +1,29 @@
+{
+ "sum": {
+  "name": "count-Q3",
+  "tests": 76,
+  "broken": [],
+  "redEveryClean": [],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 1,
+  "bugs": {
+   "H04": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN1": {
+   "tests": 76,
+   "red": [],
+   "sec": 70
+  },
+  "H04": {
+   "tests": 76,
+   "red": [],
+   "sec": 70
+  }
+ }
+}

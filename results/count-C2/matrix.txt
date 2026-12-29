@@ -1,0 +1,23 @@
+{"name":"count-C2","tests":15,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 green | 
+C02 green | 
+C03 RED x3 | Search filters cases by substring ignoring case ;; Search on Cases tab filters case-insensitively
+C04 green | 
+C05 green | 
+C06 green | 
+C07 RED x3 | Run 6 static checks > Pass rate equals passed divided by non-untested cases
+C08 RED x3 | Finish run with untested cases asks for confirmation; dismissing keeps run open ;; Selecting failed in a status dropdown changes the selected value
+C09 green | 
+C10 RED x3 | Export CSV downloads file with header and one line per case
+G01 green | 
+G02 green | 
+G03 green | 
+G04 green | 
+G05 green | 
+G06 green | 
+G07 green | 
+G08 green | 
+G09 green | 
+G10 green | 
+H01 green | 
+H02 green | 

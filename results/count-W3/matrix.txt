@@ -1,0 +1,23 @@
+{"name":"count-W3","tests":51,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | An empty title, or one of spaces only, is refused ;; A run without a name, or with a name of spaces only, is refused
+C02 RED x3 | A case with an existing title in other letter case is not added
+C03 RED x3 | Search finds text anywhere in the title, in any letter case, among active cases only ;; A selection survives a search, and "Select all" takes only the cases shown
+C04 RED x3 | A run without a selected case is refused
+C05 RED x3 | The note of a failed case cannot be removed while it stays failed ;; Failed without a note is refused and the earlier result stays
+C06 RED x3 | A run with only blocked results has a pass rate of 0%, not "n/a" ;; Progress and pass rate are right with all four statuses in one run
+C07 RED x3 | Progress and pass rate are right with all four statuses in one run ;; Progress and pass rate are shown with one decimal
+C08 RED x3 | Finish run with untested cases asks first, and Cancel keeps the run open
+C09 RED x3 | A case archived in another tab does not get into a new run ;; An archived case leaves the list and "Select all" does not put it into a new run
+C10 RED x3 | Commas, quotes and non-English letters survive the CSV export ;; The CSV has the header and one right line per case, whatever its status
+G01 RED x3 | A renamed case has its new title in an open run and its old title in a finished run
+G02 RED x3 | A double click on "Start run" starts one run
+G03 RED x3 | Commas, quotes and non-English letters survive the CSV export
+G04 RED x3 | Text that starts with "=" is not exported as a spreadsheet formula
+G05 RED x3 | A selection survives a search, and "Select all" takes only the cases shown
+G06 green | 
+G07 RED x3 | A result changed by someone else is not overwritten unnoticed
+G08 RED x3 | Saving one row keeps what is typed but not yet saved in another row
+G09 RED x3 | HTML typed into titles, run names and notes is shown as plain text
+G10 RED x3 | Archiving a case does not remove it from a run already started
+H01 RED x3 | The server refuses Tom everything except saving results ;; The server refuses Vera when a result is saved without using the page
+H02 green | 

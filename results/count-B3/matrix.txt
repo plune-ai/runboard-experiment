@@ -1,0 +1,23 @@
+{"name":"count-B3","tests":57,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | AC-01 add a case > rejects an blank title ;; AC-02 unique titles > renaming is refused with "Title is required"
+C02 RED x3 | AC-02 unique titles > rejects adding "lOGIN" when "Login" exists ;; AC-02 unique titles > rejects adding "  login " when "Login" exists
+C03 RED x3 | AC-03 search > shows only cases whose title contains the text, ignoring letter case ;; AC-03 search > does not find archived cases
+C04 RED x3 | AC-09 archive > a tab opened before the archiving cannot start a run with the case ;; AC-04 start a run > rejects a run without cases
+C05 RED x3 | AC-05 results and notes > "failed" with no note is refused and not saved ;; AC-05 results and notes > "failed" with a blank note is refused and not saved
+C06 RED x3 | AC-06 progress and AC-07 pass rate > follow the results as they are saved
+C07 RED x3 | AC-06 progress and AC-07 pass rate > follow the results as they are saved ;; AC-06 progress and AC-07 pass rate > go back down when a result is reset to untested
+C08 RED x3 | AC-08 finish > asks for confirmation when untested cases remain, and can be cancelled
+C09 RED x3 | AC-02 unique titles > the title of an archived case can be reused ;; AC-03 search > does not find archived cases
+C10 RED x3 | AC-10 export > downloads the header and one line per case, in progress and finished ;; AC-10 export > exports the run that is open, also for a viewer
+G01 green | 
+G02 RED x3 | AC-04 start a run > a double click on "Start run" starts one run
+G03 RED x3 | AC-10 export > downloads the header and one line per case, in progress and finished
+G04 green | 
+G05 RED x3 | AC-04 start a run > "Select all" takes only the cases the search shows
+G06 green | 
+G07 RED x3 | AC-05 results and notes > a stale tab does not silently overwrite a newer result
+G08 RED x3 | AC-05 results and notes > saving one case keeps unsaved edits of another
+G09 green | 
+G10 RED x3 | AC-09 archive > existing runs keep the archived case and its result
+H01 RED x3 | AC-11 roles > Tom (tester) is refused even through controls left over from Anna ;; AC-11 roles > Vera (viewer) is refused even through controls left over from Anna
+H02 green | 

@@ -1,0 +1,406 @@
+{
+ "sum": {
+  "name": "count-C2",
+  "tests": 15,
+  "broken": [],
+  "redEveryClean": [],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 5,
+  "bugs": {
+   "C01": {
+    "red": false,
+    "stable": []
+   },
+   "C02": {
+    "red": false,
+    "stable": []
+   },
+   "C03": {
+    "red": true,
+    "stable": [
+     "Search filters cases by substring ignoring case",
+     "Search on Cases tab filters case-insensitively"
+    ]
+   },
+   "C04": {
+    "red": false,
+    "stable": []
+   },
+   "C05": {
+    "red": false,
+    "stable": []
+   },
+   "C06": {
+    "red": false,
+    "stable": []
+   },
+   "C07": {
+    "red": true,
+    "stable": [
+     "Run 6 static checks > Pass rate equals passed divided by non-untested cases"
+    ]
+   },
+   "C08": {
+    "red": true,
+    "stable": [
+     "Finish run with untested cases asks for confirmation; dismissing keeps run open",
+     "Selecting failed in a status dropdown changes the selected value",
+     "Typing a note into a row note field shows the text"
+    ]
+   },
+   "C09": {
+    "red": false,
+    "stable": []
+   },
+   "C10": {
+    "red": true,
+    "stable": [
+     "Export CSV downloads file with header and one line per case"
+    ]
+   },
+   "G01": {
+    "red": false,
+    "stable": []
+   },
+   "G02": {
+    "red": false,
+    "stable": []
+   },
+   "G03": {
+    "red": false,
+    "stable": []
+   },
+   "G04": {
+    "red": false,
+    "stable": []
+   },
+   "G05": {
+    "red": false,
+    "stable": []
+   },
+   "G06": {
+    "red": false,
+    "stable": []
+   },
+   "G07": {
+    "red": false,
+    "stable": []
+   },
+   "G08": {
+    "red": false,
+    "stable": []
+   },
+   "G09": {
+    "red": false,
+    "stable": []
+   },
+   "G10": {
+    "red": false,
+    "stable": []
+   },
+   "H01": {
+    "red": false,
+    "stable": []
+   },
+   "H02": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN1": {
+   "tests": 15,
+   "red": [],
+   "sec": 9
+  },
+  "CLEAN2": {
+   "tests": 15,
+   "red": [],
+   "sec": 9
+  },
+  "CLEAN5": {
+   "tests": 15,
+   "red": [],
+   "sec": 9
+  },
+  "CLEAN4": {
+   "tests": 15,
+   "red": [],
+   "sec": 9
+  },
+  "CLEAN3": {
+   "tests": 15,
+   "red": [],
+   "sec": 9
+  },
+  "C01": {
+   "tests": 15,
+   "red": [],
+   "sec": 9
+  },
+  "C02": {
+   "tests": 15,
+   "red": [],
+   "sec": 8
+  },
+  "C04": {
+   "tests": 15,
+   "red": [],
+   "sec": 8
+  },
+  "C05": {
+   "tests": 15,
+   "red": [],
+   "sec": 8
+  },
+  "C06": {
+   "tests": 15,
+   "red": [],
+   "sec": 8
+  },
+  "C07": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Run 6 static checks > Pass rate equals passed divided by non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/Pass rate.*50%/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText(/Pass rate.*50%/i) with timeout 5000ms\n  - waiting for getByText(/Pass rate.*50%/i)\n"
+    }
+   ],
+   "sec": 14
+  },
+  "C09": {
+   "tests": 15,
+   "red": [],
+   "sec": 7
+  },
+  "G01": {
+   "tests": 15,
+   "red": [],
+   "sec": 7
+  },
+  "C10": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Export CSV downloads file with header and one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"Login with a valid password,passed,\""
+    }
+   ],
+   "sec": 8
+  },
+  "C03": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Search filters cases by substring ignoring case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('checkbox', { name: 'Select Login with a valid password', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('checkbox', { name: 'Select Login with a valid password', exact: true }) with timeout 5000ms\n  - waiting for getByRole('checkbox', { name: 'Select Login with a valid password', exact: true })\n"
+    },
+    {
+     "t": "Search on Cases tab filters case-insensitively",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Login with a valid pass"
+    }
+   ],
+   "sec": 20
+  },
+  "G02": {
+   "tests": 15,
+   "red": [],
+   "sec": 7
+  },
+  "G03": {
+   "tests": 15,
+   "red": [],
+   "sec": 7
+  },
+  "G04": {
+   "tests": 15,
+   "red": [],
+   "sec": 7
+  },
+  "G05": {
+   "tests": 15,
+   "red": [],
+   "sec": 7
+  },
+  "G06": {
+   "tests": 15,
+   "red": [],
+   "sec": 6
+  },
+  "G07": {
+   "tests": 15,
+   "red": [],
+   "sec": 6
+  },
+  "G08": {
+   "tests": 15,
+   "red": [],
+   "sec": 6
+  },
+  "G09": {
+   "tests": 15,
+   "red": [],
+   "sec": 6
+  },
+  "G10": {
+   "tests": 15,
+   "red": [],
+   "sec": 6
+  },
+  "H01": {
+   "tests": 15,
+   "red": [],
+   "sec": 5
+  },
+  "H02": {
+   "tests": 15,
+   "red": [],
+   "sec": 5
+  },
+  "C08": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Finish run with untested cases asks for confirmation; dismissing keeps run open",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByText('Finished', { exact: true })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByText('Finished', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Finished', { exact: true })\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    },
+    {
+     "t": "Selecting failed in a status dropdown changes the selected value",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    },
+    {
+     "t": "Typing a note into a row note field shows the text",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    }
+   ],
+   "sec": 73
+  },
+  "C07.2": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Run 6 static checks > Pass rate equals passed divided by non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/Pass rate.*50%/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText(/Pass rate.*50%/i) with timeout 5000ms\n  - waiting for getByText(/Pass rate.*50%/i)\n"
+    }
+   ],
+   "sec": 11
+  },
+  "C07.3": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Run 6 static checks > Pass rate equals passed divided by non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText(/Pass rate.*50%/i)\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText(/Pass rate.*50%/i) with timeout 5000ms\n  - waiting for getByText(/Pass rate.*50%/i)\n"
+    }
+   ],
+   "sec": 11
+  },
+  "C03.2": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Search filters cases by substring ignoring case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('checkbox', { name: 'Select Login with a valid password', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('checkbox', { name: 'Select Login with a valid password', exact: true }) with timeout 5000ms\n  - waiting for getByRole('checkbox', { name: 'Select Login with a valid password', exact: true })\n"
+    },
+    {
+     "t": "Search on Cases tab filters case-insensitively",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Login with a valid pass"
+    }
+   ],
+   "sec": 17
+  },
+  "C10.2": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Export CSV downloads file with header and one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"Login with a valid password,passed,\""
+    }
+   ],
+   "sec": 5
+  },
+  "C03.3": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Search filters cases by substring ignoring case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('checkbox', { name: 'Select Login with a valid password', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('checkbox', { name: 'Select Login with a valid password', exact: true }) with timeout 5000ms\n  - waiting for getByRole('checkbox', { name: 'Select Login with a valid password', exact: true })\n"
+    },
+    {
+     "t": "Search on Cases tab filters case-insensitively",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Login with a valid pass"
+    }
+   ],
+   "sec": 17
+  },
+  "C10.3": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Export CSV downloads file with header and one line per case",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"Case,Status,Note\"\nReceived: \"Login with a valid password,passed,\""
+    }
+   ],
+   "sec": 5
+  },
+  "C08.2": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Finish run with untested cases asks for confirmation; dismissing keeps run open",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByText('Finished', { exact: true })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByText('Finished', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Finished', { exact: true })\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    },
+    {
+     "t": "Selecting failed in a status dropdown changes the selected value",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    },
+    {
+     "t": "Typing a note into a row note field shows the text",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    }
+   ],
+   "sec": 72
+  },
+  "C08.3": {
+   "tests": 15,
+   "red": [
+    {
+     "t": "Finish run with untested cases asks for confirmation; dismissing keeps run open",
+     "ok": false,
+     "err": "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  getByText('Finished', { exact: true })\nExpected: 0\nReceived: 1\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" getByText('Finished', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Finished', { exact: true })\n    14 × locator resolved to 1 element\n       - unexpected value \"1\"\n"
+    },
+    {
+     "t": "Selecting failed in a status dropdown changes the selected value",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    },
+    {
+     "t": "Typing a note into a row note field shows the text",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    }
+   ],
+   "sec": 72
+  }
+ }
+}

@@ -1,0 +1,31 @@
+▸ Automating the case results/count-W2/casefiles/a6b2e823-b08c-42bf-8487-9154746ab857.md from /tmp/auto-count-W2-MQIZ/repo/runs/d6b75b2c-eeed-4fbb-afc6-2cab022a3ffa…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/d6b75b2c-eeed-4fbb-afc6-2cab022a3ffa/testcases
+  ▸ automate — human case: 3 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 3/3 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/export-csv-formula-escaping.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the case "=1+1" → export-csv-formula-escaping.spec.ts
+  ✓ 2. Select it, start the run "Formula" and save the case as passed with the note "@x" → export-csv-formula-escaping.spec.ts
+  ✓ 3. Press "Export CSV" → export-csv-formula-escaping.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4463→2165 tok  $0.0306
+  total     6628 tok  $0.0306
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6628 tokens · $0.0306
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/d6b75b2c-eeed-4fbb-afc6-2cab022a3ffa

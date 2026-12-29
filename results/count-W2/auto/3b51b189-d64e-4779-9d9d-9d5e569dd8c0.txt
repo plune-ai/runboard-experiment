@@ -1,0 +1,32 @@
+▸ Automating the case results/count-W2/casefiles/3b51b189-d64e-4779-9d9d-9d5e569dd8c0.md from /tmp/auto-count-W2-MQIZ/repo/runs/d1f81e22-2eaf-4755-a343-3d5fb6ae90c6…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/d1f81e22-2eaf-4755-a343-3d5fb6ae90c6/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/cases-from-different-searches.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the cases "Login", "Export" and "Logout" → cases-from-different-searches.spec.ts
+  ✓ 2. Type "login" in Search and select Login → cases-from-different-searches.spec.ts
+  ✓ 3. Type "export" in Search and select Export; check that "2 selected" is shown → cases-from-different-searches.spec.ts
+  ✓ 4. Without clearing Search, type the run name "Picked" and press "Start run" → cases-from-different-searches.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4502→1703 tok  $0.0260
+  total     6205 tok  $0.0260
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6205 tokens · $0.0260
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/d1f81e22-2eaf-4755-a343-3d5fb6ae90c6

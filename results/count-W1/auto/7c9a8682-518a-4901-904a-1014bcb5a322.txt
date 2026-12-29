@@ -1,0 +1,34 @@
+▸ Automating the case results/count-W1/casefiles/7c9a8682-518a-4901-904a-1014bcb5a322.md from /tmp/auto-count-W1-zSob/repo/runs/58cca6e7-b194-4448-b0d9-d02ae795d17c…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W1-zSob/repo/runs/58cca6e7-b194-4448-b0d9-d02ae795d17c/testcases
+  ▸ automate — human case: 3 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W1-zSob/repo · spec → /tmp/auto-count-W1-zSob/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W1-zSob/repo/tests (config: /tmp/auto-count-W1-zSob/repo/playwright.config.ts)
+  ▸ automate — step map: 3/3 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W1-zSob/repo/tests ===
+  /tmp/auto-count-W1-zSob/repo/tests/case-insensitive-non-english-title.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. Open a new workspace as Anna and add the case "Été" → case-insensitive-non-english-title.spec.ts
+  ✓ 2. Try to add "éTÉ" and read the message → case-insensitive-non-english-title.spec.ts
+  ✓ 3. Type "ÉTÉ" in Search → case-insensitive-non-english-title.spec.ts
+
+Expected results no assertion names — check them by hand:
+  ✗ The second title is refused with "A case with this title already exists", and the search finds the case "Été".
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4427→1219 tok  $0.0210
+  total     5646 tok  $0.0210
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      5646 tokens · $0.0210
+  Artifacts: /tmp/auto-count-W1-zSob/repo/runs/58cca6e7-b194-4448-b0d9-d02ae795d17c

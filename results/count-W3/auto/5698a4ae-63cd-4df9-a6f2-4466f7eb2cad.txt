@@ -1,0 +1,31 @@
+▸ Automating the case results/count-W3/casefiles/5698a4ae-63cd-4df9-a6f2-4466f7eb2cad.md from /tmp/auto-count-W3-treh/repo/runs/18178828-a649-47be-b7a9-fbfb7f409406…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W3-treh/repo/runs/18178828-a649-47be-b7a9-fbfb7f409406/testcases
+  ▸ automate — human case: 3 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W3-treh/repo · spec → /tmp/auto-count-W3-treh/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W3-treh/repo/tests (config: /tmp/auto-count-W3-treh/repo/playwright.config.ts)
+  ▸ automate — step map: 3/3 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W3-treh/repo/tests ===
+  /tmp/auto-count-W3-treh/repo/tests/archived-case-excluded-from-run.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, open a new empty workspace, add the cases "One" and "Two", and select both → archived-case-excluded-from-run.spec.ts
+  ✓ 2. Open the same workspace in a second tab and archive "One" there → archived-case-excluded-from-run.spec.ts
+  ✓ 3. In the first tab, without a reload, type the run name "Release 1" and press "Start run" → archived-case-excluded-from-run.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4447→1568 tok  $0.0246
+  total     6015 tok  $0.0246
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6015 tokens · $0.0246
+  Artifacts: /tmp/auto-count-W3-treh/repo/runs/18178828-a649-47be-b7a9-fbfb7f409406

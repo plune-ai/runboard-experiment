@@ -1,0 +1,23 @@
+{"name":"count-Q3","tests":76,"broken":[],"redEveryClean":[],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | AC-01 add a case > a title that is blank is refused ;; AC-02 unique titles > renaming follows the length rule: Title is required
+C02 RED x3 | AC-02 unique titles > a duplicate that differs only in case or outer spaces is refused ;; AC-02 unique titles > letter case is ignored for non-English letters too
+C03 RED x3 | AC-03 search > shows only titles containing the text, ignoring letter case ;; AC-03 search > does not find archived cases
+C04 RED x3 | AC-09 archive > a page that still shows the archived case cannot put it into a run ;; AC-04 start a run > no selected case: "Select at least one case"
+C05 RED x3 | AC-05 results > "failed" with an empty note is refused and the old result stays ;; AC-05 results > "failed" with a blank note is refused and the old result stays
+C06 RED x3 | AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list ;; AC-06, AC-07 progress and pass rate > seven cases: updated at once, after a reload and in the list
+C07 RED x3 | AC-05 results > saving one row keeps what is typed in another row ;; AC-06, AC-07 progress and pass rate > three cases: updated at once, after a reload and in the list
+C08 RED x3 | AC-08 finish > asks when untested cases remain; "cancel" leaves the run open ;; AC-08 finish > "OK" finishes the run and locks the results
+C09 RED x3 | AC-02 unique titles > the title of an archived case can be used again ;; AC-03 search > does not find archived cases
+C10 RED x3 | AC-10 export > one line per case of the run, with status and note ;; AC-10 export > commas and quotes do not break the columns
+G01 green | 
+G02 RED x3 | AC-04 start a run > a double click starts one run only
+G03 RED x3 | AC-10 export > commas and quotes do not break the columns
+G04 RED x3 | AC-10 export > a note starting with "=" gets an apostrophe, other notes do not
+G05 RED x3 | AC-03 search > "Select all" under a search takes only the cases shown
+G06 green | 
+G07 RED x3 | AC-05 results > a page with old data does not overwrite a newer result
+G08 RED x3 | AC-05 results > saving one row keeps what is typed in another row
+G09 green | 
+G10 RED x3 | AC-09 archive > results of an archived case stay in the existing run
+H01 RED x3 | AC-11 the server enforces the rights > Tom (tester) cannot add a case ;; AC-11 the server enforces the rights > Vera (viewer) cannot add a case
+H02 green | 

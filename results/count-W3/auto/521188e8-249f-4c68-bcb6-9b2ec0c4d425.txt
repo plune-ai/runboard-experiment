@@ -1,0 +1,31 @@
+▸ Automating the case results/count-W3/casefiles/521188e8-249f-4c68-bcb6-9b2ec0c4d425.md from /tmp/auto-count-W3-treh/repo/runs/b75bed50-8416-4c1a-be32-1436d2240f82…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W3-treh/repo/runs/b75bed50-8416-4c1a-be32-1436d2240f82/testcases
+  ▸ automate — human case: 3 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W3-treh/repo · spec → /tmp/auto-count-W3-treh/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W3-treh/repo/tests (config: /tmp/auto-count-W3-treh/repo/playwright.config.ts)
+  ▸ automate — step map: 3/3 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W3-treh/repo/tests ===
+  /tmp/auto-count-W3-treh/repo/tests/csv-export-special-characters.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, open a new empty workspace and add the case: Größe, "neu" їжак → csv-export-special-characters.spec.ts
+  ✓ 2. Start a run with it and save it as "failed" with the note: a, "b", ü → csv-export-special-characters.spec.ts
+  ✓ 3. Press "Export CSV" and read the file as UTF-8 with a CSV parser → csv-export-special-characters.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4510→3115 tok  $0.0402
+  total     7625 tok  $0.0402
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      7625 tokens · $0.0402
+  Artifacts: /tmp/auto-count-W3-treh/repo/runs/b75bed50-8416-4c1a-be32-1436d2240f82

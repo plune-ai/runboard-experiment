@@ -1,0 +1,31 @@
+▸ Automating the case results/count-W1/casefiles/4972c256-f79c-48dc-b1fe-4e09c6eb24ef.md from /tmp/auto-count-W1-zSob/repo/runs/8fa1b76c-d1af-40b4-a9a7-c76b67a10b65…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W1-zSob/repo/runs/8fa1b76c-d1af-40b4-a9a7-c76b67a10b65/testcases
+  ▸ automate — human case: 3 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W1-zSob/repo · spec → /tmp/auto-count-W1-zSob/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W1-zSob/repo/tests (config: /tmp/auto-count-W1-zSob/repo/playwright.config.ts)
+  ▸ automate — step map: 3/3 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W1-zSob/repo/tests ===
+  /tmp/auto-count-W1-zSob/repo/tests/export-csv.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, in a new workspace, start a run with the cases "Alpha", "Beta", "Gamma" and "Delta" → export-csv.spec.ts
+  ✓ 2. Save Alpha as passed, Beta as failed with the note "Crash", and Gamma as blocked with the note "No server" → export-csv.spec.ts
+  ✓ 3. Press Export CSV and open the downloaded file as text → export-csv.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4650→2426 tok  $0.0336
+  total     7076 tok  $0.0336
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      7076 tokens · $0.0336
+  Artifacts: /tmp/auto-count-W1-zSob/repo/runs/8fa1b76c-d1af-40b4-a9a7-c76b67a10b65

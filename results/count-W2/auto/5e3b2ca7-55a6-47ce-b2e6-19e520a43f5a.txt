@@ -1,0 +1,33 @@
+▸ Automating the case results/count-W2/casefiles/5e3b2ca7-55a6-47ce-b2e6-19e520a43f5a.md from /tmp/auto-count-W2-MQIZ/repo/runs/33fbf709-170f-4a3b-84c9-a1f85a16b728…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/33fbf709-170f-4a3b-84c9-a1f85a16b728/testcases
+  ▸ automate — human case: 5 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 5/5 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/independent-case-results.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the case Login → independent-case-results.spec.ts
+  ✓ 2. Select it, start the run "First" and save Login as passed → independent-case-results.spec.ts
+  ✓ 3. Open Cases, select Login again and start the run "Second" → independent-case-results.spec.ts
+  ✓ 4. Check that Login is untested in "Second", then save it as failed with the note "Broken now" → independent-case-results.spec.ts
+  ✓ 5. Open Runs and open "First" → independent-case-results.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4535→1702 tok  $0.0261
+  total     6237 tok  $0.0261
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6237 tokens · $0.0261
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/33fbf709-170f-4a3b-84c9-a1f85a16b728

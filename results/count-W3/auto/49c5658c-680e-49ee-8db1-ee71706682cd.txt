@@ -1,0 +1,33 @@
+▸ Automating the case results/count-W3/casefiles/49c5658c-680e-49ee-8db1-ee71706682cd.md from /tmp/auto-count-W3-treh/repo/runs/1ec064f6-1798-4d5e-82f8-2772469027c1…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W3-treh/repo/runs/1ec064f6-1798-4d5e-82f8-2772469027c1/testcases
+  ▸ automate — human case: 5 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W3-treh/repo · spec → /tmp/auto-count-W3-treh/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W3-treh/repo/tests (config: /tmp/auto-count-W3-treh/repo/playwright.config.ts)
+  ▸ automate — step map: 5/5 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W3-treh/repo/tests ===
+  /tmp/auto-count-W3-treh/repo/tests/renamed-case-in-runs.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. As Anna, open a new empty workspace and add the case "Login" → renamed-case-in-runs.spec.ts
+  ✓ 2. Start the run "Old" with it, save it as "passed" and finish the run → renamed-case-in-runs.spec.ts
+  ✓ 3. Start the run "Current" with it → renamed-case-in-runs.spec.ts
+  ✓ 4. Open "Cases" and rename "Login" to "Sign in" → renamed-case-in-runs.spec.ts
+  ✓ 5. Open "Old", then "Current", from "Runs" → renamed-case-in-runs.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4520→1813 tok  $0.0272
+  total     6333 tok  $0.0272
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6333 tokens · $0.0272
+  Artifacts: /tmp/auto-count-W3-treh/repo/runs/1ec064f6-1798-4d5e-82f8-2772469027c1

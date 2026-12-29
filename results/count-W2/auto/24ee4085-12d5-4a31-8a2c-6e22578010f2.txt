@@ -1,0 +1,32 @@
+▸ Automating the case results/count-W2/casefiles/24ee4085-12d5-4a31-8a2c-6e22578010f2.md from /tmp/auto-count-W2-MQIZ/repo/runs/90a93479-ec07-4697-887a-4fd29999d82b…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/90a93479-ec07-4697-887a-4fd29999d82b/testcases
+  ▸ automate — human case: 4 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 4/4 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/rename-duplicate-title-refused.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the cases Alpha and Beta → rename-duplicate-title-refused.spec.ts
+  ✓ 2. Press Rename on Beta and enter "ALPHA" → rename-duplicate-title-refused.spec.ts
+  ✓ 3. Check that the message "A case with this title already exists" is shown → rename-duplicate-title-refused.spec.ts
+  ✓ 4. Reload the page → rename-duplicate-title-refused.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4454→1412 tok  $0.0230
+  total     5866 tok  $0.0230
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      5866 tokens · $0.0230
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/90a93479-ec07-4697-887a-4fd29999d82b

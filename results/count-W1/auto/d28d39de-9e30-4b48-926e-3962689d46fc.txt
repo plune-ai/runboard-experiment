@@ -1,0 +1,34 @@
+▸ Automating the case results/count-W1/casefiles/d28d39de-9e30-4b48-926e-3962689d46fc.md from /tmp/auto-count-W1-zSob/repo/runs/e702d6df-0bea-4ed4-bc57-d05edd0d3760…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W1-zSob/repo/runs/e702d6df-0bea-4ed4-bc57-d05edd0d3760/testcases
+  ▸ automate — human case: 3 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W1-zSob/repo · spec → /tmp/auto-count-W1-zSob/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W1-zSob/repo/tests (config: /tmp/auto-count-W1-zSob/repo/playwright.config.ts)
+  ▸ automate — step map: 3/3 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W1-zSob/repo/tests ===
+  /tmp/auto-count-W1-zSob/repo/tests/archive-case.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. Open a new workspace as Anna and add "Alpha", "Beta" and "Gamma" → archive-case.spec.ts
+  ✓ 2. Press Archive on "Beta" → archive-case.spec.ts
+  ✓ 3. Read the list, then reload the page and read it again → archive-case.spec.ts
+
+Expected results no assertion names — check them by hand:
+  ✗ Both times the list shows exactly "Alpha" and "Gamma".
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4433→1776 tok  $0.0266
+  total     6209 tok  $0.0266
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6209 tokens · $0.0266
+  Artifacts: /tmp/auto-count-W1-zSob/repo/runs/e702d6df-0bea-4ed4-bc57-d05edd0d3760

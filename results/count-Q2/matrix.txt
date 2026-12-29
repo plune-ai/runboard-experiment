@@ -1,0 +1,23 @@
+{"name":"count-Q2","tests":72,"broken":[],"redEveryClean":["known defects > D-1: a result entered while another one is being saved is not lost","known defects > D-2 (AC-08): finishing asks when a colleague has set a case back to untested"],"flaky":[],"falseAlarmRuns":0,"cleanRuns":5}
+C01 RED x3 | AC-01 add a case > refuses a title of spaces ;; rename > refuses an empty title
+C02 RED x3 | AC-02 unique titles > refuses to add a title that differs only in case or outer spaces
+C03 RED x3 | AC-03 search > finds part of a title in any letter case ;; AC-03 search > does not find archived cases
+C04 RED x3 | AC-09 archive > a page opened before the archiving cannot put the case into a run ;; AC-04 start a run > refuses no selected case
+C05 RED x3 | AC-05 failed needs a note > "failed" with no note is not saved ;; AC-05 failed needs a note > "failed" with a note of spaces is not saved
+C06 RED x3 | AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list
+C07 RED x3 | saving results > saving one case keeps what is typed for another ;; saving results > two people on different cases both keep their results
+C08 RED x3 | AC-08 finish > asks when untested cases remain; "no" leaves the run open
+C09 RED x3 | AC-02 unique titles > a title is free again once its case is archived ;; AC-03 search > does not find archived cases
+C10 RED x3 | AC-11 what the page offers > Vera sees results and exports them but changes nothing ;; AC-10 export > downloads a CSV with one line per case
+G01 green | 
+G02 RED x3 | AC-04 start a run > a double click on "Start run" starts one run
+G03 RED x3 | AC-10 export > downloads a CSV with one line per case
+G04 RED x3 | AC-10 export > downloads a CSV with one line per case
+G05 RED x3 | AC-04 start a run > "Select all" takes the cases found by the search, on top of those already selected
+G06 green | 
+G07 RED x3 | saving results > an outdated page does not silently overwrite a colleague's result
+G08 RED x3 | saving results > saving one case keeps what is typed for another
+G09 green | 
+G10 RED x3 | AC-09 archive > a run that already has the case keeps it with its result
+H01 RED x3 | AC-11 what the server accepts > Tom (tester) cannot add a case ;; AC-11 what the server accepts > Tom (tester) cannot rename a case
+H02 green | 

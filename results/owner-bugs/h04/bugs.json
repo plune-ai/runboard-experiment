@@ -1,0 +1,11 @@
+[
+ {
+  "id": "H04",
+  "group": "human",
+  "what": "Every answer is also put into a queue of updates that nobody empties: the memory of the server grows with every request until the computer runs out of it",
+  "file": "server.js",
+  "from": "      if (q.method !== 'GET') save();\n",
+  "to": "      if (q.method !== 'GET') save();\n      waiting.push(Buffer.from(JSON.stringify(out).padEnd(2e5)));\n",
+  "note": "described by the owner 2026-12-29 from a real case; breaks no criterion"
+ }
+]

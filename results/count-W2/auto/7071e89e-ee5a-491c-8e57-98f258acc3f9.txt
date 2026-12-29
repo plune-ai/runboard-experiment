@@ -1,0 +1,34 @@
+▸ Automating the case results/count-W2/casefiles/7071e89e-ee5a-491c-8e57-98f258acc3f9.md from /tmp/auto-count-W2-MQIZ/repo/runs/3e7f52c4-87cc-4c78-ba6a-0d09679a0ece…
+  ▸ automate — 1 auto cases (skipped manual/MTC: 0) from /tmp/auto-count-W2-MQIZ/repo/runs/3e7f52c4-87cc-4c78-ba6a-0d09679a0ece/testcases
+  ▸ automate — human case: 6 step(s) → test.step() · 1 reusable file(s) in /tmp/auto-count-W2-MQIZ/repo · spec → /tmp/auto-count-W2-MQIZ/repo/tests
+  ▸ automate — project memory: no plune/memory/rules.md + CAIRN.md
+  ▸ automate — validation: 100% green
+  ▸ into-project — wrote 1 spec(s) → /tmp/auto-count-W2-MQIZ/repo/tests (config: /tmp/auto-count-W2-MQIZ/repo/playwright.config.ts)
+  ▸ automate — step map: 6/6 case step(s) have a test.step()
+
+=== 1 spec files → /tmp/auto-count-W2-MQIZ/repo/tests ===
+  /tmp/auto-count-W2-MQIZ/repo/tests/finished-run-refuses-stale-result.spec.ts
+
+Validation: 100% green out of 1 tests
+
+Case steps → test.step():
+  ✓ 1. In a new empty workspace, signed in as Anna, add the cases A1 and B1, select both and start the run "Closed" → finished-run-refuses-stale-result.spec.ts
+  ✓ 2. Open the same run in a second tab and wait until the results are shown → finished-run-refuses-stale-result.spec.ts
+  ✓ 3. In the first tab press "Finish run" and accept the confirmation; check that it reads "Finished" → finished-run-refuses-stale-result.spec.ts
+  ✓ 4. In the second tab, without reloading, save B1 as passed → finished-run-refuses-stale-result.spec.ts
+  ✓ 5. Check that the second tab shows "This run is finished" → finished-run-refuses-stale-result.spec.ts
+  ✓ 6. Reload the second tab → finished-run-refuses-stale-result.spec.ts
+
+Reusables from --repo: 1 found · 1 imported by the spec
+  ✓ pages/runboard.page.ts
+
+=== Cost (per role) ===
+  worker    1 call(s)  4632→2063 tok  $0.0299
+  total     6695 tok  $0.0299
+
+=== Run summary ===
+  Tests:     1 passed · 0 failed · 0 flaky (100% green)
+  LLM calls: 1 / 80 used · 79 remaining
+  Repair:    0 / 2 LLM calls (diff diagnosis + repair attempts) · 2 left
+  Cost:      6695 tokens · $0.0299
+  Artifacts: /tmp/auto-count-W2-MQIZ/repo/runs/3e7f52c4-87cc-4c78-ba6a-0d09679a0ece

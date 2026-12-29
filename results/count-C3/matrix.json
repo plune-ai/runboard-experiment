@@ -1,0 +1,815 @@
+{
+ "sum": {
+  "name": "count-C3",
+  "tests": 21,
+  "broken": [],
+  "redEveryClean": [
+   "AC-06 Progress reflects share of non-untested cases",
+   "AC-07 Pass rate is passed divided by non-untested"
+  ],
+  "flaky": [],
+  "falseAlarmRuns": 0,
+  "cleanRuns": 5,
+  "bugs": {
+   "C01": {
+    "red": true,
+    "stable": [
+     "Spaces-only title is treated as empty"
+    ]
+   },
+   "C02": {
+    "red": true,
+    "stable": [
+     "Adding a duplicate title in different letter case is rejected"
+    ]
+   },
+   "C03": {
+    "red": true,
+    "stable": [
+     "Search ignores letter case",
+     "AC-03 Search filters cases case-insensitively"
+    ]
+   },
+   "C04": {
+    "red": true,
+    "stable": [
+     "Start run without selected cases shows Select at least one case"
+    ]
+   },
+   "C05": {
+    "red": false,
+    "stable": []
+   },
+   "C06": {
+    "red": false,
+    "stable": []
+   },
+   "C07": {
+    "red": false,
+    "stable": []
+   },
+   "C08": {
+    "red": true,
+    "stable": [
+     "AC-08 Finish run asks for confirmation when untested cases remain",
+     "Typing a note fills the note field"
+    ]
+   },
+   "C09": {
+    "red": false,
+    "stable": []
+   },
+   "C10": {
+    "red": false,
+    "stable": []
+   },
+   "G01": {
+    "red": false,
+    "stable": []
+   },
+   "G02": {
+    "red": false,
+    "stable": []
+   },
+   "G03": {
+    "red": false,
+    "stable": []
+   },
+   "G04": {
+    "red": false,
+    "stable": []
+   },
+   "G05": {
+    "red": false,
+    "stable": []
+   },
+   "G06": {
+    "red": false,
+    "stable": []
+   },
+   "G07": {
+    "red": false,
+    "stable": []
+   },
+   "G08": {
+    "red": false,
+    "stable": []
+   },
+   "G09": {
+    "red": false,
+    "stable": []
+   },
+   "G10": {
+    "red": false,
+    "stable": []
+   },
+   "H01": {
+    "red": false,
+    "stable": []
+   },
+   "H02": {
+    "red": false,
+    "stable": []
+   }
+  }
+ },
+ "res": {
+  "CLEAN1": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 19
+  },
+  "CLEAN4": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 19
+  },
+  "CLEAN2": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 19
+  },
+  "CLEAN3": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 19
+  },
+  "CLEAN5": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 19
+  },
+  "C01": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Spaces-only title is treated as empty",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Title is required', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Title is required', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Title is required', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 25
+  },
+  "C05": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "C06": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "C02": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Adding a duplicate title in different letter case is rejected",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('A case with this title already exists', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('A case with this title already exists', { exact: true }) with timeout 5000ms\n  - waiting for getByText('A case with this title already exists', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 24
+  },
+  "C07": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 19
+  },
+  "C04": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Start run without selected cases shows Select at least one case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Select at least one case', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Select at least one case', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Select at least one case', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 25
+  },
+  "C03": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Search ignores letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exa"
+    },
+    {
+     "t": "AC-03 Search filters cases case-insensitively",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Login with a valid pass"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 30
+  },
+  "C09": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "C10": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G01": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G02": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G03": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G04": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 17
+  },
+  "G05": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G06": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G07": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "G08": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 17
+  },
+  "C08": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-08 Finish run asks for confirmation when untested cases remain",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    },
+    {
+     "t": "Typing a note fills the note field",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    }
+   ],
+   "sec": 49
+  },
+  "G09": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 17
+  },
+  "G10": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "H01": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "H02": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 18
+  },
+  "C02.2": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Adding a duplicate title in different letter case is rejected",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('A case with this title already exists', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('A case with this title already exists', { exact: true }) with timeout 5000ms\n  - waiting for getByText('A case with this title already exists', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 25
+  },
+  "C01.2": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Spaces-only title is treated as empty",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Title is required', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Title is required', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Title is required', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 26
+  },
+  "C01.3": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Spaces-only title is treated as empty",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Title is required', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Title is required', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Title is required', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 26
+  },
+  "C02.3": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Adding a duplicate title in different letter case is rejected",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('A case with this title already exists', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('A case with this title already exists', { exact: true }) with timeout 5000ms\n  - waiting for getByText('A case with this title already exists', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 26
+  },
+  "C03.2": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Search ignores letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exa"
+    },
+    {
+     "t": "AC-03 Search filters cases case-insensitively",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Login with a valid pass"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 32
+  },
+  "C03.3": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Search ignores letter case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Export the report Export the report medium Rename Archive', exa"
+    },
+    {
+     "t": "AC-03 Search filters cases case-insensitively",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByRole('row', { name: 'Select Login with a valid password Login with a valid password medium Rename Archive', exact: true }) with timeout 5000ms\n  - waiting for getByRole('row', { name: 'Select Login with a valid pass"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 32
+  },
+  "C04.2": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Start run without selected cases shows Select at least one case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Select at least one case', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Select at least one case', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Select at least one case', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 24
+  },
+  "C04.3": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "Start run without selected cases shows Select at least one case",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('Select at least one case', { exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('Select at least one case', { exact: true }) with timeout 5000ms\n  - waiting for getByText('Select at least one case', { exact: true })\n"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    }
+   ],
+   "sec": 24
+  },
+  "C08.2": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-08 Finish run asks for confirmation when untested cases remain",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    },
+    {
+     "t": "Typing a note fills the note field",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    }
+   ],
+   "sec": 48
+  },
+  "C08.3": {
+   "tests": 21,
+   "red": [
+    {
+     "t": "AC-08 Finish run asks for confirmation when untested cases remain",
+     "ok": false,
+     "err": "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: true\nReceived: false"
+    },
+    {
+     "t": "AC-06 Progress reflects share of non-untested cases",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (2 of 4)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (2 of 4)') with timeout 5000ms\n  - waiting for getByText('50% (2 of 4)')\n"
+    },
+    {
+     "t": "AC-07 Pass rate is passed divided by non-untested",
+     "ok": false,
+     "err": "Error: expect(locator).toBeVisible() failed\n\nLocator: getByText('50% (1 of 2)')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n  - Expect \"toBeVisible\" getByText('50% (1 of 2)') with timeout 5000ms\n  - waiting for getByText('50% (1 of 2)')\n"
+    },
+    {
+     "t": "Typing a note fills the note field",
+     "ok": false,
+     "err": "Test timeout of 30000ms exceeded."
+    }
+   ],
+   "sec": 49
+  }
+ }
+}

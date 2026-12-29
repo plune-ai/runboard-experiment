@@ -1,0 +1,452 @@
+[
+ {
+  "item": 1,
+  "verdict": "yes",
+  "why": "Case-variant duplicate accepted, no duplicate message"
+ },
+ {
+  "item": 2,
+  "verdict": "yes",
+  "why": "Blank title accepted, no required message"
+ },
+ {
+  "item": 3,
+  "verdict": "yes",
+  "why": "Failed with empty note saved without the message"
+ },
+ {
+  "item": 4,
+  "verdict": "yes",
+  "why": "Case-variant duplicate accepted, no duplicate message"
+ },
+ {
+  "item": 5,
+  "verdict": "yes",
+  "why": "Uppercase search does not find the lowercase title"
+ },
+ {
+  "item": 6,
+  "verdict": "yes",
+  "why": "Server answered 200 instead of 403 to a forbidden change"
+ },
+ {
+  "item": 7,
+  "verdict": "yes",
+  "why": "Run list shows two runs after double click"
+ },
+ {
+  "item": 8,
+  "verdict": "yes",
+  "why": "Pass rate 25% instead of 50%, divided by all cases"
+ },
+ {
+  "item": 9,
+  "verdict": "yes",
+  "why": "Exported note still starts with ="
+ },
+ {
+  "item": 10,
+  "verdict": "yes",
+  "why": "Archived case still listed right after archiving, a step the test needs"
+ },
+ {
+  "item": 11,
+  "verdict": "yes",
+  "why": "Server accepted forbidden change from stale page, no denial"
+ },
+ {
+  "item": 12,
+  "verdict": "yes",
+  "why": "Archived case dropped, empty run accepted without the message"
+ },
+ {
+  "item": 13,
+  "verdict": "yes",
+  "why": "Uppercase search finds nothing"
+ },
+ {
+  "item": 14,
+  "verdict": "yes",
+  "why": "Archived Beta still in the list"
+ },
+ {
+  "item": 15,
+  "verdict": "yes",
+  "why": "Finished run lost the old title after rename"
+ },
+ {
+  "item": 16,
+  "verdict": "yes",
+  "why": "Finished run lost the old title after rename"
+ },
+ {
+  "item": 17,
+  "verdict": "yes",
+  "why": "Three-space title accepted without the message"
+ },
+ {
+  "item": 18,
+  "verdict": "yes",
+  "why": "Case-variant duplicate accepted, no message"
+ },
+ {
+  "item": 19,
+  "verdict": "yes",
+  "why": "Archived case still listed right after archiving, a step the test needs"
+ },
+ {
+  "item": 20,
+  "verdict": "yes",
+  "why": "Archived case and its result vanished from the open run"
+ },
+ {
+  "item": 21,
+  "verdict": "yes",
+  "why": "Run list shows two runs after double click"
+ },
+ {
+  "item": 22,
+  "verdict": "yes",
+  "why": "Exported note lacks the protecting apostrophe"
+ },
+ {
+  "item": 23,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 24,
+  "verdict": "yes",
+  "why": "Archived case and its result missing from the open run"
+ },
+ {
+  "item": 25,
+  "verdict": "yes",
+  "why": "Pass rate 16.7% instead of 50%, divided by all cases"
+ },
+ {
+  "item": 26,
+  "verdict": "yes",
+  "why": "Progress 50% instead of 75%, blocked not counted"
+ },
+ {
+  "item": 27,
+  "verdict": "yes",
+  "why": "Archived case missing from the open run"
+ },
+ {
+  "item": 28,
+  "verdict": "yes",
+  "why": "Stale save accepted, no conflict message"
+ },
+ {
+  "item": 29,
+  "verdict": "yes",
+  "why": "Title and note split into extra CSV columns"
+ },
+ {
+  "item": 30,
+  "verdict": "yes",
+  "why": "Stale save accepted, no conflict message"
+ },
+ {
+  "item": 31,
+  "verdict": "yes",
+  "why": "Progress with only blocked results is not 100%"
+ },
+ {
+  "item": 32,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 33,
+  "verdict": "yes",
+  "why": "First CSV line is data instead of the header"
+ },
+ {
+  "item": 34,
+  "verdict": "yes",
+  "why": "Archived case dropped, empty run accepted without the message"
+ },
+ {
+  "item": 35,
+  "verdict": "yes",
+  "why": "Rename to spaces accepted, same blank-title validation missing"
+ },
+ {
+  "item": 36,
+  "verdict": "yes",
+  "why": "Clearing the note of a failed case was accepted"
+ },
+ {
+  "item": 37,
+  "verdict": "yes",
+  "why": "Archived case still in the list"
+ },
+ {
+  "item": 38,
+  "verdict": "yes",
+  "why": "Run list shows two runs after double click"
+ },
+ {
+  "item": 39,
+  "verdict": "yes",
+  "why": "Server accepted forbidden change from stale tab, no denial"
+ },
+ {
+  "item": 40,
+  "verdict": "yes",
+  "why": "Progress 0 instead of 20 after a blocked result"
+ },
+ {
+  "item": 41,
+  "verdict": "yes",
+  "why": "Archived case dropped, empty run accepted without any message"
+ },
+ {
+  "item": 42,
+  "verdict": "side",
+  "why": "Viewer rights test; helper drops first line, so data row looks missing"
+ },
+ {
+  "item": 43,
+  "verdict": "yes",
+  "why": "Finished run lost the old title after rename"
+ },
+ {
+  "item": 44,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 45,
+  "verdict": "yes",
+  "why": "Case-variant duplicate accepted, no message"
+ },
+ {
+  "item": 46,
+  "verdict": "yes",
+  "why": "Archived case dropped, empty run accepted without any message"
+ },
+ {
+  "item": 47,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 48,
+  "verdict": "yes",
+  "why": "Title and note split into extra CSV columns"
+ },
+ {
+  "item": 49,
+  "verdict": "yes",
+  "why": "Title with markup is not shown as plain text"
+ },
+ {
+  "item": 50,
+  "verdict": "yes",
+  "why": "Pass rate 20 instead of 50, divided by all cases"
+ },
+ {
+  "item": 51,
+  "verdict": "yes",
+  "why": "Server accepted forbidden change from leftover controls, no refusal"
+ },
+ {
+  "item": 52,
+  "verdict": "yes",
+  "why": "Title and note split into extra CSV columns"
+ },
+ {
+  "item": 53,
+  "verdict": "yes",
+  "why": "Exported note lacks the protecting apostrophe"
+ },
+ {
+  "item": 54,
+  "verdict": "yes",
+  "why": "Other topic, but error plainly shows wrong pass rate, 50% not 100%"
+ },
+ {
+  "item": 55,
+  "verdict": "yes",
+  "why": "Title of spaces accepted without the message"
+ },
+ {
+  "item": 56,
+  "verdict": "yes",
+  "why": "Failed with no note saved without the message"
+ },
+ {
+  "item": 57,
+  "verdict": "yes",
+  "why": "Header line missing from the exported file"
+ },
+ {
+  "item": 58,
+  "verdict": "yes",
+  "why": "Search in other letter case does not find the case"
+ },
+ {
+  "item": 59,
+  "verdict": "yes",
+  "why": "Select all under search put the hidden case into the run"
+ },
+ {
+  "item": 60,
+  "verdict": "yes",
+  "why": "No confirmation dialog on finish with untested cases"
+ },
+ {
+  "item": 61,
+  "verdict": "yes",
+  "why": "No confirmation dialog on finish with untested cases"
+ },
+ {
+  "item": 62,
+  "verdict": "yes",
+  "why": "Archived case dropped, empty run accepted without the message"
+ },
+ {
+  "item": 63,
+  "verdict": "yes",
+  "why": "Selection emptied by archiving, empty run accepted without the message"
+ },
+ {
+  "item": 64,
+  "verdict": "yes",
+  "why": "Clearing the note of a failed case was accepted"
+ },
+ {
+  "item": 65,
+  "verdict": "yes",
+  "why": "Three-space title accepted without the message"
+ },
+ {
+  "item": 66,
+  "verdict": "yes",
+  "why": "Case-variant duplicate accepted, no message"
+ },
+ {
+  "item": 67,
+  "verdict": "yes",
+  "why": "Exported note lacks the protecting apostrophe"
+ },
+ {
+  "item": 68,
+  "verdict": "yes",
+  "why": "Run without selected cases accepted, no message"
+ },
+ {
+  "item": 69,
+  "verdict": "yes",
+  "why": "Server answered 200 to a forbidden add"
+ },
+ {
+  "item": 70,
+  "verdict": "yes",
+  "why": "Uppercase search does not find the case"
+ },
+ {
+  "item": 71,
+  "verdict": "yes",
+  "why": "Expected 50% pass rate not shown on the run"
+ },
+ {
+  "item": 72,
+  "verdict": "yes",
+  "why": "Run without selected cases accepted, no message"
+ },
+ {
+  "item": 73,
+  "verdict": "yes",
+  "why": "Run without selected cases accepted, no message"
+ },
+ {
+  "item": 74,
+  "verdict": "yes",
+  "why": "Case-variant duplicate accepted, no message"
+ },
+ {
+  "item": 75,
+  "verdict": "yes",
+  "why": "Failed with no note saved without the message"
+ },
+ {
+  "item": 76,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 77,
+  "verdict": "yes",
+  "why": "Uppercase search does not find the case"
+ },
+ {
+  "item": 78,
+  "verdict": "yes",
+  "why": "Server answered 200 to forbidden changes instead of 403"
+ },
+ {
+  "item": 79,
+  "verdict": "side",
+  "why": "Viewer rights test; second CSV line undefined, looks like missing data"
+ },
+ {
+  "item": 80,
+  "verdict": "yes",
+  "why": "No confirmation dialog on finish with untested cases"
+ },
+ {
+  "item": 81,
+  "verdict": "yes",
+  "why": "Lowercase search misses titles with capital letters"
+ },
+ {
+  "item": 82,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 83,
+  "verdict": "yes",
+  "why": "Select all under search put the hidden case into the run"
+ },
+ {
+  "item": 84,
+  "verdict": "yes",
+  "why": "Unsaved status of the other row was reset"
+ },
+ {
+  "item": 85,
+  "verdict": "yes",
+  "why": "Commas and quotes exported without CSV quoting"
+ },
+ {
+  "item": 86,
+  "verdict": "yes",
+  "why": "Archived case still listed right after archiving, a step the test needs"
+ },
+ {
+  "item": 87,
+  "verdict": "yes",
+  "why": "Pass rate 25% instead of 100%, divided by all cases"
+ },
+ {
+  "item": 88,
+  "verdict": "yes",
+  "why": "Archived case and its result missing from the open run"
+ },
+ {
+  "item": 89,
+  "verdict": "yes",
+  "why": "Archived case still listed right after archiving, a step the test needs"
+ },
+ {
+  "item": 90,
+  "verdict": "yes",
+  "why": "Stale save accepted, no conflict message"
+ }
+]

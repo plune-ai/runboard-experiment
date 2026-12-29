@@ -1,0 +1,902 @@
+{
+ "1": {
+  "suite": "count-B1",
+  "bug": "C02",
+  "test": "AC-02 unique titles > rejects adding \"lOGIN\" next to \"Login\""
+ },
+ "2": {
+  "suite": "count-B3",
+  "bug": "C01",
+  "test": "AC-01 add a case > rejects an blank title"
+ },
+ "3": {
+  "suite": "count-Q3",
+  "bug": "C05",
+  "test": "AC-05 results > \"failed\" with an empty note is refused and the old result stays"
+ },
+ "4": {
+  "suite": "count-B2",
+  "bug": "C02",
+  "test": "AC-02 unique titles > adding \"LOGIN WORKS\" next to \"Login works\" is refused"
+ },
+ "5": {
+  "suite": "count-C2",
+  "bug": "C03",
+  "test": "Search filters cases by substring ignoring case"
+ },
+ "6": {
+  "suite": "count-W3",
+  "bug": "H01",
+  "test": "The server refuses Tom everything except saving results"
+ },
+ "7": {
+  "suite": "count-Q2",
+  "bug": "G02",
+  "test": "AC-04 start a run > a double click on \"Start run\" starts one run"
+ },
+ "8": {
+  "suite": "count-B2",
+  "bug": "C07",
+  "test": "AC-06 and AC-07 progress and pass rate > follow every saved result"
+ },
+ "9": {
+  "suite": "count-B2",
+  "bug": "G04",
+  "test": "AC-10 export > a note that looks like a formula is not exported as one"
+ },
+ "10": {
+  "suite": "count-B1",
+  "bug": "C09",
+  "test": "AC-02 unique titles > the title of an archived case is free again"
+ },
+ "11": {
+  "suite": "count-B2",
+  "bug": "H01",
+  "test": "AC-11 roles > are enforced by the server, not only by hidden buttons > Tom (tester) cannot manage cases or start runs"
+ },
+ "12": {
+  "suite": "count-Q2",
+  "bug": "C04",
+  "test": "AC-09 archive > a page opened before the archiving cannot put the case into a run"
+ },
+ "13": {
+  "suite": "count-Q2",
+  "bug": "C03",
+  "test": "AC-03 search > finds part of a title in any letter case"
+ },
+ "14": {
+  "suite": "count-W1",
+  "bug": "C09",
+  "test": "An archived case disappears from the list and the others stay"
+ },
+ "15": {
+  "suite": "count-W1",
+  "bug": "G01",
+  "test": "After a rename an open run shows the new title and a finished run keeps the old one"
+ },
+ "16": {
+  "suite": "count-W3",
+  "bug": "G01",
+  "test": "A renamed case has its new title in an open run and its old title in a finished run"
+ },
+ "17": {
+  "suite": "count-W1",
+  "bug": "C01",
+  "test": "An empty title or one made only of spaces is refused"
+ },
+ "18": {
+  "suite": "count-C3",
+  "bug": "C02",
+  "test": "Adding a duplicate title in different letter case is rejected"
+ },
+ "19": {
+  "suite": "count-Q1",
+  "bug": "C09",
+  "test": "AC-02 Unique titles > the title of an archived case is free again"
+ },
+ "20": {
+  "suite": "count-B2",
+  "bug": "G10",
+  "test": "AC-09 archive > a run started earlier keeps the archived case and its result"
+ },
+ "21": {
+  "suite": "count-Q1",
+  "bug": "G02",
+  "test": "AC-04 Start a run > a double click starts one run"
+ },
+ "22": {
+  "suite": "count-Q3",
+  "bug": "G04",
+  "test": "AC-10 export > a note starting with \"=\" gets an apostrophe, other notes do not"
+ },
+ "23": {
+  "suite": "count-Q2",
+  "bug": "G08",
+  "test": "saving results > saving one case keeps what is typed for another"
+ },
+ "24": {
+  "suite": "count-Q3",
+  "bug": "G10",
+  "test": "AC-09 archive > results of an archived case stay in the existing run"
+ },
+ "25": {
+  "suite": "count-Q1",
+  "bug": "C07",
+  "test": "AC-06 Progress, AC-07 Pass rate > follow every saved result, on the run and in the list of runs"
+ },
+ "26": {
+  "suite": "count-B1",
+  "bug": "C06",
+  "test": "AC-06 progress and AC-07 pass rate > follow every saved result"
+ },
+ "27": {
+  "suite": "count-W2",
+  "bug": "G10",
+  "test": "Archiving a case keeps its result in existing runs"
+ },
+ "28": {
+  "suite": "count-W3",
+  "bug": "G07",
+  "test": "A result changed by someone else is not overwritten unnoticed"
+ },
+ "29": {
+  "suite": "count-W3",
+  "bug": "G03",
+  "test": "Commas, quotes and non-English letters survive the CSV export"
+ },
+ "30": {
+  "suite": "count-W2",
+  "bug": "G07",
+  "test": "A result saved by someone else is not overwritten from an old page"
+ },
+ "31": {
+  "suite": "count-W3",
+  "bug": "C06",
+  "test": "A run with only blocked results has a pass rate of 0%, not \"n/a\""
+ },
+ "32": {
+  "suite": "count-B3",
+  "bug": "G08",
+  "test": "AC-05 results and notes > saving one case keeps unsaved edits of another"
+ },
+ "33": {
+  "suite": "count-B1",
+  "bug": "C10",
+  "test": "AC-10 export > has the header and one line per case, with the saved results"
+ },
+ "34": {
+  "suite": "count-B1",
+  "bug": "C04",
+  "test": "AC-09 archive > a case archived in another window does not get into a run"
+ },
+ "35": {
+  "suite": "count-W2",
+  "bug": "C01",
+  "test": "Renaming to an empty or an 81-character title is refused"
+ },
+ "36": {
+  "suite": "count-W1",
+  "bug": "C05",
+  "test": "The note of a failed case cannot be removed"
+ },
+ "37": {
+  "suite": "count-W2",
+  "bug": "C09",
+  "test": "An archived case leaves the list and the search"
+ },
+ "38": {
+  "suite": "count-B1",
+  "bug": "G02",
+  "test": "AC-04 start a run > a double click starts one run"
+ },
+ "39": {
+  "suite": "count-W2",
+  "bug": "H01",
+  "test": "The server refuses Tom everything except saving results"
+ },
+ "40": {
+  "suite": "count-B3",
+  "bug": "C06",
+  "test": "AC-06 progress and AC-07 pass rate > follow the results as they are saved"
+ },
+ "41": {
+  "suite": "count-B3",
+  "bug": "C04",
+  "test": "AC-09 archive > a tab opened before the archiving cannot start a run with the case"
+ },
+ "42": {
+  "suite": "count-Q2",
+  "bug": "C10",
+  "test": "AC-11 what the page offers > Vera sees results and exports them but changes nothing"
+ },
+ "43": {
+  "suite": "count-W2",
+  "bug": "G01",
+  "test": "A finished run keeps the case title it was finished with"
+ },
+ "44": {
+  "suite": "count-W3",
+  "bug": "G08",
+  "test": "Saving one row keeps what is typed but not yet saved in another row"
+ },
+ "45": {
+  "suite": "count-W3",
+  "bug": "C02",
+  "test": "A case with an existing title in other letter case is not added"
+ },
+ "46": {
+  "suite": "count-Q3",
+  "bug": "C04",
+  "test": "AC-09 archive > a page that still shows the archived case cannot put it into a run"
+ },
+ "47": {
+  "suite": "count-B2",
+  "bug": "G08",
+  "test": "AC-05 results > saving one row keeps what is typed in another"
+ },
+ "48": {
+  "suite": "count-Q2",
+  "bug": "G03",
+  "test": "AC-10 export > downloads a CSV with one line per case"
+ },
+ "49": {
+  "suite": "count-W3",
+  "bug": "G09",
+  "test": "HTML typed into titles, run names and notes is shown as plain text"
+ },
+ "50": {
+  "suite": "count-B3",
+  "bug": "C07",
+  "test": "AC-06 progress and AC-07 pass rate > follow the results as they are saved"
+ },
+ "51": {
+  "suite": "count-B3",
+  "bug": "H01",
+  "test": "AC-11 roles > Tom (tester) is refused even through controls left over from Anna"
+ },
+ "52": {
+  "suite": "count-B2",
+  "bug": "G03",
+  "test": "AC-10 export > commas, quotes and non-Latin letters survive"
+ },
+ "53": {
+  "suite": "count-Q1",
+  "bug": "G04",
+  "test": "AC-10 Export > a note starting with \"=\" gets an apostrophe in front"
+ },
+ "54": {
+  "suite": "count-Q2",
+  "bug": "C07",
+  "test": "saving results > saving one case keeps what is typed for another"
+ },
+ "55": {
+  "suite": "count-Q1",
+  "bug": "C01",
+  "test": "AC-01 Add a case > a title of spaces is refused"
+ },
+ "56": {
+  "suite": "count-B3",
+  "bug": "C05",
+  "test": "AC-05 results and notes > \"failed\" with no note is refused and not saved"
+ },
+ "57": {
+  "suite": "count-W2",
+  "bug": "C10",
+  "test": "The CSV of a finished run has the header and one correct line per case"
+ },
+ "58": {
+  "suite": "count-W1",
+  "bug": "C03",
+  "test": "Letter case is also ignored in non-English titles"
+ },
+ "59": {
+  "suite": "count-B1",
+  "bug": "G05",
+  "test": "AC-03 search > \"Select all\" takes only the cases found"
+ },
+ "60": {
+  "suite": "count-Q2",
+  "bug": "C08",
+  "test": "AC-08 finish > asks when untested cases remain; \"no\" leaves the run open"
+ },
+ "61": {
+  "suite": "count-W2",
+  "bug": "C08",
+  "test": "Declining the confirmation leaves the run in progress"
+ },
+ "62": {
+  "suite": "count-Q1",
+  "bug": "C04",
+  "test": "AC-09 Archive > a page opened before the archiving cannot start a run with the case"
+ },
+ "63": {
+  "suite": "count-B2",
+  "bug": "C04",
+  "test": "AC-09 archive > a case selected before archiving does not get into the run"
+ },
+ "64": {
+  "suite": "count-W3",
+  "bug": "C05",
+  "test": "The note of a failed case cannot be removed while it stays failed"
+ },
+ "65": {
+  "suite": "count-W3",
+  "bug": "C01",
+  "test": "An empty title, or one of spaces only, is refused"
+ },
+ "66": {
+  "suite": "count-W2",
+  "bug": "C02",
+  "test": "Letter case is ignored for non-English letters in duplicates and search"
+ },
+ "67": {
+  "suite": "count-Q2",
+  "bug": "G04",
+  "test": "AC-10 export > downloads a CSV with one line per case"
+ },
+ "68": {
+  "suite": "count-W2",
+  "bug": "C04",
+  "test": "A run without selected cases is refused and the name stays"
+ },
+ "69": {
+  "suite": "count-Q3",
+  "bug": "H01",
+  "test": "AC-11 the server enforces the rights > Tom (tester) cannot add a case"
+ },
+ "70": {
+  "suite": "count-C3",
+  "bug": "C03",
+  "test": "Search ignores letter case"
+ },
+ "71": {
+  "suite": "count-C2",
+  "bug": "C07",
+  "test": "Run 6 static checks > Pass rate equals passed divided by non-untested cases"
+ },
+ "72": {
+  "suite": "count-C1",
+  "bug": "C04",
+  "test": "Starting a run with no case selected shows Select at least one case"
+ },
+ "73": {
+  "suite": "count-W3",
+  "bug": "C04",
+  "test": "A run without a selected case is refused"
+ },
+ "74": {
+  "suite": "count-Q3",
+  "bug": "C02",
+  "test": "AC-02 unique titles > a duplicate that differs only in case or outer spaces is refused"
+ },
+ "75": {
+  "suite": "count-B1",
+  "bug": "C05",
+  "test": "saving results and AC-05 > \"failed\" with no note is refused and the old result stays"
+ },
+ "76": {
+  "suite": "count-W1",
+  "bug": "G08",
+  "test": "Saving one case keeps what is typed but not saved in another"
+ },
+ "77": {
+  "suite": "count-C1",
+  "bug": "C03",
+  "test": "Search ignores letter case"
+ },
+ "78": {
+  "suite": "count-W1",
+  "bug": "H01",
+  "test": "The server refuses changes the role does not allow"
+ },
+ "79": {
+  "suite": "count-B2",
+  "bug": "C10",
+  "test": "AC-11 roles > Vera looks and exports, nothing else"
+ },
+ "80": {
+  "suite": "count-Q1",
+  "bug": "C08",
+  "test": "AC-08 Finish > with untested cases it asks first, and \"Cancel\" leaves the run open"
+ },
+ "81": {
+  "suite": "count-B1",
+  "bug": "C03",
+  "test": "AC-03 search > \"login\" finds 2"
+ },
+ "82": {
+  "suite": "count-Q3",
+  "bug": "G08",
+  "test": "AC-05 results > saving one row keeps what is typed in another row"
+ },
+ "83": {
+  "suite": "count-Q1",
+  "bug": "G05",
+  "test": "AC-04 Start a run > \"Select all\" takes the cases the search shows"
+ },
+ "84": {
+  "suite": "count-B1",
+  "bug": "G08",
+  "test": "saving results and AC-05 > saving one case keeps what is typed for another"
+ },
+ "85": {
+  "suite": "count-W2",
+  "bug": "G03",
+  "test": "The CSV of a finished run has the header and one correct line per case"
+ },
+ "86": {
+  "suite": "count-Q2",
+  "bug": "C09",
+  "test": "AC-02 unique titles > a title is free again once its case is archived"
+ },
+ "87": {
+  "suite": "count-B1",
+  "bug": "C07",
+  "test": "AC-06 progress and AC-07 pass rate > follow every saved result"
+ },
+ "88": {
+  "suite": "count-Q1",
+  "bug": "G10",
+  "test": "AC-09 Archive > a run that already has the case keeps it with its result"
+ },
+ "89": {
+  "suite": "count-B2",
+  "bug": "C09",
+  "test": "AC-02 unique titles > the title of an archived case is free again, for adding and renaming"
+ },
+ "90": {
+  "suite": "count-Q2",
+  "bug": "G07",
+  "test": "saving results > an outdated page does not silently overwrite a colleague's result"
+ },
+ "91": {
+  "suite": "count-B1",
+  "bug": "G03",
+  "test": "AC-10 export > has the header and one line per case, with the saved results"
+ },
+ "92": {
+  "suite": "count-C3",
+  "bug": "C08",
+  "test": "AC-08 Finish run asks for confirmation when untested cases remain"
+ },
+ "93": {
+  "suite": "count-B3",
+  "bug": "G07",
+  "test": "AC-05 results and notes > a stale tab does not silently overwrite a newer result"
+ },
+ "94": {
+  "suite": "count-W1",
+  "bug": "G02",
+  "test": "A double click on Start run creates one run"
+ },
+ "95": {
+  "suite": "count-Q1",
+  "bug": "C02",
+  "test": "AC-02 Unique titles > adding \"lOGIN\" next to \"Login\" is refused"
+ },
+ "96": {
+  "suite": "count-W3",
+  "bug": "C08",
+  "test": "Finish run with untested cases asks first, and Cancel keeps the run open"
+ },
+ "97": {
+  "suite": "count-Q1",
+  "bug": "C10",
+  "test": "AC-10 Export > gives a CSV file with a header and one line per case"
+ },
+ "98": {
+  "suite": "count-B2",
+  "bug": "G07",
+  "test": "AC-05 results > a stale tab does not silently overwrite a newer result"
+ },
+ "99": {
+  "suite": "count-W3",
+  "bug": "G04",
+  "test": "Text that starts with \"=\" is not exported as a spreadsheet formula"
+ },
+ "100": {
+  "suite": "count-B3",
+  "bug": "C03",
+  "test": "AC-03 search > shows only cases whose title contains the text, ignoring letter case"
+ },
+ "101": {
+  "suite": "count-W3",
+  "bug": "C09",
+  "test": "A case archived in another tab does not get into a new run"
+ },
+ "102": {
+  "suite": "count-Q2",
+  "bug": "C01",
+  "test": "AC-01 add a case > refuses a title of spaces"
+ },
+ "103": {
+  "suite": "count-B1",
+  "bug": "H01",
+  "test": "AC-11 the server refuses forbidden changes, not only the page"
+ },
+ "104": {
+  "suite": "count-B3",
+  "bug": "C09",
+  "test": "AC-02 unique titles > the title of an archived case can be reused"
+ },
+ "105": {
+  "suite": "count-W1",
+  "bug": "C04",
+  "test": "A run without a selected case is not started"
+ },
+ "106": {
+  "suite": "count-B3",
+  "bug": "C08",
+  "test": "AC-08 finish > asks for confirmation when untested cases remain, and can be cancelled"
+ },
+ "107": {
+  "suite": "count-Q2",
+  "bug": "G05",
+  "test": "AC-04 start a run > \"Select all\" takes the cases found by the search, on top of those already selected"
+ },
+ "108": {
+  "suite": "count-W3",
+  "bug": "C07",
+  "test": "Progress and pass rate are right with all four statuses in one run"
+ },
+ "109": {
+  "suite": "count-Q1",
+  "bug": "G08",
+  "test": "AC-05 Results > saving one case neither stores nor loses what is typed for another"
+ },
+ "110": {
+  "suite": "count-Q3",
+  "bug": "G02",
+  "test": "AC-04 start a run > a double click starts one run only"
+ },
+ "111": {
+  "suite": "count-Q1",
+  "bug": "C06",
+  "test": "AC-06 Progress, AC-07 Pass rate > follow every saved result, on the run and in the list of runs"
+ },
+ "112": {
+  "suite": "count-W1",
+  "bug": "C10",
+  "test": "Commas, quotes and non-English letters survive the export"
+ },
+ "113": {
+  "suite": "count-W1",
+  "bug": "G10",
+  "test": "Archiving a case leaves it in the runs that already have it"
+ },
+ "114": {
+  "suite": "count-C1",
+  "bug": "C01",
+  "test": "Title of only spaces is treated as empty"
+ },
+ "115": {
+  "suite": "count-W1",
+  "bug": "G07",
+  "test": "A save does not overwrite a newer result from another window"
+ },
+ "116": {
+  "suite": "count-B2",
+  "bug": "C05",
+  "test": "AC-05 results > \"failed\" with no note is not saved"
+ },
+ "117": {
+  "suite": "count-B1",
+  "bug": "C01",
+  "test": "AC-01 add a case > rejects a title that is blank"
+ },
+ "118": {
+  "suite": "count-B1",
+  "bug": "G10",
+  "test": "AC-09 archive > results already recorded for the case stay in its run"
+ },
+ "119": {
+  "suite": "count-Q3",
+  "bug": "C07",
+  "test": "AC-05 results > saving one row keeps what is typed in another row"
+ },
+ "120": {
+  "suite": "count-Q2",
+  "bug": "C05",
+  "test": "AC-05 failed needs a note > \"failed\" with no note is not saved"
+ },
+ "121": {
+  "suite": "count-B2",
+  "bug": "G01",
+  "test": "AC-08 finish > renaming a case later does not rewrite a finished run"
+ },
+ "122": {
+  "suite": "count-Q3",
+  "bug": "G05",
+  "test": "AC-03 search > \"Select all\" under a search takes only the cases shown"
+ },
+ "123": {
+  "suite": "count-Q2",
+  "bug": "G10",
+  "test": "AC-09 archive > a run that already has the case keeps it with its result"
+ },
+ "124": {
+  "suite": "count-W1",
+  "bug": "C07",
+  "test": "Changing a failed result to passed updates the figures"
+ },
+ "125": {
+  "suite": "count-W1",
+  "bug": "G03",
+  "test": "Commas, quotes and non-English letters survive the export"
+ },
+ "126": {
+  "suite": "count-W2",
+  "bug": "G04",
+  "test": "Text that looks like a formula is made harmless in the CSV"
+ },
+ "127": {
+  "suite": "count-Q3",
+  "bug": "C10",
+  "test": "AC-10 export > one line per case of the run, with status and note"
+ },
+ "128": {
+  "suite": "count-Q1",
+  "bug": "G03",
+  "test": "AC-10 Export > commas and quotes stay inside their column"
+ },
+ "129": {
+  "suite": "count-B2",
+  "bug": "C08",
+  "test": "AC-08 finish > asks when untested cases remain; declining keeps the run open"
+ },
+ "130": {
+  "suite": "count-Q1",
+  "bug": "G07",
+  "test": "AC-05 Results > a result saved meanwhile in another tab is not silently overwritten"
+ },
+ "131": {
+  "suite": "count-Q1",
+  "bug": "C03",
+  "test": "AC-03 Search > shows cases containing the text, ignoring letter case"
+ },
+ "132": {
+  "suite": "count-Q3",
+  "bug": "G07",
+  "test": "AC-05 results > a page with old data does not overwrite a newer result"
+ },
+ "133": {
+  "suite": "count-W2",
+  "bug": "G09",
+  "test": "HTML in a title, a run name and a note is shown as plain text"
+ },
+ "134": {
+  "suite": "count-B3",
+  "bug": "C02",
+  "test": "AC-02 unique titles > rejects adding \"lOGIN\" when \"Login\" exists"
+ },
+ "135": {
+  "suite": "count-Q2",
+  "bug": "C06",
+  "test": "AC-06, AC-07 progress and pass rate > are recalculated after every save, on the run and in the list"
+ },
+ "136": {
+  "suite": "count-W1",
+  "bug": "C08",
+  "test": "Finishing with untested cases can be cancelled"
+ },
+ "137": {
+  "suite": "count-Q2",
+  "bug": "H01",
+  "test": "AC-11 what the server accepts > Tom (tester) cannot add a case"
+ },
+ "138": {
+  "suite": "count-Q3",
+  "bug": "C09",
+  "test": "AC-02 unique titles > the title of an archived case can be used again"
+ },
+ "139": {
+  "suite": "count-W2",
+  "bug": "G05",
+  "test": "Select all takes only the cases the search shows"
+ },
+ "140": {
+  "suite": "count-B2",
+  "bug": "G02",
+  "test": "AC-04 start a run > a double click starts one run"
+ },
+ "141": {
+  "suite": "count-Q1",
+  "bug": "H01",
+  "test": "direct requests > tom cannot add a case"
+ },
+ "142": {
+  "suite": "count-B3",
+  "bug": "G10",
+  "test": "AC-09 archive > existing runs keep the archived case and its result"
+ },
+ "143": {
+  "suite": "count-W2",
+  "bug": "G02",
+  "test": "A double click on Start run creates one run"
+ },
+ "144": {
+  "suite": "count-C2",
+  "bug": "C10",
+  "test": "Export CSV downloads file with header and one line per case"
+ },
+ "145": {
+  "suite": "count-W2",
+  "bug": "C03",
+  "test": "An archived case leaves the list and the search"
+ },
+ "146": {
+  "suite": "count-B2",
+  "bug": "C01",
+  "test": "AC-01 add a case > blank title is refused"
+ },
+ "147": {
+  "suite": "count-C2",
+  "bug": "C08",
+  "test": "Finish run with untested cases asks for confirmation; dismissing keeps run open"
+ },
+ "148": {
+  "suite": "count-W1",
+  "bug": "G04",
+  "test": "Exported text that looks like a formula is made harmless"
+ },
+ "149": {
+  "suite": "count-Q3",
+  "bug": "G03",
+  "test": "AC-10 export > commas and quotes do not break the columns"
+ },
+ "150": {
+  "suite": "count-C3",
+  "bug": "C01",
+  "test": "Spaces-only title is treated as empty"
+ },
+ "151": {
+  "suite": "count-Q3",
+  "bug": "C01",
+  "test": "AC-01 add a case > a title that is blank is refused"
+ },
+ "152": {
+  "suite": "count-W3",
+  "bug": "G02",
+  "test": "A double click on \"Start run\" starts one run"
+ },
+ "153": {
+  "suite": "count-B2",
+  "bug": "C06",
+  "test": "AC-06 and AC-07 progress and pass rate > follow every saved result"
+ },
+ "154": {
+  "suite": "count-W2",
+  "bug": "C06",
+  "test": "A run with only blocked results has a pass rate of 0%, not n/a"
+ },
+ "155": {
+  "suite": "count-W1",
+  "bug": "G09",
+  "test": "HTML in a title or a note is shown as plain text"
+ },
+ "156": {
+  "suite": "count-Q2",
+  "bug": "C02",
+  "test": "AC-02 unique titles > refuses to add a title that differs only in case or outer spaces"
+ },
+ "157": {
+  "suite": "count-C1",
+  "bug": "C02",
+  "test": "Adding a duplicate title with different letter case is rejected"
+ },
+ "158": {
+  "suite": "count-Q3",
+  "bug": "C08",
+  "test": "AC-08 finish > asks when untested cases remain; \"cancel\" leaves the run open"
+ },
+ "159": {
+  "suite": "count-B3",
+  "bug": "G02",
+  "test": "AC-04 start a run > a double click on \"Start run\" starts one run"
+ },
+ "160": {
+  "suite": "count-C3",
+  "bug": "C04",
+  "test": "Start run without selected cases shows Select at least one case"
+ },
+ "161": {
+  "suite": "count-Q3",
+  "bug": "C06",
+  "test": "AC-06, AC-07 progress and pass rate > blocked counts as tested, not as passed: updated at once, after a reload and in the list"
+ },
+ "162": {
+  "suite": "count-W2",
+  "bug": "G08",
+  "test": "Saving one row keeps the unsaved status and note of another row"
+ },
+ "163": {
+  "suite": "count-B2",
+  "bug": "C03",
+  "test": "AC-03 search > finds the text anywhere in the title, ignoring letter case"
+ },
+ "164": {
+  "suite": "count-B1",
+  "bug": "G07",
+  "test": "saving results and AC-05 > an outdated window does not overwrite a newer result"
+ },
+ "165": {
+  "suite": "count-W2",
+  "bug": "C07",
+  "test": "Archiving a case keeps its result in existing runs"
+ },
+ "166": {
+  "suite": "count-B3",
+  "bug": "C10",
+  "test": "AC-10 export > downloads the header and one line per case, in progress and finished"
+ },
+ "167": {
+  "suite": "count-W1",
+  "bug": "C06",
+  "test": "Archiving a case leaves it in the runs that already have it"
+ },
+ "168": {
+  "suite": "count-W1",
+  "bug": "G05",
+  "test": "Select all ticks only the cases the search shows"
+ },
+ "169": {
+  "suite": "count-B1",
+  "bug": "C08",
+  "test": "AC-08 finish > asks while cases are untested; \"Cancel\" leaves the run open"
+ },
+ "170": {
+  "suite": "count-B2",
+  "bug": "G05",
+  "test": "AC-03 search > \"Select all\" takes only the cases found"
+ },
+ "171": {
+  "suite": "count-W2",
+  "bug": "C05",
+  "test": "A note of spaces only does not count as a note for a failed case"
+ },
+ "172": {
+  "suite": "count-W3",
+  "bug": "C03",
+  "test": "Search finds text anywhere in the title, in any letter case, among active cases only"
+ },
+ "173": {
+  "suite": "count-B3",
+  "bug": "G05",
+  "test": "AC-04 start a run > \"Select all\" takes only the cases the search shows"
+ },
+ "174": {
+  "suite": "count-W1",
+  "bug": "C02",
+  "test": "Letter case is also ignored in non-English titles"
+ },
+ "175": {
+  "suite": "count-W3",
+  "bug": "G10",
+  "test": "Archiving a case does not remove it from a run already started"
+ },
+ "176": {
+  "suite": "count-B3",
+  "bug": "G03",
+  "test": "AC-10 export > downloads the header and one line per case, in progress and finished"
+ },
+ "177": {
+  "suite": "count-Q3",
+  "bug": "C03",
+  "test": "AC-03 search > shows only titles containing the text, ignoring letter case"
+ },
+ "178": {
+  "suite": "count-Q1",
+  "bug": "C05",
+  "test": "AC-05 Results > \"failed\" with no note is refused and the old result stays"
+ },
+ "179": {
+  "suite": "count-W3",
+  "bug": "C10",
+  "test": "Commas, quotes and non-English letters survive the CSV export"
+ },
+ "180": {
+  "suite": "count-W3",
+  "bug": "G05",
+  "test": "A selection survives a search, and \"Select all\" takes only the cases shown"
+ }
+}
